@@ -4,15 +4,15 @@
   ],
   "id": "logitech-3dconnexion-space-navigator-3d-mouse-598cf2a9be",
   "imagem": {
-    "autor": "Jiří Sedláček - Frettie",
-    "licenca": "CC-BY-SA-3.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3A3Dconnexion%20Space%20Navigator%20at%20Institute%20of%20Geography%20of%20Masaryk%20University%20in%20Brno%2C%20Brno-City%20District.jpg",
-    "sha256": "c1edc7921b539a0d61804ce297156ce5aae2290cd7c1cc0db1abc9b286e09808"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-3dconnexion-space-navigator.svg",
+    "sha256": "4ba6c73a786bf387a204cc3fb1aec070c446efa216adbf07069b7d19f0bafed8"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "3Dconnexion Space Navigator 3D Mouse",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

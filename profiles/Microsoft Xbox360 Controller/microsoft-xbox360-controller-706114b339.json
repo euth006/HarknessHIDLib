@@ -4,15 +4,15 @@
   ],
   "id": "microsoft-xbox360-controller-706114b339",
   "imagem": {
-    "autor": "Evan-amos",
-    "licenca": "Domínio público",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AXbox-360-Wired-Controller.jpg",
-    "sha256": "c08bcf78abe1fab5b2103f5dbbb4bc1d74598a36b1412832dac94d05a0d7dbf0"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-360.svg",
+    "sha256": "63da9a4d14a263506d36fbcf1d9c6f72fb8ad83a1b8272c3943f06c6a3e87a5f"
   },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox360 Controller",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

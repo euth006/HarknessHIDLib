@@ -4,15 +4,15 @@
   ],
   "id": "microsoft-intellimouse-optical-b36f724ed7",
   "imagem": {
-    "autor": "Darkone (talk · contribs)",
-    "licenca": "CC-BY-SA-2.5",
-    "origem": "https://commons.wikimedia.org/wiki/File%3A5%20Tastenmaus%20Microsoft%20IntelliMouse%20Optical%20Black.jpg",
-    "sha256": "c2b823f563244fd6ebfe792a792e9d5b2e74b1c5f40aebc4f6eeef556cfb8d7c"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-intellimouse-optical.svg",
+    "sha256": "ddcb5547d7b0db79dbdaae98482f110f308cfc86e7dcc2be61b37719a4d6f643"
   },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "IntelliMouse Optical",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

@@ -4,15 +4,15 @@
   ],
   "id": "microsoft-sidewinder-mouse-cb55704902",
   "imagem": {
-    "autor": "Robert from Zoetermeer, Netherlands",
-    "licenca": "CC-BY-2.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Sidewinder%20Mouse%20%282636593023%29.jpg",
-    "sha256": "d31a989a7b0f9bedc4384dc72837cc1dafd24c069c748ea870bb6a36ed2d7b44"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-mouse.svg",
+    "sha256": "d72c54b15eab9d591055002e5852a3fe10211540cc858f29f794f880068a7df5"
   },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "SideWinder Mouse",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

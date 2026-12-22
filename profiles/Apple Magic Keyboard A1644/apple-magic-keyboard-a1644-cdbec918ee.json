@@ -5,15 +5,15 @@
   ],
   "id": "apple-magic-keyboard-a1644-cdbec918ee",
   "imagem": {
-    "autor": "Fletcher",
+    "autor": "Harkness",
     "licenca": "CC-BY-4.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AApple%20Magic%20Keyboard%20-%20US.jpg",
-    "sha256": "1ddd0912916f4b0811ce1d3d198136ff435af27b238910c2e6fcb406712512b0"
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-keyboard.svg",
+    "sha256": "1634612b9aa236f0433a9aa413593af3192aee487acf00d9deededd6825f333a"
   },
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Magic Keyboard A1644",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

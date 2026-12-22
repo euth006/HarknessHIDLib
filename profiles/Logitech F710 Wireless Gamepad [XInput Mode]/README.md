@@ -1,9 +1,9 @@
 # Logitech F710 Wireless Gamepad [XInput Mode]
 
-<img src="../../images/afbf48fd1fd440deb296c9b78394344df071ccc5cd03c4d595c0f5f0f8e366ec.png" alt="Logitech F710 Wireless Gamepad [XInput Mode]" width="360">
+<img src="../../images/8003e2797d03a69fadea4336484649dbbd25a04b6c6337553ed895367a8dc0ca.png" alt="Logitech F710 Wireless Gamepad [XInput Mode]" width="360">
 
 **Categoria:** Controle  
 **Conexão:** Sem fio  
 **VID:PID:** `046D:C21F`
 
-Imagem: Wstomsk · CC-BY-SA-3.0 · [origem](https://commons.wikimedia.org/wiki/File%3ALogitech%20F710.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f710.svg)

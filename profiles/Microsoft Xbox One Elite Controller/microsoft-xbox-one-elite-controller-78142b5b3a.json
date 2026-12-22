@@ -5,15 +5,15 @@
   ],
   "id": "microsoft-xbox-one-elite-controller-78142b5b3a",
   "imagem": {
-    "autor": "Mliu92",
-    "licenca": "CC-BY-SA-3.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AXbox%20One%20Elite%20Controller%20%28front%29.jpg",
-    "sha256": "159ab4a4a948b369f9f73a5a50ee3767cd40d637f7c8642c0cade045bf5ec02f"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-one-elite.svg",
+    "sha256": "8620a88fa88df4eba47e02b0cf71272942b5017ddbbaf6ee6d69e67025d072bf"
   },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox One Elite Controller",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

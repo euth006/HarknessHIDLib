@@ -1,9 +1,9 @@
 # Logitech Keyboard K120
 
-<img src="../../images/f7dba1d11f9cfe59e4e4821303995aabd5a5e1f088f52feac6006b904d0ef459.png" alt="Logitech Keyboard K120" width="360">
+<img src="../../images/e250d548c15931442afec565a879eb6883abd9381b6fd6ca409b76ba1c31875c.png" alt="Logitech Keyboard K120" width="360">
 
 **Categoria:** Teclado  
 **Conexão:** USB  
 **VID:PID:** `046D:C31C`
 
-Imagem: TaurusEmerald · CC-BY-SA-4.0 · [origem](https://commons.wikimedia.org/wiki/File%3ALogitech%20K120%20Keyboard.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-k120.svg)

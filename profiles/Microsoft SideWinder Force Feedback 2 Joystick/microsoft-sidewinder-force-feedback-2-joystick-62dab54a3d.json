@@ -4,15 +4,15 @@
   ],
   "id": "microsoft-sidewinder-force-feedback-2-joystick-62dab54a3d",
   "imagem": {
-    "autor": "Oliver Mezger",
-    "licenca": "CC-BY-SA-2.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AMS-FF2-JoyStick%20%283839550620%29.jpg",
-    "sha256": "00be2ef479a7978be6e7f8f6adb25c80125f9a6fec4a46f5a95485882132c0f7"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-force-feedback-2.svg",
+    "sha256": "0a1e82ae0d8f66d2ab2960c87d41ac371f4de5135cdf186842f3545c6d1d6685"
   },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "SideWinder Force Feedback 2 Joystick",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

@@ -1,9 +1,9 @@
 # Microsoft Xbox Controller S
 
-<img src="../../images/3430b3eec665971b065280c5bbd5dd681115df6864c38890b7ff751390ce9385.png" alt="Microsoft Xbox Controller S" width="360">
+<img src="../../images/a82c367b7195563accd1eaec6bdf4bc2863c1ed419a987d52159cb8f26623ef9.png" alt="Microsoft Xbox Controller S" width="360">
 
 **Categoria:** Controle  
 **Conexão:** USB  
 **VID:PID:** `045E:0285`, `045E:0289`
 
-Imagem: Evan-Amos · Domínio público · [origem](https://commons.wikimedia.org/wiki/File%3AXbox-s-controller.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-controller-s.svg)

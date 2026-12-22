@@ -1,9 +1,9 @@
 # Logitech M705
 
-<img src="../../images/113bab63f481a13e8c53d65d59f6f133dfdbb44332ba7ab94693b4ae99857b70.png" alt="Logitech M705" width="360">
+<img src="../../images/fa834a505851252389429fdc1f84b1f4ad04e8ff0eaf9f0bbbe16bc0d6652da8.png" alt="Logitech M705" width="360">
 
 **Categoria:** Mouse  
 **Conexão:** Sem fio  
 **VID:PID:** `046D:101B`
 
-Imagem: Jacek Halicki · CC-BY-SA-4.0 · [origem](https://commons.wikimedia.org/wiki/File%3A2023%20Mysz%20komputerowa%20Logitech%20M705.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m705.svg)

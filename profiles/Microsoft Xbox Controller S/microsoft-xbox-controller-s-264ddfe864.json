@@ -4,15 +4,15 @@
   ],
   "id": "microsoft-xbox-controller-s-264ddfe864",
   "imagem": {
-    "autor": "Evan-Amos",
-    "licenca": "Domínio público",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AXbox-s-controller.jpg",
-    "sha256": "3430b3eec665971b065280c5bbd5dd681115df6864c38890b7ff751390ce9385"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-controller-s.svg",
+    "sha256": "a82c367b7195563accd1eaec6bdf4bc2863c1ed419a987d52159cb8f26623ef9"
   },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox Controller S",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

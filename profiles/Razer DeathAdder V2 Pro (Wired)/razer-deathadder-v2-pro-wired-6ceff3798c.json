@@ -6,15 +6,15 @@
   ],
   "id": "razer-deathadder-v2-pro-wired-6ceff3798c",
   "imagem": {
-    "autor": "FingerWiki",
-    "licenca": "CC-BY-SA-4.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20DeathAdder%20V2%20Pro%20Wireless%20on%20a%20mousepad.jpg",
-    "sha256": "0491e13d06622f0a07b16410f5fc4a4f82cc1ee9363f687dbe27cc861aa2f163"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-v2-pro.svg",
+    "sha256": "3d269b087479bc1a1b1f3301c2eddd2e13555a6158c62ba1be39d30335b68ae1"
   },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder V2 Pro (Wired)",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

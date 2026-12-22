@@ -1,19 +1,19 @@
 # Logitech G5
 
-<img src="../../images/90108361e8c830db78529639675825a97de036501ca05537fad41bfbaafd9739.png" alt="Logitech G5" width="360">
+<img src="../../images/fd97e6589ea4c4065c5dba9e13372c3444e9af6fc8eeef4420b09f39286728cf.png" alt="Logitech G5" width="360">
 
 **Categoria:** Mouse  
 **Conexão:** USB  
 **VID:PID:** `046D:C041`
 
-Imagem: Red (Wikipédia em inglês) · CC-BY-SA-2.5 · [origem](https://commons.wikimedia.org/wiki/File%3ALogitech-G5-Mouse-Rust.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g5.svg)
 
 # Logitech G5
 
-<img src="../../images/b1b5f159aece642eee059a190050b7f855da4e8e05f40768b81f45bc1ce323c3.png" alt="Logitech G5" width="360">
+<img src="../../images/96e22e4241f4777cc0c74adbc597d47a17634e4574d5abb7581aed21928426c7.png" alt="Logitech G5" width="360">
 
 **Categoria:** Mouse  
 **Conexão:** USB  
 **VID:PID:** `046D:C049`
 
-Imagem: cncplyr · CC-BY-SA-3.0 · [origem](https://commons.wikimedia.org/wiki/File%3ALogitech-G5-2007.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g5-2007.svg)

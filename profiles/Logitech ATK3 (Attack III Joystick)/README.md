@@ -1,9 +1,9 @@
 # Logitech ATK3 (Attack III Joystick)
 
-<img src="../../images/ccc33d7b4d16ed1038fa40318c443b81f2a53a7b6e33ff87ec43cd16a40a8020.png" alt="Logitech ATK3 (Attack III Joystick)" width="360">
+<img src="../../images/6e5bdc46374c8f56351b73a769b4844bfa4d8f73f8a2b119dc0a7769d41ed998.png" alt="Logitech ATK3 (Attack III Joystick)" width="360">
 
 **Categoria:** Controle  
 **Conexão:** USB  
 **VID:PID:** `046D:C214`
 
-Imagem: Diego Salatino · CC-BY-SA-4.0 · [origem](https://commons.wikimedia.org/wiki/File%3ALogitech%20Attack%203.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-attack-3.svg)

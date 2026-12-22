@@ -4,15 +4,15 @@
   ],
   "id": "logitech-g710-gaming-keyboard-002678acb5",
   "imagem": {
-    "autor": "Ryanx7",
-    "licenca": "CC-BY-SA-3.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20g710%2B%20Gaming%20Keybord.JPG",
-    "sha256": "3ac9665d95d6540d587f61e1a455019b0aa879510a13a11bcbf2ad613bbddf07"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g710.svg",
+    "sha256": "e83e19b64eb6a77f9d5dd0de527f91be853b751861d7b79f771b44ad7c430e0b"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G710 Gaming Keyboard",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

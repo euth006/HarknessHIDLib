@@ -4,15 +4,15 @@
   ],
   "id": "apple-pro-keyboard-mitsumi-a1048-us-layout-981af56606",
   "imagem": {
-    "autor": "Santeri Viinamäki",
-    "licenca": "CC-BY-SA-4.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AApple%20Keyboard%20A1048.jpg",
-    "sha256": "84fdbd20b95ff5a44000c911fa1d1ec60b3d9812585820f0c82a6d81b054139f"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-pro-keyboard.svg",
+    "sha256": "a4323d7870fee3c723046a9d44e55b0ea62d86b800e6f90a8e1fd2d81c348142"
   },
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Pro Keyboard [Mitsumi, A1048/US layout]",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

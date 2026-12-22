@@ -4,15 +4,15 @@
   ],
   "id": "razer-deathadder-chroma-56d9e783b7",
   "imagem": {
-    "autor": "FASTILY",
-    "licenca": "CC-BY-SA-4.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20Deathadder%20Chroma%201%202017-01-01.jpg",
-    "sha256": "d4fe7eff806d76ab289d83438ac631719196710e26ad1d539c25247bcc1136cd"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-chroma.svg",
+    "sha256": "a74f0a1e7b41ab8b63fcba934d470b3f8dd14aefc25e44a3fd3f7fd705d2fe71"
   },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder Chroma",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

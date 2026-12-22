@@ -4,15 +4,15 @@
   ],
   "id": "logitech-m90-m100-optical-mouse-3b21aff9a4",
   "imagem": {
-    "autor": "Sandro Halank (WMDE)",
-    "licenca": "CC-BY-SA-4.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20M100%20%28Lost%26Found%20WikiCon%202017%29.jpg",
-    "sha256": "b093dec1102075a0d905202317f1bf2abbaf6cb4ae582d4c51e25a6ec4574b7d"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m100.svg",
+    "sha256": "0f033831bc77ae215e8fdab46e2f5b54480873610afd5d3d480fd2c16e41789f"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "M90/M100 Optical Mouse",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

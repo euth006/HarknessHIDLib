@@ -1,9 +1,9 @@
 # 8BitDo M30 Bluetooth gamepad
 
-<img src="../../images/2aba0bd6aad0cede14e5356b4f6218e0e8f8391019a0cfb90ed836869230197b.png" alt="8BitDo M30 Bluetooth gamepad" width="360">
+<img src="../../images/2d036fffb4527aa561b59c35475d62b974b409ce6b0e834190d044438132b658.png" alt="8BitDo M30 Bluetooth gamepad" width="360">
 
 **Categoria:** Controle  
 **Conexão:** Híbrido: USB e Bluetooth  
 **VID:PID:** `2DC8:5006`
 
-Imagem: Llapissera · CC-BY-SA-3.0 · [origem](https://commons.wikimedia.org/wiki/File%3A8BitDo%20M30.png)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-8bitdo-m30.svg)

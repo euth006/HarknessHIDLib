@@ -1,9 +1,9 @@
 # Lenovo ThinkPad Keyboard with TrackPoint
 
-<img src="../../images/1d025d6bb8c5ab66c6e41feed3cc3b77f1d206c9c3b735e82039db92c9368a10.png" alt="Lenovo ThinkPad Keyboard with TrackPoint" width="360">
+<img src="../../images/41115782c2a63b8c697e45b9fe2912a90a5d19c7c565e66f59149888f11acce3.png" alt="Lenovo ThinkPad Keyboard with TrackPoint" width="360">
 
 **Categoria:** Teclado  
 **Conexão:** USB  
 **VID:PID:** `17EF:6009`
 
-Imagem: Toshihiro Gamo from Yokohama, Kanagawa, Japan · CC-BY-2.0 · [origem](https://commons.wikimedia.org/wiki/File%3AThinkPad%202009%20USB%20keyboard%20%284353301689%29.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-lenovo-thinkpad-keyboard-trackpoint.svg)

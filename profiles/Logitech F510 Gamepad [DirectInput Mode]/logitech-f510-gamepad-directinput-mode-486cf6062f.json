@@ -4,15 +4,15 @@
   ],
   "id": "logitech-f510-gamepad-directinput-mode-486cf6062f",
   "imagem": {
-    "autor": "Morn",
-    "licenca": "CC-BY-SA-3.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20Rumblepad%20F510%2C%201.jpg",
-    "sha256": "9c55ff767fca196f4ea088d3f2c605f95a7726907db0a63a9fd834520e93993d"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f510.svg",
+    "sha256": "fd5763a74b11fe6a07a05ab113cb88786af6ff491a3ca5c251e3e5bb0eaaf0cd"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "F510 Gamepad [DirectInput Mode]",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

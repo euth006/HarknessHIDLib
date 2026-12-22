@@ -4,15 +4,15 @@
   ],
   "id": "logitech-f710-wireless-gamepad-xinput-mode-78dea2542f",
   "imagem": {
-    "autor": "Wstomsk",
-    "licenca": "CC-BY-SA-3.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20F710.jpg",
-    "sha256": "afbf48fd1fd440deb296c9b78394344df071ccc5cd03c4d595c0f5f0f8e366ec"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f710.svg",
+    "sha256": "8003e2797d03a69fadea4336484649dbbd25a04b6c6337553ed895367a8dc0ca"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "F710 Wireless Gamepad [XInput Mode]",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

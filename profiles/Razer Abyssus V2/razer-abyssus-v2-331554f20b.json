@@ -4,15 +4,15 @@
   ],
   "id": "razer-abyssus-v2-331554f20b",
   "imagem": {
-    "autor": "FASTILY",
-    "licenca": "CC-BY-SA-4.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20Abyssus%20v2%201%202017-03-13.jpg",
-    "sha256": "22f47bdc2a7638d3073d8b1834f6864955c7bd7fa5423c6ae2d5210854316185"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-abyssus-v2.svg",
+    "sha256": "a33d36099ad2b7d7d953507e6edea4c07c5d9b0662a239bd724fa85aa3d893ce"
   },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Abyssus V2",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

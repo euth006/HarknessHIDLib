@@ -10,7 +10,7 @@ aplicativo.
 - `profiles/`: 950 perfis com 1.094 identificadores USB de 39 fabricantes, em
   uma pasta com o nome de cada modelo.
 - `images/`: 229 imagens PNG, usadas por 399 modelos.
-- `third_party/image_sources/`: desenhos e fotos que deram origem às imagens.
+- `third_party/image_sources/`: desenhos que deram origem às imagens.
 - `ATTRIBUTION.json`: origem de cada identificador e mapeamento imagem/fonte.
 - `CREDITS.md` e `LICENSES/upstream/`: créditos e textos de licença das fontes.
 
@@ -61,14 +61,14 @@ Ela descreve o produto e não foi conferida em cada aparelho.
 
 ## Imagens
 
-As imagens servem para reconhecer o modelo. Só entram desenhos e fotos com licença
-que permite publicar, por isso 551 modelos ainda não têm imagem. Modelos da mesma
+As imagens servem para reconhecer o modelo. São desenhos 2D, nunca fotos, e só entram
+com licença que permite publicar, por isso 551 modelos ainda não têm imagem. Modelos da mesma
 linha podem usar o mesmo desenho, como na fonte original. Os desenhos de teclado
 mostram a disposição das teclas, não a cor do produto.
 
-Para sugerir uma foto, use uma que você mesmo tirou ou uma com licença livre, e
-informe o autor, a licença e a página de origem. Fotos do site do fabricante não
-podem ser aceitas.
+Os desenhos próprios do Harkness são brancos e cinza-claros, um para cada aparelho,
+com a posição real dos botões e das teclas. Para sugerir um desenho, envie um SVG feito
+por você, sem foto, logotipo ou arte do fabricante, e informe o autor e a licença.
 
 ## Compatibilidade
 
@@ -130,8 +130,8 @@ depois de conferi-la no aparelho.
 As entradas e imagens derivadas mantêm as licenças das respectivas fontes.
 Os avisos completos estão em `LICENSES/upstream/`; a atribuição por registro e
 por imagem está em `ATTRIBUTION.json`. Os arquivos de origem das imagens também estão
-incluídos. **Não há uma licença geral que substitua as licenças por origem nem
-uma licença adicional para o material original da Harkness.** Consulte
+incluídos. **Não há uma licença geral que substitua as licenças por origem.** Do material
+original da Harkness, apenas os desenhos 2D têm licença própria (CC BY 4.0). Consulte
 [`CREDITS.md`](CREDITS.md) antes de reutilizar qualquer conteúdo.
 
 ## Privacidade

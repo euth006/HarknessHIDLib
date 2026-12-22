@@ -4,15 +4,15 @@
   ],
   "id": "lenovo-thinkpad-keyboard-with-trackpoint-80abff6cc7",
   "imagem": {
-    "autor": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
-    "licenca": "CC-BY-2.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AThinkPad%202009%20USB%20keyboard%20%284353301689%29.jpg",
-    "sha256": "1d025d6bb8c5ab66c6e41feed3cc3b77f1d206c9c3b735e82039db92c9368a10"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-lenovo-thinkpad-keyboard-trackpoint.svg",
+    "sha256": "41115782c2a63b8c697e45b9fe2912a90a5d19c7c565e66f59149888f11acce3"
   },
   "marca": "Lenovo",
   "minimo": "0.0.0",
   "modelo": "ThinkPad Keyboard with TrackPoint",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

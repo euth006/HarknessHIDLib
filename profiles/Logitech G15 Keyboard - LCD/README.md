@@ -1,9 +1,9 @@
 # Logitech G15 Keyboard / LCD
 
-<img src="../../images/d0119095eb305cf488a58a112176cd35d6466d6763b8a6b276ba283014b6833e.png" alt="Logitech G15 Keyboard / LCD" width="360">
+<img src="../../images/adfd6621bbcdc325f342e78834b97f74b46ee282be45fd16549402a485ab1cfb.png" alt="Logitech G15 Keyboard / LCD" width="360">
 
 **Categoria:** Teclado  
 **Conexão:** USB  
 **VID:PID:** `046D:C222`
 
-Imagem: Original uploader was Der Franke at de.wikipedia · Domínio público · [origem](https://commons.wikimedia.org/wiki/File%3ALogitech%20Gaming-Keyboard%20G15.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g15.svg)

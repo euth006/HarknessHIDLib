@@ -303,952 +303,952 @@
     },
     {
       "derived_pngs": [
-        "images/113bab63f481a13e8c53d65d59f6f133dfdbb44332ba7ab94693b4ae99857b70.png"
+        "images/4ba6c73a786bf387a204cc3fb1aec070c446efa216adbf07069b7d19f0bafed8.png"
       ],
-      "file": "commons-2023-mysz-komputerowa-logitech-m705.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "f039703d5fc74c225a9f7b9a5538c6787f2bbff5712ab1cb41ccfcf0cc1f67a5",
-      "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3A2023%20Mysz%20komputerowa%20Logitech%20M705.jpg"
-      ],
-      "author": "Jacek Halicki"
-    },
-    {
-      "derived_pngs": [
-        "images/c1edc7921b539a0d61804ce297156ce5aae2290cd7c1cc0db1abc9b286e09808.png"
-      ],
-      "file": "commons-3dconnexion-space-navigator-at-institute-of-geography-of-mas.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "c7fc03adbc1f8e3e03909e021446cff031450ccd86f0f0dbdf7fd4d8b3e3ba17",
-      "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3A3Dconnexion%20Space%20Navigator%20at%20Institute%20of%20Geography%20of%20Masaryk%20University%20in%20Brno%2C%20Brno-City%20District.jpg"
-      ],
-      "author": "Jiří Sedláček - Frettie"
-    },
-    {
-      "derived_pngs": [
-        "images/c2b823f563244fd6ebfe792a792e9d5b2e74b1c5f40aebc4f6eeef556cfb8d7c.png"
-      ],
-      "file": "commons-5-tastenmaus-microsoft-intellimouse-optical-black.webp",
-      "license": "CC-BY-SA-2.5",
-      "source": "commons",
-      "source_sha256": "e321505705ee508a40bf6aade64969cff4e7c01d9f3f627e7587dba21b0114fa",
-      "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3A5%20Tastenmaus%20Microsoft%20IntelliMouse%20Optical%20Black.jpg"
-      ],
-      "author": "Darkone (talk · contribs)"
-    },
-    {
-      "derived_pngs": [
-        "images/2aba0bd6aad0cede14e5356b4f6218e0e8f8391019a0cfb90ed836869230197b.png"
-      ],
-      "file": "commons-8bitdo-m30.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "e4544ae005d6ac0d2dd8b69ba9b2a528241867db62543381b5efd834440105d2",
-      "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3A8BitDo%20M30.png"
-      ],
-      "author": "Llapissera"
-    },
-    {
-      "derived_pngs": [
-        "images/a86a7386b7005434c48deda3d45316398fc3099fe7a92c855f3a74ad2cca78d9.png"
-      ],
-      "file": "commons-8bitdo-sf30-bluetooth-gamepad.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "5933ad66945b984312e9c1afbfca1ea751716f54ad35df6f21a8022fe46269fa",
-      "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3A8BitDo%20SF30%20Bluetooth%20Gamepad.jpg"
-      ],
-      "author": "StroggPicker"
-    },
-    {
-      "derived_pngs": [
-        "images/84fdbd20b95ff5a44000c911fa1d1ec60b3d9812585820f0c82a6d81b054139f.png"
-      ],
-      "file": "commons-apple-keyboard-a1048.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "bf5b1834faf9d5b2d605243c4f1d11bf002b31cbeee1905ba427ad82acfde458",
-      "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AApple%20Keyboard%20A1048.jpg"
-      ],
-      "author": "Santeri Viinamäki"
-    },
-    {
-      "derived_pngs": [
-        "images/707732aa0a993ae6574a64d9ba3b2b934a00e35c1c20ee0bed1cbf4d82132d06.png"
-      ],
-      "file": "commons-apple-keyboard-with-numeric-keyboard-9612.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "cbf725dbca7ea8878c5077a03d9f2eac891524a52763cf4b65027e4eae12f259",
-      "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AApple%20Keyboard%20with%20Numeric%20Keyboard%209612.jpg"
-      ],
-      "author": "Ashley Pomeroy"
-    },
-    {
-      "derived_pngs": [
-        "images/87cac8aa5522aeea8a0d15457141307ac133cac8e2a6b93ab44ee4a36b1d4bc3.png"
-      ],
-      "file": "commons-apple-keyboard.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "73f6c99a73b833cce5287a0e6d9e068c41f444fe32e8e450ddbe691d30e25f02",
-      "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AApple%20Keyboard.JPG"
-      ],
-      "author": "JohnHWiki"
-    },
-    {
-      "derived_pngs": [
-        "images/1ddd0912916f4b0811ce1d3d198136ff435af27b238910c2e6fcb406712512b0.png"
-      ],
-      "file": "commons-apple-magic-keyboard-us.webp",
+      "file": "harkness-3dconnexion-space-navigator.svg",
       "license": "CC-BY-4.0",
-      "source": "commons",
-      "source_sha256": "4339ed7e32e0cf0d28c5554d3b7dc7872d7282e5d401418720be029a0d8bf78a",
+      "source": "harkness",
+      "source_sha256": "1c0e19641428b5fcd8a1df6f363da3a34d883f4733a161d523afc3466ba1e373",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AApple%20Magic%20Keyboard%20-%20US.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-3dconnexion-space-navigator.svg"
       ],
-      "author": "Fletcher"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/cb226214c2f94edd6c76961aeefe11e2446601678eb120de12c2775ebd0e51be.png"
+        "images/2d036fffb4527aa561b59c35475d62b974b409ce6b0e834190d044438132b658.png"
       ],
-      "file": "commons-apple-magic-mouse.webp",
-      "license": "Domínio público",
-      "source": "commons",
-      "source_sha256": "996374752ee202ddef7f79773c4d7fe291a9d40425a74ab5665146f7f3ab4d91",
+      "file": "harkness-8bitdo-m30.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "63c44bd7c9bf6768245e7c381d196e047da0a39737eae9064a721ed5e2f9c769",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AApple%20Magic%20Mouse.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-8bitdo-m30.svg"
       ],
-      "author": "Johannes Blau"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/6eef07d9ec8d135c5c046e5c7519f890ec9ea339e280316ff526d78a7b4a0fbc.png"
+        "images/273fcfe3b76d38aac4f97f2e153b5537ef48c82d1122e3fa020e672bb04b151b.png"
       ],
-      "file": "commons-apple-mighty-mouse-top-viewo.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "7427070ea9106af07829ace5d80b81274bfd4e5253dfb4fe8cd3e938c3c6d3ab",
+      "file": "harkness-8bitdo-sf30.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "5d252440823b88486c0f80d755429b396ced3e9aec19bf64d60dbbc28786be97",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AApple%20Mighty%20Mouse%20top%20viewo.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-8bitdo-sf30.svg"
       ],
-      "author": "Feureau"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/348c4b58d26ac1ae89e200f7cb67ee9d4902225ba0eb3b39d8b56b60f2f462e5.png"
+        "images/145cd913aaeb941016cb7202177df95594ee35d4f3661a7c3ebe7f59b0a3dcf3.png"
       ],
-      "file": "commons-apple-usb-keyboard-a.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "1cdcb005a04fc035c1c4d5f3fc8bf615e8c65b3ed83f1689c73b9016f9edd08b",
+      "file": "harkness-apple-aluminium-keyboard.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "a602a95db50220752c47a917a600ea6a9e271d6e1eed2574eec5c1d2b3ca8269",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AApple%20USB%20Keyboard%20A.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-aluminium-keyboard.svg"
       ],
-      "author": "Museo All About Apple, enviada por Hellisp"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/6d73eaa50e868872a8f135dc036d4b2893933076160dcb1f49641a18ebff5c55.png"
+        "images/506153d725b5d80015d0c2869c63aca25c7292b8336747da369713637d1055b3.png"
       ],
-      "file": "commons-apple-usb-mouse.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "bb5fabec47ebfed64960a7bfe176ce3f507209514ee35011ea52250b294076e8",
+      "file": "harkness-apple-aluminium-mini-keyboard.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "8230273fd74e7712c66d535433385323295aba7670ca96e45d87cfec7f399a7d",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AApple%20USB%20Mouse.JPG"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-aluminium-mini-keyboard.svg"
       ],
-      "author": "Factory"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/26d6efe6a2afaa45372ce0dc2632a436d83c22965c27cf02fa7247fe1af046dd.png"
+        "images/1634612b9aa236f0433a9aa413593af3192aee487acf00d9deededd6825f333a.png"
       ],
-      "file": "commons-dell-l100-top.webp",
-      "license": "Domínio público",
-      "source": "commons",
-      "source_sha256": "6983cd82d929124e726cae07f2af64d671eaeebbdc0b21b9e6e951af7fa6abc3",
+      "file": "harkness-apple-magic-keyboard.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "c67a24b14d21e850ac12b33233633f3c23f9d592ce81d84e1fb43601a21058b3",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ADell%20L100%20--%20top.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-keyboard.svg"
       ],
-      "author": "Daniel beardsmore"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/807dcdaf84eb294b6e0deb50ecc6d9a05a215b6aa91a8cfc5a9761ff77114bc3.png"
+        "images/5dabd37026f7afb00b0ea9d7f4a56d966ae86bd1da219f6b5f37af78074b9084.png"
       ],
-      "file": "commons-dell-rt7d50-top.webp",
-      "license": "Domínio público",
-      "source": "commons",
-      "source_sha256": "41d9705888edaf3453cc6a68cd3642e04c5d1289a01ed72e3a15a7ee928fd121",
+      "file": "harkness-apple-magic-mouse-2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "5d4a2b873e6c59cf24f1f556fabc56214cddb816ca8d1ddcebada6a3df9dbc32",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ADell%20RT7D50%20--%20top.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-mouse-2.svg"
       ],
-      "author": "Daniel beardsmore"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/469f4084af489450ea501213ad10ac2bfa077c10897f1c393367434afddcd915.png"
+        "images/0db6f790eb28a32f72d3bd68ee31061b1d01b8d4c6a3f42554e2676c80c007f0.png"
       ],
-      "file": "commons-dell-sk-8115-keyboard-52512065638.webp",
-      "license": "CC0-1.0",
-      "source": "commons",
-      "source_sha256": "5a4d7053b2aae657325824676e1041b31298d4922d35454e101169d40640be6d",
+      "file": "harkness-apple-magic-mouse.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "13ffbb56720ac56ced37b85138f288d1bd23f2cf04f162ba162729499ddf276f",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ADell-SK-8115-keyboard%20%2852512065638%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-mouse.svg"
       ],
-      "author": "Maarten Tromp from Netherlands"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/9a7be5ff05a2970bc535ed599866027cf3c2ad7cec12abcbb5da77dafc88d09c.png"
+        "images/feffe06d5c6e91c9ceda981e6fceb25a242df9356816404442167871e1c2cb1d.png"
       ],
-      "file": "commons-dualsense-edge-controller.webp",
-      "license": "CC0-1.0",
-      "source": "commons",
-      "source_sha256": "c52a197eb9110af3162d69e2b752ef34ec9df1c6911d0580b8d16025502c065b",
+      "file": "harkness-apple-mighty-mouse.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "7415f6c0e83de40da687e0f0fcc64dfc71dc46c3049b6cba6c787b853ff9c4f6",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ADualSense%20Edge%20Controller.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-mighty-mouse.svg"
       ],
-      "author": "Sonson2"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/7d81b7bce099ecb18585d92fc075ddec82e4184800c843e8cffb96f05a8f2035.png"
+        "images/a4323d7870fee3c723046a9d44e55b0ea62d86b800e6f90a8e1fd2d81c348142.png"
       ],
-      "file": "commons-dualshock-4-1.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "16f97b604dadd1c5a24c337488ae29fd519233d36d2eb83f27b95e7c9049a006",
+      "file": "harkness-apple-pro-keyboard.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "f67adc6498eda089d8f7ad02b5fe6782b84cb7af78df6e706e148b2e39571a4b",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ADualshock%204.1.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-pro-keyboard.svg"
       ],
-      "author": "Kamekonas"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/6406051254cf53b3f55556a61d7c1b4dfb8b31425c0d4cc8be4ea769da02f02b.png"
+        "images/27bcec63fd51b654f1d44241b3ffe09edf755a0a0a15aedd155caa3a63ecb72c.png"
       ],
-      "file": "commons-dualshock-4.webp",
-      "license": "Domínio público",
-      "source": "commons",
-      "source_sha256": "8203092af853b3337b45e6f267eef0519b974d7998a61e07dce708b56f9e9d13",
+      "file": "harkness-apple-usb-keyboard.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1fb56da26dbb02eec9e67efd255c4e185bb3d73a8a5b3ef7f311d76fed1632ca",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ADualShock%204.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-usb-keyboard.svg"
       ],
-      "author": "Evan-Amos"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/a6f0e244371919f248debd0e5511c1ad3f433893a2b37eae5969301348630499.png"
+        "images/72d45ee3e255a64889629e0b6e085d283d6d85e0c41abba198575b70fbc7601d.png"
       ],
-      "file": "commons-intellimouse-explorer-3-0-2014-04-27.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "9bd442653a22108eee420c1a3f6659dbc0cb9570a4778fba81d1099081c2b680",
+      "file": "harkness-apple-usb-mouse.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "a7e1e76012bbdc2cbe5310e21ff7e8bc286946294ee31bade5bd628f10830b2a",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AIntelliMouse%20Explorer%203.0%20-%202014-04-27.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-usb-mouse.svg"
       ],
-      "author": "KylieTastic"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/ccc33d7b4d16ed1038fa40318c443b81f2a53a7b6e33ff87ec43cd16a40a8020.png"
+        "images/2e85028736f9dd51bf2c5d727a34fb80786f4b15cef3fca4c107656d03361b49.png"
       ],
-      "file": "commons-logitech-attack-3.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "b883ea74800234ae7933837247feffaf294819d6869c6417efc01fea576fc4e0",
+      "file": "harkness-dell-l100.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "38d45b359a4071cd21a45a7faf8321532baa81ce6b7b60dc86f1b582232796b7",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20Attack%203.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-l100.svg"
       ],
-      "author": "Diego Salatino"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/c40be6fad1025419e3de229043a5e89bc37b804b9f80fb8c946e0377497a8ffd.png"
+        "images/e91ae0e361232877e19444dcea9173feca05a669d596d855c64768d62366340a.png"
       ],
-      "file": "commons-logitech-f310.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "7d1b5f7f5a34b3fa7bd722c6fb9a62a3e3f7e9222d0f1b091d80017d17865ce3",
+      "file": "harkness-dell-rt7d50.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "6cabaa6c43f9f43432ff59154fb19a29eaed24553b4001a81c8e5119ed1b136d",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20F310.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-rt7d50.svg"
       ],
-      "author": "Wstomsk"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/afbf48fd1fd440deb296c9b78394344df071ccc5cd03c4d595c0f5f0f8e366ec.png"
+        "images/eb422c2416609e1cc749dd972ca1866fc7aca8f70d31596286b3ea1cbf3e2bce.png"
       ],
-      "file": "commons-logitech-f710.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "109f87cb0c3b27ae8a6c8b6f885a26ccd795b4e548bb57ae2103d06261e0005d",
+      "file": "harkness-dell-sk-8115.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "8b43bbfccc31760c3f005d8586c9762bb5fc2fcc9e5e546f7edb398cdf5238be",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20F710.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-sk-8115.svg"
       ],
-      "author": "Wstomsk"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/f82a56ac3f0206175e833639f62ce00fedfcb0988930a09c910381421c43f2b8.png"
+        "images/41115782c2a63b8c697e45b9fe2912a90a5d19c7c565e66f59149888f11acce3.png"
       ],
-      "file": "commons-logitech-g15v2.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "0784a7a7dc606c4fc03c14f6afe7ded6dd3a570b5cfe0ed473859aafd41da840",
+      "file": "harkness-lenovo-thinkpad-keyboard-trackpoint.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "7d5331bb7890558e8ba47404852f6f95d4ff4fb2f95b01a0bfd650440cda7eb5",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20G15v2.png"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-lenovo-thinkpad-keyboard-trackpoint.svg"
       ],
-      "author": "Alphathon"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/f9425f87c945744cc146450db66948cac82c6496b4d01b79a860088efc501a06.png"
+        "images/6e5bdc46374c8f56351b73a769b4844bfa4d8f73f8a2b119dc0a7769d41ed998.png"
       ],
-      "file": "commons-logitech-g35-side-view.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "cbc8556f56162ea343972fcd1e43926a5d92803ee4bc318b76d4593a203c6493",
+      "file": "harkness-logitech-attack-3.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "c50cb80083ed92c393aa92932b28c2cce6edebfa8b8366e376419da293c8ffb7",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20G35%20side%20view.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-attack-3.svg"
       ],
-      "author": "Simon A. Eugster"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/b1b5f159aece642eee059a190050b7f855da4e8e05f40768b81f45bc1ce323c3.png"
+        "images/2f26c1beb35a1e7be9cf2756ee1100c7367cd0dfc1b300dcf1b33662379f5cde.png"
       ],
-      "file": "commons-logitech-g5-2007.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "a79149c4daed9b12655f237c8cf872d93243a126a3d9154e2ed4a99f1709e1bd",
+      "file": "harkness-logitech-f310.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "164a53d86a400fcd0506d67906d4438adf963eb0ba01ea5ba933c183760c6bb1",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech-G5-2007.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f310.svg"
       ],
-      "author": "cncplyr"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/90108361e8c830db78529639675825a97de036501ca05537fad41bfbaafd9739.png"
+        "images/fd5763a74b11fe6a07a05ab113cb88786af6ff491a3ca5c251e3e5bb0eaaf0cd.png"
       ],
-      "file": "commons-logitech-g5-mouse-rust.webp",
-      "license": "CC-BY-SA-2.5",
-      "source": "commons",
-      "source_sha256": "0c78b761720f86fa23141e4f95b9fc2f33577dda17d676206d2ef048b9f5187f",
+      "file": "harkness-logitech-f510.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "485fea1152d9005f16b865a4d40507e426de339604b1e8783de113895f258e61",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech-G5-Mouse-Rust.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f510.svg"
       ],
-      "author": "Red (Wikipédia em inglês)"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/3ac9665d95d6540d587f61e1a455019b0aa879510a13a11bcbf2ad613bbddf07.png"
+        "images/8003e2797d03a69fadea4336484649dbbd25a04b6c6337553ed895367a8dc0ca.png"
       ],
-      "file": "commons-logitech-g710-gaming-keybord.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "a60f53309f198c214806deae90faeb972c731615092f7e09d28a8bd3fdb4d208",
+      "file": "harkness-logitech-f710.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "980fad5636be2ebbb66cd50b7cf45e49bff5d48b6762f9157bfba30bc52eb694",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20g710%2B%20Gaming%20Keybord.JPG"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f710.svg"
       ],
-      "author": "Ryanx7"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/736e0ec5cc6137b05a892beac5ef9e2f1ddaafbf44defa490cf0b8e0d67532aa.png"
+        "images/0d2d792959f4f6305a92b5f95ff437f34872e45383672c66a9380953be3846a8.png"
       ],
-      "file": "commons-logitech-g910-1-2017-01-01.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "6708bdc3587e68ffd0cad8d59003649176500ab7a5d76b1c33b0b830225e8909",
+      "file": "harkness-logitech-g15-refresh.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4814294f2d1344b4b712731a239ff47138c8ef0305ba745dabaffe03e8626d38",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20G910%201%202017-01-01.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g15-refresh.svg"
       ],
-      "author": "FASTILY"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/d0119095eb305cf488a58a112176cd35d6466d6763b8a6b276ba283014b6833e.png"
+        "images/adfd6621bbcdc325f342e78834b97f74b46ee282be45fd16549402a485ab1cfb.png"
       ],
-      "file": "commons-logitech-gaming-keyboard-g15.webp",
-      "license": "Domínio público",
-      "source": "commons",
-      "source_sha256": "64063ab135bb0d9ea2e687f2006ff4c19755ad52ba8c39eb31b2bcba4968c35e",
+      "file": "harkness-logitech-g15.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "5007b208362d6af797cc51323cafa94b8a7bb99ae78915d8bc24741c4e0fc154",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20Gaming-Keyboard%20G15.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g15.svg"
       ],
-      "author": "Original uploader was Der Franke at de.wikipedia"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/f7dba1d11f9cfe59e4e4821303995aabd5a5e1f088f52feac6006b904d0ef459.png"
+        "images/0d9c42ad304adacc6f696923d54dd0fa504bd62325884abc223540c817d5b880.png"
       ],
-      "file": "commons-logitech-k120-keyboard.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "d04673d7567dc86100589f0c72db23aa33cfdf7330b0cfeddb1312ab272752f2",
+      "file": "harkness-logitech-g35.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "3721f45c78d8f465d06b030948c64d8c4c604bb4ea9887c05ab931969321fa9c",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20K120%20Keyboard.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g35.svg"
       ],
-      "author": "TaurusEmerald"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/375bd49bf0708bd6dec2770f456e0ffe1ca0c2138c2821337258a0bd9d26ae07.png"
+        "images/96e22e4241f4777cc0c74adbc597d47a17634e4574d5abb7581aed21928426c7.png"
       ],
-      "file": "commons-logitech-laser-mx400.webp",
-      "license": "Domínio público",
-      "source": "commons",
-      "source_sha256": "379e50c274e7be68e25e37501b917586a33ff329fce8f3f2e0b98943828b45ce",
+      "file": "harkness-logitech-g5-2007.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "d5d53209a105b13a73d52288ea66068faf3600ba1c31c23cbae6e05ca14bd257",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20Laser%20MX400.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g5-2007.svg"
       ],
-      "author": "User:Daniel beardsmore"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/b093dec1102075a0d905202317f1bf2abbaf6cb4ae582d4c51e25a6ec4574b7d.png"
+        "images/fd97e6589ea4c4065c5dba9e13372c3444e9af6fc8eeef4420b09f39286728cf.png"
       ],
-      "file": "commons-logitech-m100-lost-found-wikicon-2017.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "4eb46127e53dd62e17d98e18eeec1dcc1bd61a574aea82df1a1009f6c92af231",
+      "file": "harkness-logitech-g5.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "2f413c6ed8b82bd32f836c5be6840623231a88cec1ee3e6c23c243c03e2ae956",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20M100%20%28Lost%26Found%20WikiCon%202017%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g5.svg"
       ],
-      "author": "Sandro Halank (WMDE)"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/2461a89a814d49b4cbb6a99f16267bf5d533bc8edcd3ae83693bc5c05d720f35.png"
+        "images/e83e19b64eb6a77f9d5dd0de527f91be853b751861d7b79f771b44ad7c430e0b.png"
       ],
-      "file": "commons-logitech-m185-2899.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "91eb49462b25e1b183d430b838323278385f26c059d68413c3d229bb6a908fe8",
+      "file": "harkness-logitech-g710.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "5c28eb00599b3b3b58e81f60f22c2b8091f08726a8794525efaffdb14d65b7cc",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20M185-2899.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g710.svg"
       ],
-      "author": "Raimond Spekking"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/b81162915671555f7146382084bfa57fb5934d2ddbac75ebb0212db7d100d0a0.png"
+        "images/321a72dcad0f07ad18ca724ca95213b2b8ad4f79dc61829deb316eb22ee586e3.png"
       ],
-      "file": "commons-logitech-m570-cropped.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "039ff0304d03989139ced7a199b7ee6cc93fb9e3f9630c7123283475465caa91",
+      "file": "harkness-logitech-g910.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "20608a050c447f314c3442378b03dbdd5b823693b35156d423d9cf68ba12caef",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20M570%20%28cropped%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g910.svg"
       ],
-      "author": "Alexsh"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/9dfd3a7f4809ee2197d4ea2972534469f1d7036f4033559731926252ef4691a4.png"
+        "images/e250d548c15931442afec565a879eb6883abd9381b6fd6ca409b76ba1c31875c.png"
       ],
-      "file": "commons-logitech-mx-300-7121.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "6c5841f25e974a6aca92a8b8ade7df12c89b866f5ad37642ea0e162fe3645783",
+      "file": "harkness-logitech-k120.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "b14ed2177e2796525d7bb04d5621f2294f5dc19964f6930acc2c3b3154c9c302",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20MX%20300%20-7121.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-k120.svg"
       ],
-      "author": "Raimond Spekking"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/97745c9bb3a1bd3b2f0c8557ffdac66e15371f6eddcd7d4b6b309a3c3046e3da.png"
+        "images/0f033831bc77ae215e8fdab46e2f5b54480873610afd5d3d480fd2c16e41789f.png"
       ],
-      "file": "commons-logitech-mx-revolution.webp",
-      "license": "CC-BY-SA-2.5",
-      "source": "commons",
-      "source_sha256": "1efd091bc0d7da3dbcda6abfbc106b0f97dde039a790ebcc7690d2d5fd663036",
+      "file": "harkness-logitech-m100.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "e5d729f0dd88428591f64f932a02401f793bfda5e8fb7aa4baba4c5d448df57f",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20MX%20Revolution.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m100.svg"
       ],
-      "author": "ColinHelvensteijn"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/9c72975861b14518babdebc4877cf60d0f746e5a63f7730cbb3d99dc62b4dcb9.png"
+        "images/53312f866f6955126014a136f54209a6b92d0a41521cfbe2dd77382e0f076086.png"
       ],
-      "file": "commons-logitech-mx518-gaming-mouse-4777334208.webp",
-      "license": "CC-BY-2.0",
-      "source": "commons",
-      "source_sha256": "a77999db531a265cbe26e18660a1e5b442b24fd6acd06df31d30ca77060e0cbc",
+      "file": "harkness-logitech-m185.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4feeed43e8d1e8619eee1cf538ed45447f0fb1d26c780ede129ef86c59cde0b5",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20MX518%20Gaming%20Mouse%20%284777334208%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m185.svg"
       ],
-      "author": "gcg2009"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/9c55ff767fca196f4ea088d3f2c605f95a7726907db0a63a9fd834520e93993d.png"
+        "images/80e823790d4205214f5d3da7aa62570f35321461d859daef818a8e273db5f6cc.png"
       ],
-      "file": "commons-logitech-rumblepad-f510-1.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "7e28055a14442117fd06e5abe4147e49a5bc51d814de5c71c2cc29d0a587b9c6",
+      "file": "harkness-logitech-m570.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "fcd433ec5ef86e69e1037c360685d3c84906c0309b3a9426bfac8afc8be51ff9",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ALogitech%20Rumblepad%20F510%2C%201.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m570.svg"
       ],
-      "author": "Morn"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/7013f498085146ac91af6f56a76e8c026c70ab59cbbfc398e6f953b28b6b2b03.png"
+        "images/fa834a505851252389429fdc1f84b1f4ad04e8ff0eaf9f0bbbe16bc0d6652da8.png"
       ],
-      "file": "commons-magic-mouse-2-2018-05-06.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "5a7b1d569f3f035113d51941e9cd774d420582dd8cc0437fdcac9cea6b1a193f",
+      "file": "harkness-logitech-m705.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "e536292b0cac1c9fa531573f844e7f2be3d5a0be86a941681369b87bce9f7028",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AMagic%20Mouse%202%202018-05-06.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m705.svg"
       ],
-      "author": "FASTILY"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/86e1e57b9f92eb3ebae1f0e8a1cf8f4abbb23d90ab76a82d2c5039bad543beea.png"
+        "images/29c386f37d3b0aeb24b92a9891b59b7841d0db5d2fed5c910d0664ea6c885286.png"
       ],
-      "file": "commons-microsoft-intellimouse-explorer-40a.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "1661c98d6d575e2052451b2ef7c35d4482a4b9333d7a54ad42ffe3420d5847d1",
+      "file": "harkness-logitech-mx-revolution.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "c6ed545a358969a1e03826acf0a19aafadb34324b9724566e2fe688633150e57",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20IntelliMouse%20Explorer%2040A.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx-revolution.svg"
       ],
-      "author": "Nzeemin"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/2b26d54d1b0ece6910f5a1177528c8bfb0074e15bc376ac3806b14fa5a328d67.png"
+        "images/8393d80076e5e9f8f9d3a144f0d9a55ccf5feee61a15693345ce113e184565a7.png"
       ],
-      "file": "commons-microsoft-natural-ergonomic-keyboard-4000.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "6470aa8933e0ed08236ae1a284a9facb88868bb0299f0e9d2b9df1bb45397f47",
+      "file": "harkness-logitech-mx300.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1a26313aedbc643a6ffc2af28e7e2674d9c641fa1af9c17df93fc5f512d12b70",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Natural%20Ergonomic%20Keyboard%204000.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx300.svg"
       ],
-      "author": "Mliu92"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/ec9eacee26d39468430ee8501e3d1a0c79cf6767947965aad18d5c833bfa0739.png"
+        "images/904797114e2d39118a3fb90f331c9626d4c2cea0f6456cfcc0b03375a64284a8.png"
       ],
-      "file": "commons-microsoft-pro-intellimouse-1.webp",
-      "license": "CC0-1.0",
-      "source": "commons",
-      "source_sha256": "1d00d221c5ac9d92f06fbbe27b016877b4282bd98a00847c4348775344a34bd6",
+      "file": "harkness-logitech-mx400.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "aa3f1309f784169a7605af4895b3538aabc970edaff96e476e5acdf5de560741",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Pro%20IntelliMouse%20--%201.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx400.svg"
       ],
-      "author": "Pathfinbird"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/d31a989a7b0f9bedc4384dc72837cc1dafd24c069c748ea870bb6a36ed2d7b44.png"
+        "images/9fb0eacbbe8b46f65a5e23a7148ef6157db5d923e61ebda8a4ba7ff7ce6d27d1.png"
       ],
-      "file": "commons-microsoft-sidewinder-mouse-2636593023.webp",
-      "license": "CC-BY-2.0",
-      "source": "commons",
-      "source_sha256": "4741b22083b54247e6a0260dc7fdb22f3f0299ce660f1e1e1ebffa5271a8fe56",
+      "file": "harkness-logitech-mx518.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "a3662fd42d722c41d0988437bc593297cc1b34165d61575371c53868f69fc477",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Sidewinder%20Mouse%20%282636593023%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx518.svg"
       ],
-      "author": "Robert from Zoetermeer, Netherlands"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/099a37d5798f9d0c34778378c5618e77074d8c2804e0dd52ff7a92bb5c00b684.png"
+        "images/59046f5f4ced5ecd1276dc3a4a1038404793c5b50b79ee6e7272d2b7a9787b60.png"
       ],
-      "file": "commons-microsoft-sidewinder-x5-adjusted.webp",
-      "license": "CC0-1.0",
-      "source": "commons",
-      "source_sha256": "c2f826029167cdbb199ebbaa703cbd354a2c54db0f26df2d4f2c0d7b81a359fe",
+      "file": "harkness-microsoft-digital-media-pro.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "f33396b30086ae5097f6c3b3cee879ae07cab30e20caa5797e853cebe8d480e7",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Sidewinder%20X5%20%28adjusted%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-digital-media-pro.svg"
       ],
-      "author": "Hanno Böck"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/579833b13e34cf147042d9bf019cb6ec0a9ac11ab7c45187cf468b1d8e5df0f6.png"
+        "images/a22df2b951deac3d430d62d33643e764277190e0f91509a9a27aae1a1e17759c.png"
       ],
-      "file": "commons-microsoft-wired-keyboard-200-5454.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "93e77f1522416558a6c8ae2499f381a066d769a0581a41500c63d17bc725552c",
+      "file": "harkness-microsoft-intellimouse-explorer-3.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "3a9cac186bcc3f6f46b27d3c074a03b1886735608021b3e20f42c08794c0799e",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Wired%20Keyboard%20200-5454.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-intellimouse-explorer-3.svg"
       ],
-      "author": "Raimond Spekking"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/0992bbb126e88d806951f719625678d79a7c40efda6fce78a6ecb9b547f6a8e7.png"
+        "images/e3469e4b4f86908395485725d452f5a3f78ca0fb697ba66fb1912f67452a7f7a.png"
       ],
-      "file": "commons-microsoft-xbox-one-controller.webp",
-      "license": "Domínio público",
-      "source": "commons",
-      "source_sha256": "e34f5488e5579190eeb2c43f4971a19cee4d5981ead0c3444ff0162108198d81",
+      "file": "harkness-microsoft-intellimouse-explorer-4.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "dd2c7befacc89836f77f77efeaa281f22056ca08794c427b0522729cbfc9e352",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AMicrosoft-Xbox-One-controller.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-intellimouse-explorer-4.svg"
       ],
-      "author": "Evan-Amos"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/7059403f63c44a9f738a44ed7752b80228b6270f42aba38ea79752b825427b55.png"
+        "images/ddcb5547d7b0db79dbdaae98482f110f308cfc86e7dcc2be61b37719a4d6f643.png"
       ],
-      "file": "commons-ms-digital-media-pro-keyboard-model-1031.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "297bec0377e9f9e87811fbefb2d0a758180aebf9e73f2f8e6f36971cd52111a9",
+      "file": "harkness-microsoft-intellimouse-optical.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "8e4c5940d0fcba344a41c69a811181a98d838069ab86d699e5df3e55d36d75d0",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AMS%20Digital%20Media%20Pro%20Keyboard%20Model%201031.JPG"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-intellimouse-optical.svg"
       ],
-      "author": "BrokenSphere"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/00be2ef479a7978be6e7f8f6adb25c80125f9a6fec4a46f5a95485882132c0f7.png"
+        "images/111cdf487eeea3b7860554c71066a20b052e5ef6b470a91cd298688d06d27622.png"
       ],
-      "file": "commons-ms-ff2-joystick-3839550620.webp",
-      "license": "CC-BY-SA-2.0",
-      "source": "commons",
-      "source_sha256": "499cb0279c253d67af6b82c882052456bdd1bf18f48382d405f4e3e5faacb8c1",
+      "file": "harkness-microsoft-natural-ergonomic-4000.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1a08fe5b99fa589389681905ab10ae37717d383386bb056c07382e6e9c110bd4",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AMS-FF2-JoyStick%20%283839550620%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-natural-ergonomic-4000.svg"
       ],
-      "author": "Oliver Mezger"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/2d377d7c44126d1496ecd2b0ccad96d7dbcad02dc4db635f1aabeacb2f6f688e.png"
+        "images/ee1478af2930727635bf10fad2132955ba1cef67073ec8551d7abb69671d0dee.png"
       ],
-      "file": "commons-playstation-5-dualsense-controller-in-midnight-black-2026-02.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "b6aec6b0895ae3d4c025b70081f2e476ad7943a09865846d50bb2f0c1261e81e",
+      "file": "harkness-microsoft-pro-intellimouse.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "85dd6157274d273e67e002f7ac6f97ca3260dc360ab649667d3dfba07bba9d9e",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3APlaystation%205%20DualSense%20controller%20in%20Midnight%20Black%2C%202026-02-07%20%28front%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-pro-intellimouse.svg"
       ],
-      "author": "Chris Woodrich"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/22f47bdc2a7638d3073d8b1834f6864955c7bd7fa5423c6ae2d5210854316185.png"
+        "images/0a1e82ae0d8f66d2ab2960c87d41ac371f4de5135cdf186842f3545c6d1d6685.png"
       ],
-      "file": "commons-razer-abyssus-v2-1-2017-03-13.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "77bf5fbbf4db8df1ec7e6c00dea0150a43aac063141ec619749e324285850e92",
+      "file": "harkness-microsoft-sidewinder-force-feedback-2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "a117c98732f995caecf374cbdca5ba7d1d9f85135ee5736745fd7a098d63d1b0",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20Abyssus%20v2%201%202017-03-13.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-force-feedback-2.svg"
       ],
-      "author": "FASTILY"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/8d51a300a25df24dbb6b0069289e63ac7de9fcb6ed500bab3633ad4b824b87f8.png"
+        "images/d72c54b15eab9d591055002e5852a3fe10211540cc858f29f794f880068a7df5.png"
       ],
-      "file": "commons-razer-blade-stealth-late-2017.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "7e6ec3dbd776a47403b9b2b664b866028aa3dadbf84bc0160924a6aa940e2467",
+      "file": "harkness-microsoft-sidewinder-mouse.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "ba06c85e07e7fc96f21eaa3123617affaf13ce5e87abfc4ce3a938c20bebdbe1",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20Blade%20Stealth%20Late%202017.png"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-mouse.svg"
       ],
-      "author": "Limiteddays"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/e8c9ecf82fd0c45e730dfa4553c3ceaf11b8b5ed852cb202c415c03d29519283.png"
+        "images/2edf8df3ed78c4aab26ccbdd196ef179ce290417a9bdc10ea76db5d40fa4e4ae.png"
       ],
-      "file": "commons-razer-deathadder-2013-edition-front-oblique-ar-16to10-fs-pnr.webp",
-      "license": "CC-BY-SA-3.0-AT",
-      "source": "commons",
-      "source_sha256": "24553e95ab528f8093e609dab31255157a2585c2c32c11e65c0f2da25993fb88",
+      "file": "harkness-microsoft-sidewinder-x5.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "66f24c0125c59e4736142015b7bb6e1a222103a39613bf48c2c7930f604edf18",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20DeathAdder%202013%20Edition-front%20oblique-ar%2016to10-fs%20PNr%C2%B00400.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-x5.svg"
       ],
-      "author": "D-Kuru"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/d4fe7eff806d76ab289d83438ac631719196710e26ad1d539c25247bcc1136cd.png"
+        "images/dfc80bb3c1534e723d5b8ce4f546dd4fd12dfc668a063306e8ed9f33a8ff4b08.png"
       ],
-      "file": "commons-razer-deathadder-chroma-1-2017-01-01.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "9ba6b6f116fdea0195759574736fbb9d0517444a67b9ac23cc89e0e481382163",
+      "file": "harkness-microsoft-wired-keyboard-200.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1de9569913f0fc360b5838b10069b24875a6cbcee3c9d54b1ea5ce4d65c9fee6",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20Deathadder%20Chroma%201%202017-01-01.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-wired-keyboard-200.svg"
       ],
-      "author": "FASTILY"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/51884b93f119484388d6639e9b08bf1d704409fe3078febd219af5b4adbd6c77.png"
+        "images/f5064a8ddc61c1d287db0c85ba2016cf76900b2361cf3ef50750fffb73c706d5.png"
       ],
-      "file": "commons-razer-deathadder-elite-top-pnr-0466.webp",
-      "license": "CC-BY-SA-3.0-AT",
-      "source": "commons",
-      "source_sha256": "27b2ea42b5c0ebc2b7506832a6509f4e41f5f579c11bc6b57fe599f7b7eeb92f",
+      "file": "harkness-microsoft-xbox-360-wireless.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "68d094cabb885729b37483234d82149fdb9a061d31c190a2961a17cacfe47598",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20DeathAdder%20Elite-top%20PNr%C2%B00466.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-360-wireless.svg"
       ],
-      "author": "D-Kuru"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/0491e13d06622f0a07b16410f5fc4a4f82cc1ee9363f687dbe27cc861aa2f163.png"
+        "images/63da9a4d14a263506d36fbcf1d9c6f72fb8ad83a1b8272c3943f06c6a3e87a5f.png"
       ],
-      "file": "commons-razer-deathadder-v2-pro-wireless-on-a-mousepad.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "9ce10d538d4310113941915521879bc11caf98d3cc37ad587d6a929fb53902ef",
+      "file": "harkness-microsoft-xbox-360.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1fb305987eb10e765bb7e01e9a5dad5704437400d48c7dd901a0b94da7c422c2",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20DeathAdder%20V2%20Pro%20Wireless%20on%20a%20mousepad.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-360.svg"
       ],
-      "author": "FingerWiki"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/f6740dce96120f00e4f0478cebd7f085aaa78c86baef668d4b3412346b1a674d.png"
+        "images/a82c367b7195563accd1eaec6bdf4bc2863c1ed419a987d52159cb8f26623ef9.png"
       ],
-      "file": "commons-razer-mamba-1-2017-01-01.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "c493b0c4f65fcdff5a893b5aa3c293f1556261d4156895e4e8e69b99d96f9321",
+      "file": "harkness-microsoft-xbox-controller-s.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1341e0b1cb29cfcf7ac19733d36d7d2eb952e65952b65c2b301786ac55b546d5",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20Mamba%201%202017-01-01.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-controller-s.svg"
       ],
-      "author": "FASTILY"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/98bd3d295c3baabf893bf5355f32cc8195d1756c0d3338cf2775a20aeedaee49.png"
+        "images/f8a38101bc32b2dfe62ad78d370721c580f552297ca289efea20e5c412b9c98d.png"
       ],
-      "file": "commons-razer-naga-2014-mmo-gaming-mouse-14714867599.webp",
-      "license": "CC-BY-2.0",
-      "source": "commons",
-      "source_sha256": "9234506fa031dbb533beb02a16f20fe292035c47d924481a39a17871a8318262",
+      "file": "harkness-microsoft-xbox-duke.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4ed6aba2b254cbf9bcbf1e2b6562ff41b6b3f5216925b68208fe9a2e55487510",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%202014%20MMO%20Gaming%20Mouse%20%2814714867599%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-duke.svg"
       ],
-      "author": "osman gucel"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/c729c348776b39e57d1d02c819cfcd201d25d18433003b2b066a9fb734f557c9.png"
+        "images/b02bcc00b71a1b289c7e6240335de1d6e16dae412f91dcffa51a5455990285c6.png"
       ],
-      "file": "commons-razer-naga-chroma-1-2017-01-01.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "5f1e80d82f6cedc853c9c3e04928d32d6a24a03991bfd0948471e893f0a86658",
+      "file": "harkness-microsoft-xbox-elite-series-2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "ea065342a3302d9bb40976cce27832eac47d6e01b43bbefc877cbdca75f6ca35",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%20Chroma%201%202017-01-01.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-elite-series-2.svg"
       ],
-      "author": "FASTILY"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/ef0c80118f2b44e0598599dd88c6a821f68ead7154e6255d5705f58a67f8cd4c.png"
+        "images/8620a88fa88df4eba47e02b0cf71272942b5017ddbbaf6ee6d69e67025d072bf.png"
       ],
-      "file": "commons-razer-naga-classic.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "ab74acbb4144698f77e13ef75025585c8584e14906b7fd9a9724e76c56b07815",
+      "file": "harkness-microsoft-xbox-one-elite.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4cacbb3308f18e1fac838240275d342a67a15d46b8eab19e9ac542e9fdd5a868",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%20Classic.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-one-elite.svg"
       ],
-      "author": "Fugitron"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/0797a895d1493b77af85f93032d08b2a309950dc35fb265bc50e53aa2243a3d2.png"
+        "images/82ac13af430cf7779e14eb46e964844dba54ec51afe3241370ba90e7c7e3e682.png"
       ],
-      "file": "commons-razer-naga-epic-chroma-top-view.webp",
-      "license": "CC-BY-3.0",
-      "source": "commons",
-      "source_sha256": "ed9b5541fc4da15b98ea8a4eefc766a51e0e13d9145ee02332d6430dcc8d3578",
+      "file": "harkness-microsoft-xbox-one-s.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "b191d164ecb0a6a0bb7e3354292238361258170f5ef4ddf61fbde3de8e7155e2",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%20Epic%20Chroma%20top%20view.png"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-one-s.svg"
       ],
-      "author": "XtremeHardware on YouTube"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/a3fc30e5b7243d7ee1074e44ff0196539eb5c4b2514554ed166695d2809ac10b.png"
+        "images/030ec5222ce9b50b764862586949cbb731c40e58ae476102d8d07dc1ca912f84.png"
       ],
-      "file": "commons-razer-naga-hex-green-with-razer-mousepad.webp",
-      "license": "CC-BY-3.0",
-      "source": "commons",
-      "source_sha256": "2f52b33b2e8560b980e67fb1553bd18ff143390e1de86d0572210c669b856294",
+      "file": "harkness-microsoft-xbox-one.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1d2a5b94eb7c581f4f985f6c2c98b0f45028acdf97f532dd22f81684c589fa5f",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%20Hex%20Green%20with%20Razer%20mousepad.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-one.svg"
       ],
-      "author": "дмитрий дугин on YouTube"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/9fd314b2b8e01dead05741ba6862926b66df65a428f44a4ca2789eed5dac5bb0.png"
+        "images/cdccfd6ad82ce75a5f3c94e7b8d04f6ef34465f46bd62c9e2b0155a442edf3eb.png"
       ],
-      "file": "commons-razer-naga-hex-v2-side-on.webp",
-      "license": "CC-BY-3.0",
-      "source": "commons",
-      "source_sha256": "cbad0539cea9393d3190064dcf89f2814e63ae1fa4234ee4f92e2563afca1172",
+      "file": "harkness-microsoft-xbox-series.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "f5fc14b7d6d1a98bec053b49c8e403f23ea805931bf6278c2f45d4ea7a4a35b8",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%20Hex%20v2%20side%20on.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-series.svg"
       ],
-      "author": "GamersNET on YouTube"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/39467e1859171c0b4a5df0e5f88abb2b03d4acc4fca61ddb9adaf2410e2d6e4d.png"
+        "images/a33d36099ad2b7d7d953507e6edea4c07c5d9b0662a239bd724fa85aa3d893ce.png"
       ],
-      "file": "commons-razer-ornata-chroma-keyboard-top-pnr-0463.webp",
-      "license": "CC-BY-SA-3.0-AT",
-      "source": "commons",
-      "source_sha256": "a1739a1da7cb9f08d632e3262f747d931af0663c789b587c6f05e165f7f0130f",
+      "file": "harkness-razer-abyssus-v2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "3a6387a007c8c59ad0ccb62f2392ed93fa4a5c76cd9ba0692e6660b41fcea709",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3ARazer%20Ornata%20Chroma%20keyboard-top%20PNr%C2%B00463.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-abyssus-v2.svg"
       ],
-      "author": "D-Kuru"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/1d025d6bb8c5ab66c6e41feed3cc3b77f1d206c9c3b735e82039db92c9368a10.png"
+        "images/b38a2ade9981861c8d9ad6fde546d53fd815279d4017252a9c8b1afb133c2431.png"
       ],
-      "file": "commons-thinkpad-2009-usb-keyboard-4353301689.webp",
-      "license": "CC-BY-2.0",
-      "source": "commons",
-      "source_sha256": "b6e4a54f15fa44444d3cc4fe6a27e676d09ec26ea782ea01f7182250d2de8854",
+      "file": "harkness-razer-blade-stealth-late-2017.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "c59ccb3843aef4de30905b95ec66d0d20062b670d3c12bc22a3ae0d342e67e6d",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AThinkPad%202009%20USB%20keyboard%20%284353301689%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-blade-stealth-late-2017.svg"
       ],
-      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/c08bcf78abe1fab5b2103f5dbbb4bc1d74598a36b1412832dac94d05a0d7dbf0.png"
+        "images/101b9246ca2aad41dbbe6f93a39b12e0a8e24264c82f9bdd0dc3b94f80249006.png"
       ],
-      "file": "commons-xbox-360-wired-controller.webp",
-      "license": "Domínio público",
-      "source": "commons",
-      "source_sha256": "9b8fbe1217830fa67a9fd446c89c477dec137def50196b46df41075d131b119d",
+      "file": "harkness-razer-deathadder-2013.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4b53ac97697117a9a3b25d04806c6bc73f71a300442f48843f7bac05ff5ae090",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AXbox-360-Wired-Controller.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-2013.svg"
       ],
-      "author": "Evan-amos"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/715ee54abe788e220ec09a9a356595d75e42e03aeee3320b39bb547195cc7fac.png"
+        "images/a74f0a1e7b41ab8b63fcba934d470b3f8dd14aefc25e44a3fd3f7fd705d2fe71.png"
       ],
-      "file": "commons-xbox-360-wireless-controller-white.webp",
-      "license": "Domínio público",
-      "source": "commons",
-      "source_sha256": "03b2324f6fc2462237a22fa1aa867a700bc1a1ef298b00742b7e738095669bf1",
+      "file": "harkness-razer-deathadder-chroma.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "49ffb4c34235ee8cf35a44b2dd5a975e20cb4c16a73047fb8db41e34f41c8a61",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AXbox-360-Wireless-Controller-White.png"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-chroma.svg"
       ],
-      "author": "Evan-amos"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/a2795d59964ac1bf5842c8897663d0c441a1df3ccbea565eeb81a7d692eb9761.png"
+        "images/396523b26c0547d6176fb61d8b964089cc84a63abe7f0bf9c10a2b2da1026508.png"
       ],
-      "file": "commons-xbox-duke-controller.webp",
-      "license": "CC0-1.0",
-      "source": "commons",
-      "source_sha256": "5219edd8c985c91e58ef016c35cbb7b075039124414f67871f371a74936e428d",
+      "file": "harkness-razer-deathadder-elite.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "86311bfa9aed43c503c540cc9dc72dc8efa07936d4083812ca93eaab029b409e",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AXbox-Duke-Controller.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-elite.svg"
       ],
-      "author": "Evan-Amos"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/159ab4a4a948b369f9f73a5a50ee3767cd40d637f7c8642c0cade045bf5ec02f.png"
+        "images/3d269b087479bc1a1b1f3301c2eddd2e13555a6158c62ba1be39d30335b68ae1.png"
       ],
-      "file": "commons-xbox-one-elite-controller-front.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "8d161deffac012a3c1dbeb431beff46b8f0724c2e5cc9c27d96c4d66fab00661",
+      "file": "harkness-razer-deathadder-v2-pro.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "761cba6847a8a6b9b379bfee819a25300eaf442a56a152dfa9640790c4c64f1d",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AXbox%20One%20Elite%20Controller%20%28front%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-v2-pro.svg"
       ],
-      "author": "Mliu92"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/3ae47077e9f21fdd91753058a56fda1eee29eb2d57e07d05b8a3343a126a2019.png"
+        "images/606b65dc621025b634814b2488732e93bf0d1da027dba54094c60c1375cc1947.png"
       ],
-      "file": "commons-xbox-one-elite-wireless-controller-series-2-model-1797.webp",
-      "license": "CC-BY-SA-2.0",
-      "source": "commons",
-      "source_sha256": "436d43981fb10c39ec8087dde09371f69c0d1e3d125636c9398e7b83a626ea99",
+      "file": "harkness-razer-mamba-tournament-edition.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4f4a7e9c6be55f8a2e82beddf26f2afd78efa84c84a80d520a62f4a6eec08586",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AXbox%20One%20Elite%20Wireless%20Controller%20Series%202%20%28Model%201797%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-mamba-tournament-edition.svg"
       ],
-      "author": "mliu92"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/923d6069e023f085cc3ef8adcfddf6dab34c1b2c7a7fcdbf6ca387339e12effc.png"
+        "images/1e9ec3760027c7a352b2e8f2cd0595b0f80880f65ce2507c3cae19a84b8a935b.png"
       ],
-      "file": "commons-xbox-one-s-x-controller-model-1708-cropped.webp",
-      "license": "CC-BY-SA-3.0",
-      "source": "commons",
-      "source_sha256": "a4f232b70adffdbd3d9ffe161cf98b4b47658610b9e6b7de3d0aac81b6e997f1",
+      "file": "harkness-razer-naga-2014.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "a10335366c0d9ab601c4aa9dc13a3e738a527af1d3040fae95057acea9669f91",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AXbox%20One%20S%20%26%20X%20controller%20model%201708%20%28cropped%29.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-2014.svg"
       ],
-      "author": "DavidLoveXbox"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/3430b3eec665971b065280c5bbd5dd681115df6864c38890b7ff751390ce9385.png"
+        "images/02b2648343c49b086a4f79300c5e177feb576c05a94e9513f02e4402d8b220a2.png"
       ],
-      "file": "commons-xbox-s-controller.webp",
-      "license": "Domínio público",
-      "source": "commons",
-      "source_sha256": "25b1bfbe517e96b2116483229ab74d8126376f86f605fcde7e02777936003e98",
+      "file": "harkness-razer-naga-chroma.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "f66f3ea85bfce822d03c949a8619cd5ab4ce614895eaaa838637b455a3e2cdf5",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AXbox-s-controller.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-chroma.svg"
       ],
-      "author": "Evan-Amos"
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
-        "images/02409e2d4577597fd213ae79c78d166b51b7235905baf60694d1f3d1607b7389.png"
+        "images/5bc562ba2b0b0aff5dad1a5e75bf2427b44d830bc3da423c87421f487481f2ef.png"
       ],
-      "file": "commons-xbox-wireless-controller-carbon-black.webp",
-      "license": "CC-BY-SA-4.0",
-      "source": "commons",
-      "source_sha256": "d9a91f22a584564d417a83c11ae3b7936817db01b2de5acba90369e522a75138",
+      "file": "harkness-razer-naga-epic-chroma.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "df7db90cab43faa179dc349649190f53cfc38b7338c14f1eea53e63b41a0dc1f",
       "upstream": [
-        "https://commons.wikimedia.org/wiki/File%3AXbox%20Wireless%20Controller%20Carbon%20Black.jpg"
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-epic-chroma.svg"
       ],
-      "author": "Der. Bellemer"
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/e9dbbcb5357f39cd7cd4d8b72ffcd61ee271b3036de9e8e2762f74b6e7ea4581.png"
+      ],
+      "file": "harkness-razer-naga-hex-v2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "0b8b657681d71789f01858fd47b861f434cdd285596ed954c09acb4b0e014dad",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-hex-v2.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/1f376952c45a09a24081a04783a9211071ca695aefcb7052386ec795e63daa03.png"
+      ],
+      "file": "harkness-razer-naga-hex.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "d4d8542c72a8f8442c8147b18bfd97efd7b901f57595e7042d5a59cb097a1f75",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-hex.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/cf8c306b86618d225f1be6133d840a1aa60ede5e893e70e2a7a98a17d7c4725f.png"
+      ],
+      "file": "harkness-razer-naga.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "2ecf8412a5d77736b30829ba085a5392e1e1fd51e0824bc1364a14711243b430",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/79ca4d3784b941b11277c5969e63df0915d8408e5e7599bfced2b7322856a8e6.png"
+      ],
+      "file": "harkness-razer-ornata-chroma.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "bcad25ba01c77f3ba0839ee423cd7e66dd18d7d8873c68ad2757216037b44c13",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-ornata-chroma.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/141fec6f7879545518b3fca21c2db91c7d0478af6ea38e25a223a401d99c4046.png"
+      ],
+      "file": "harkness-sony-dualsense-edge.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4b638f0104422758020906743e3adee28dcca8518e9f7fe9a7534db8d494b500",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualsense-edge.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/ee49e351e1bda6dae70bcb7741f7b94db8065b22dfa22f53054363e97d836a31.png"
+      ],
+      "file": "harkness-sony-dualsense.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "6f5d48a7bd31f37db62746dcb6b04366d273c33ecbc27db49be57e83894db073",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualsense.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/f8ad14644de3c2a999240d2afad26d585d2abc0376cb8a523ac2626c5649b5d1.png"
+      ],
+      "file": "harkness-sony-dualshock-4-zct1.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "176bc8b78dad59c6277725ae09ec3f7e79aa6166b4547cbf84e9a2441370cc94",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualshock-4-zct1.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/d1378b8a4e8a0a96f436e996a6856d5b90ac0f47a036da8935c1878de9da760b.png"
+      ],
+      "file": "harkness-sony-dualshock-4-zct2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "2878eccdbaf525a4ab95066b8badcc20dc39a68aefa3af43e19bc4e07ed6e389",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualshock-4-zct2.svg"
+      ],
+      "author": "Harkness"
     },
     {
       "derived_pngs": [
@@ -8470,10 +8470,10 @@
       "license_text": "LICENSES/upstream/polychromatic.txt",
       "url": "https://github.com/polychromatic/polychromatic/tree/9baaec5e5e210955e0cdc332b26b52e04146fe06/"
     },
-    "commons": {
-      "license": "Per file, see image_sources",
-      "license_text": "LICENSES/upstream/commons.txt",
-      "url": "https://commons.wikimedia.org/wiki/"
+    "harkness": {
+      "license": "CC-BY-4.0",
+      "license_text": "LICENSES/upstream/harkness.txt",
+      "url": "https://github.com/euth006/HarknessHIDLib/tree/main/third_party/image_sources/harkness/"
     }
   }
 }

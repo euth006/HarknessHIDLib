@@ -4,15 +4,15 @@
   ],
   "id": "razer-deathadder-2013-acb2be3aeb",
   "imagem": {
-    "autor": "D-Kuru",
-    "licenca": "CC-BY-SA-3.0-AT",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20DeathAdder%202013%20Edition-front%20oblique-ar%2016to10-fs%20PNr%C2%B00400.jpg",
-    "sha256": "e8c9ecf82fd0c45e730dfa4553c3ceaf11b8b5ed852cb202c415c03d29519283"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-2013.svg",
+    "sha256": "101b9246ca2aad41dbbe6f93a39b12e0a8e24264c82f9bdd0dc3b94f80249006"
   },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder 2013",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

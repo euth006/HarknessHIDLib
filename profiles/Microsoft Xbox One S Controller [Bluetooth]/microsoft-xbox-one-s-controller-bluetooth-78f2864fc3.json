@@ -6,15 +6,15 @@
   ],
   "id": "microsoft-xbox-one-s-controller-bluetooth-78f2864fc3",
   "imagem": {
-    "autor": "DavidLoveXbox",
-    "licenca": "CC-BY-SA-3.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AXbox%20One%20S%20%26%20X%20controller%20model%201708%20%28cropped%29.jpg",
-    "sha256": "923d6069e023f085cc3ef8adcfddf6dab34c1b2c7a7fcdbf6ca387339e12effc"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-one-s.svg",
+    "sha256": "82ac13af430cf7779e14eb46e964844dba54ec51afe3241370ba90e7c7e3e682"
   },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox One S Controller [Bluetooth]",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

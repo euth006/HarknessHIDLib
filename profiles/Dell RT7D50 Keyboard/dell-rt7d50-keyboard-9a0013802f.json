@@ -4,15 +4,15 @@
   ],
   "id": "dell-rt7d50-keyboard-9a0013802f",
   "imagem": {
-    "autor": "Daniel beardsmore",
-    "licenca": "Domínio público",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ADell%20RT7D50%20--%20top.jpg",
-    "sha256": "807dcdaf84eb294b6e0deb50ecc6d9a05a215b6aa91a8cfc5a9761ff77114bc3"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-rt7d50.svg",
+    "sha256": "e91ae0e361232877e19444dcea9173feca05a669d596d855c64768d62366340a"
   },
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "RT7D50 Keyboard",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

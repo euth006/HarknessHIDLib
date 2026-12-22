@@ -1,9 +1,9 @@
 # Logitech MX Revolution Cordless Mouse
 
-<img src="../../images/97745c9bb3a1bd3b2f0c8557ffdac66e15371f6eddcd7d4b6b309a3c3046e3da.png" alt="Logitech MX Revolution Cordless Mouse" width="360">
+<img src="../../images/29c386f37d3b0aeb24b92a9891b59b7841d0db5d2fed5c910d0664ea6c885286.png" alt="Logitech MX Revolution Cordless Mouse" width="360">
 
 **Categoria:** Mouse  
 **Conexão:** Sem fio  
 **VID:PID:** `046D:C525`
 
-Imagem: ColinHelvensteijn · CC-BY-SA-2.5 · [origem](https://commons.wikimedia.org/wiki/File%3ALogitech%20MX%20Revolution.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx-revolution.svg)

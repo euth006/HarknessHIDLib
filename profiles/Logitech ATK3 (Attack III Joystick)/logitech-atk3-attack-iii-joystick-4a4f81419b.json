@@ -4,15 +4,15 @@
   ],
   "id": "logitech-atk3-attack-iii-joystick-4a4f81419b",
   "imagem": {
-    "autor": "Diego Salatino",
-    "licenca": "CC-BY-SA-4.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20Attack%203.jpg",
-    "sha256": "ccc33d7b4d16ed1038fa40318c443b81f2a53a7b6e33ff87ec43cd16a40a8020"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-attack-3.svg",
+    "sha256": "6e5bdc46374c8f56351b73a769b4844bfa4d8f73f8a2b119dc0a7769d41ed998"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "ATK3 (Attack III Joystick)",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

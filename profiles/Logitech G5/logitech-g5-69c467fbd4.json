@@ -4,15 +4,15 @@
   ],
   "id": "logitech-g5-69c467fbd4",
   "imagem": {
-    "autor": "cncplyr",
-    "licenca": "CC-BY-SA-3.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech-G5-2007.jpg",
-    "sha256": "b1b5f159aece642eee059a190050b7f855da4e8e05f40768b81f45bc1ce323c3"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g5-2007.svg",
+    "sha256": "96e22e4241f4777cc0c74adbc597d47a17634e4574d5abb7581aed21928426c7"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G5",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

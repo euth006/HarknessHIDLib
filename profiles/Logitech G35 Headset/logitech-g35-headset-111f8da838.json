@@ -4,15 +4,15 @@
   ],
   "id": "logitech-g35-headset-111f8da838",
   "imagem": {
-    "autor": "Simon A. Eugster",
-    "licenca": "CC-BY-SA-3.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20G35%20side%20view.jpg",
-    "sha256": "f9425f87c945744cc146450db66948cac82c6496b4d01b79a860088efc501a06"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g35.svg",
+    "sha256": "0d9c42ad304adacc6f696923d54dd0fa504bd62325884abc223540c817d5b880"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G35 Headset",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

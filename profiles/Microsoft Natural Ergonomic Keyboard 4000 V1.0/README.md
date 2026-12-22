@@ -1,9 +1,9 @@
 # Microsoft Natural Ergonomic Keyboard 4000 V1.0
 
-<img src="../../images/2b26d54d1b0ece6910f5a1177528c8bfb0074e15bc376ac3806b14fa5a328d67.png" alt="Microsoft Natural Ergonomic Keyboard 4000 V1.0" width="360">
+<img src="../../images/111cdf487eeea3b7860554c71066a20b052e5ef6b470a91cd298688d06d27622.png" alt="Microsoft Natural Ergonomic Keyboard 4000 V1.0" width="360">
 
 **Categoria:** Teclado  
 **Conexão:** USB  
 **VID:PID:** `045E:00DB`
 
-Imagem: Mliu92 · CC-BY-SA-3.0 · [origem](https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Natural%20Ergonomic%20Keyboard%204000.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-natural-ergonomic-4000.svg)

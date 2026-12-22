@@ -1,9 +1,9 @@
 # Dell Model L100 Keyboard
 
-<img src="../../images/26d6efe6a2afaa45372ce0dc2632a436d83c22965c27cf02fa7247fe1af046dd.png" alt="Dell Model L100 Keyboard" width="360">
+<img src="../../images/2e85028736f9dd51bf2c5d727a34fb80786f4b15cef3fca4c107656d03361b49.png" alt="Dell Model L100 Keyboard" width="360">
 
 **Categoria:** Teclado  
 **Conexão:** USB  
 **VID:PID:** `413C:2105`
 
-Imagem: Daniel beardsmore · Domínio público · [origem](https://commons.wikimedia.org/wiki/File%3ADell%20L100%20--%20top.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-l100.svg)

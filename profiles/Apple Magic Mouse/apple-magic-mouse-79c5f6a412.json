@@ -4,15 +4,15 @@
   ],
   "id": "apple-magic-mouse-79c5f6a412",
   "imagem": {
-    "autor": "Johannes Blau",
-    "licenca": "Domínio público",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AApple%20Magic%20Mouse.jpg",
-    "sha256": "cb226214c2f94edd6c76961aeefe11e2446601678eb120de12c2775ebd0e51be"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-mouse.svg",
+    "sha256": "0db6f790eb28a32f72d3bd68ee31061b1d01b8d4c6a3f42554e2676c80c007f0"
   },
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Magic Mouse",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

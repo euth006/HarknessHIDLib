@@ -5,15 +5,15 @@
   ],
   "id": "microsoft-xbox360-wireless-controller-via-plug-charg-c6d9d683c4",
   "imagem": {
-    "autor": "Evan-amos",
-    "licenca": "Domínio público",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AXbox-360-Wireless-Controller-White.png",
-    "sha256": "715ee54abe788e220ec09a9a356595d75e42e03aeee3320b39bb547195cc7fac"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-360-wireless.svg",
+    "sha256": "f5064a8ddc61c1d287db0c85ba2016cf76900b2361cf3ef50750fffb73c706d5"
   },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox360 Wireless Controller via Plug & Charge Cable",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

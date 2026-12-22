@@ -1,9 +1,9 @@
 # Logitech M570
 
-<img src="../../images/b81162915671555f7146382084bfa57fb5934d2ddbac75ebb0212db7d100d0a0.png" alt="Logitech M570" width="360">
+<img src="../../images/80e823790d4205214f5d3da7aa62570f35321461d859daef818a8e273db5f6cc.png" alt="Logitech M570" width="360">
 
 **Categoria:** Mouse  
 **Conexão:** Sem fio  
 **VID:PID:** `046D:1028`
 
-Imagem: Alexsh · CC-BY-SA-4.0 · [origem](https://commons.wikimedia.org/wiki/File%3ALogitech%20M570%20%28cropped%29.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m570.svg)

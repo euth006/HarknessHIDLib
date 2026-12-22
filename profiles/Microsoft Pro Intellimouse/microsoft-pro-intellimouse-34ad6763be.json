@@ -4,15 +4,15 @@
   ],
   "id": "microsoft-pro-intellimouse-34ad6763be",
   "imagem": {
-    "autor": "Pathfinbird",
-    "licenca": "CC0-1.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Pro%20IntelliMouse%20--%201.jpg",
-    "sha256": "ec9eacee26d39468430ee8501e3d1a0c79cf6767947965aad18d5c833bfa0739"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-pro-intellimouse.svg",
+    "sha256": "ee1478af2930727635bf10fad2132955ba1cef67073ec8551d7abb69671d0dee"
   },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Pro Intellimouse",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

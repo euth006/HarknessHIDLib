@@ -4,15 +4,15 @@
   ],
   "id": "logitech-mx320-mx400-laser-mouse-b667715591",
   "imagem": {
-    "autor": "User:Daniel beardsmore",
-    "licenca": "Domínio público",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20Laser%20MX400.jpg",
-    "sha256": "375bd49bf0708bd6dec2770f456e0ffe1ca0c2138c2821337258a0bd9d26ae07"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx400.svg",
+    "sha256": "904797114e2d39118a3fb90f331c9626d4c2cea0f6456cfcc0b03375a64284a8"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX320/MX400 Laser Mouse",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

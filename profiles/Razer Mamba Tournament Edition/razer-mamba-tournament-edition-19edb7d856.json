@@ -4,15 +4,15 @@
   ],
   "id": "razer-mamba-tournament-edition-19edb7d856",
   "imagem": {
-    "autor": "FASTILY",
-    "licenca": "CC-BY-SA-4.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20Mamba%201%202017-01-01.jpg",
-    "sha256": "f6740dce96120f00e4f0478cebd7f085aaa78c86baef668d4b3412346b1a674d"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-mamba-tournament-edition.svg",
+    "sha256": "606b65dc621025b634814b2488732e93bf0d1da027dba54094c60c1375cc1947"
   },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Mamba Tournament Edition",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

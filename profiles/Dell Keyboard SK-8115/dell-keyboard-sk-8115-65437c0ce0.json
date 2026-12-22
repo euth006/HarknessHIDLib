@@ -4,15 +4,15 @@
   ],
   "id": "dell-keyboard-sk-8115-65437c0ce0",
   "imagem": {
-    "autor": "Maarten Tromp from Netherlands",
-    "licenca": "CC0-1.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3ADell-SK-8115-keyboard%20%2852512065638%29.jpg",
-    "sha256": "469f4084af489450ea501213ad10ac2bfa077c10897f1c393367434afddcd915"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-sk-8115.svg",
+    "sha256": "eb422c2416609e1cc749dd972ca1866fc7aca8f70d31596286b3ea1cbf3e2bce"
   },
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "Keyboard SK-8115",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

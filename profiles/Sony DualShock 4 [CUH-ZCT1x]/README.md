@@ -1,9 +1,9 @@
 # Sony DualShock 4 [CUH-ZCT1x]
 
-<img src="../../images/6406051254cf53b3f55556a61d7c1b4dfb8b31425c0d4cc8be4ea769da02f02b.png" alt="Sony DualShock 4 [CUH-ZCT1x]" width="360">
+<img src="../../images/f8ad14644de3c2a999240d2afad26d585d2abc0376cb8a523ac2626c5649b5d1.png" alt="Sony DualShock 4 [CUH-ZCT1x]" width="360">
 
 **Categoria:** Controle  
 **Conexão:** Híbrido: USB e Bluetooth  
 **VID:PID:** `054C:05C4`
 
-Imagem: Evan-Amos · Domínio público · [origem](https://commons.wikimedia.org/wiki/File%3ADualShock%204.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualshock-4-zct1.svg)

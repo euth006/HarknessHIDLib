@@ -5,15 +5,15 @@
   ],
   "id": "8bitdo-sn30-sf30-gamepad-da8a0adc11",
   "imagem": {
-    "autor": "StroggPicker",
-    "licenca": "CC-BY-SA-4.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3A8BitDo%20SF30%20Bluetooth%20Gamepad.jpg",
-    "sha256": "a86a7386b7005434c48deda3d45316398fc3099fe7a92c855f3a74ad2cca78d9"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-8bitdo-sf30.svg",
+    "sha256": "273fcfe3b76d38aac4f97f2e153b5537ef48c82d1122e3fa020e672bb04b151b"
   },
   "marca": "8BitDo",
   "minimo": "0.0.0",
   "modelo": "SN30/SF30 gamepad",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

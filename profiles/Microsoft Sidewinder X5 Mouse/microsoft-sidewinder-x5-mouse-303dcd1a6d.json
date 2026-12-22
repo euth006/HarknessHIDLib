@@ -4,15 +4,15 @@
   ],
   "id": "microsoft-sidewinder-x5-mouse-303dcd1a6d",
   "imagem": {
-    "autor": "Hanno Böck",
-    "licenca": "CC0-1.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Sidewinder%20X5%20%28adjusted%29.jpg",
-    "sha256": "099a37d5798f9d0c34778378c5618e77074d8c2804e0dd52ff7a92bb5c00b684"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-x5.svg",
+    "sha256": "2edf8df3ed78c4aab26ccbdd196ef179ce290417a9bdc10ea76db5d40fa4e4ae"
   },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Sidewinder X5 Mouse",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

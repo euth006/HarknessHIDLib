@@ -5,15 +5,15 @@
   ],
   "id": "8bitdo-m30-bluetooth-gamepad-e5f4333bf4",
   "imagem": {
-    "autor": "Llapissera",
-    "licenca": "CC-BY-SA-3.0",
-    "origem": "https://commons.wikimedia.org/wiki/File%3A8BitDo%20M30.png",
-    "sha256": "2aba0bd6aad0cede14e5356b4f6218e0e8f8391019a0cfb90ed836869230197b"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-8bitdo-m30.svg",
+    "sha256": "2d036fffb4527aa561b59c35475d62b974b409ce6b0e834190d044438132b658"
   },
   "marca": "8BitDo",
   "minimo": "0.0.0",
   "modelo": "M30 Bluetooth gamepad",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {

@@ -1,9 +1,9 @@
 # Microsoft Wired Keyboard 200
 
-<img src="../../images/579833b13e34cf147042d9bf019cb6ec0a9ac11ab7c45187cf468b1d8e5df0f6.png" alt="Microsoft Wired Keyboard 200" width="360">
+<img src="../../images/dfc80bb3c1534e723d5b8ce4f546dd4fd12dfc668a063306e8ed9f33a8ff4b08.png" alt="Microsoft Wired Keyboard 200" width="360">
 
 **Categoria:** Teclado  
 **Conexão:** USB  
 **VID:PID:** `045E:07B9`
 
-Imagem: Raimond Spekking · CC-BY-SA-4.0 · [origem](https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Wired%20Keyboard%20200-5454.jpg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-wired-keyboard-200.svg)

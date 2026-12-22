@@ -4,7 +4,7 @@
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox Controller",
-  "revisao": 5,
+  "revisao": 6,
   "schema": 2,
   "variantes": [
     {
@@ -19,10 +19,10 @@
         "uso": null
       },
       "imagem": {
-        "autor": "Evan-Amos",
-        "licenca": "CC0-1.0",
-        "origem": "https://commons.wikimedia.org/wiki/File%3AXbox-Duke-Controller.jpg",
-        "sha256": "a2795d59964ac1bf5842c8897663d0c441a1df3ccbea565eeb81a7d692eb9761"
+        "autor": "Harkness",
+        "licenca": "CC-BY-4.0",
+        "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-duke.svg",
+        "sha256": "f8a38101bc32b2dfe62ad78d370721c580f552297ca289efea20e5c412b9c98d"
       },
       "recursos": {
         "bateria": "desconhecida",
@@ -41,10 +41,10 @@
         "uso": null
       },
       "imagem": {
-        "autor": "Der. Bellemer",
-        "licenca": "CC-BY-SA-4.0",
-        "origem": "https://commons.wikimedia.org/wiki/File%3AXbox%20Wireless%20Controller%20Carbon%20Black.jpg",
-        "sha256": "02409e2d4577597fd213ae79c78d166b51b7235905baf60694d1f3d1607b7389"
+        "autor": "Harkness",
+        "licenca": "CC-BY-4.0",
+        "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-series.svg",
+        "sha256": "cdccfd6ad82ce75a5f3c94e7b8d04f6ef34465f46bd62c9e2b0155a442edf3eb"
       },
       "recursos": {
         "bateria": "desconhecida",
