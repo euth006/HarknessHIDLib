@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "nubwo-x7-spectrum-81cae28385",
   "imagem": null,
   "marca": "Nubwo",
   "minimo": "0.0.0",
   "modelo": "x7 spectrum",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

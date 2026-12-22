@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g300-33909ae546",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g300.svg",
-    "sha256": "e6302e0f692c382ac67b416557e4ed97e32faa3d14c1ec12a3dc5a8590c94f65"
+    "sha256": "12d1c8210ddedbad3512b8451d1efab76d3d199bc12c4d4708af8051450fdec9"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G300",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

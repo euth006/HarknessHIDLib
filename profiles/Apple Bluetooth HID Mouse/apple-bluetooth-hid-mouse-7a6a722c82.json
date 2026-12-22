@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "bluetooth"
+  ],
   "id": "apple-bluetooth-hid-mouse-7a6a722c82",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Bluetooth HID Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

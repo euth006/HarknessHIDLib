@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "kbdfans-niu-mini-4481638380",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/niu_mini/niu_mini.json",
-    "sha256": "54e26054172408c4cb8853e85c32814586a0d3a317ca52cfdca7832ae3b11f9f"
+    "sha256": "5bd869d3d5af30589b41f8a1a5ef749baf70c7ba1bf7b04196ebc34ffc7df092"
   },
   "marca": "KBDfans",
   "minimo": "0.0.0",
   "modelo": "niu_mini",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

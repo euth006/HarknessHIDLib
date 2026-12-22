@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-deathadder-2013-acb2be3aeb",
-  "imagem": null,
+  "imagem": {
+    "autor": "D-Kuru",
+    "licenca": "CC-BY-SA-3.0-AT",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20DeathAdder%202013%20Edition-front%20oblique-ar%2016to10-fs%20PNr%C2%B00400.jpg",
+    "sha256": "e8c9ecf82fd0c45e730dfa4553c3ceaf11b8b5ed852cb202c415c03d29519283"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder 2013",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

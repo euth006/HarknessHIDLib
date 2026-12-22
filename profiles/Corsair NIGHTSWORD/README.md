@@ -1,0 +1,9 @@
+# Corsair NIGHTSWORD
+
+<img src="../../images/56d8ead8dba4c7f9a89955d9fd1bb2c39257b7123f972b488286c4a930409d34.png" alt="Corsair NIGHTSWORD" width="360">
+
+**Categoria:** Mouse  
+**Conexão:** USB  
+**VID:PID:** `1B1C:1B5C`
+
+Imagem: GPL-2.0 · [origem](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_nightsword.png)

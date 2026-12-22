@@ -1,14 +1,18 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "logitech-g-pro-wireless-cae5d46118",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g-pro-wireless.svg",
-    "sha256": "3a29b0f4acc8ee37025e8551aafe396a1d626991e5bdb023e949225b4f128f6c"
+    "sha256": "5ec3e55b7861f46c3bb8efb617788bca908b89d292eccfa395e3077ca48cc4fb"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G Pro Wireless",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

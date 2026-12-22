@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-basic-optical-mouse-v2-0-63968b3dbf",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Basic Optical Mouse v2.0",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

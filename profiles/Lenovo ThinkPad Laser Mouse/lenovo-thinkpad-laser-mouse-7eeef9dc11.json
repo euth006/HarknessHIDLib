@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "lenovo-thinkpad-laser-mouse-7eeef9dc11",
   "imagem": null,
   "marca": "Lenovo",
   "minimo": "0.0.0",
   "modelo": "ThinkPad Laser Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

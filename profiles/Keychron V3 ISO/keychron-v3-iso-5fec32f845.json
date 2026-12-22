@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-v3-iso-5fec32f845",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/iso.json",
-    "sha256": "95ae64fe30b563db03b8e681c4bccf56f6d4e21fccf979a9ff5a785af8a1ef39"
+    "sha256": "7b0218e842cf7c2cf39c6c28e0af105b5973a40009320504a646573c43623789"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "V3 ISO",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

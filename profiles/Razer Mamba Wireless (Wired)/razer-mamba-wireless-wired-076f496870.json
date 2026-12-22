@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "razer-mamba-wireless-wired-076f496870",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Mamba Wireless (Wired)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

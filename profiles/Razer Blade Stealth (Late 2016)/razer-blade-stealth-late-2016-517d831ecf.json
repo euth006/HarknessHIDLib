@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "razer-blade-stealth-late-2016-517d831ecf",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blade_stealth_2016_en_US.svg",
+    "sha256": "ba3d587ef5d4c982f600bf65c9af3eb0f729a56978b80adc6f440f36990dd4df"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Blade Stealth (Late 2016)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

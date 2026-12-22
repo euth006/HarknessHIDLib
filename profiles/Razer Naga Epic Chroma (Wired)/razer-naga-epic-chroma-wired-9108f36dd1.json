@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "razer-naga-epic-chroma-wired-9108f36dd1",
-  "imagem": null,
+  "imagem": {
+    "autor": "XtremeHardware on YouTube",
+    "licenca": "CC-BY-3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%20Epic%20Chroma%20top%20view.png",
+    "sha256": "0797a895d1493b77af85f93032d08b2a309950dc35fb265bc50e53aa2243a3d2"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Naga Epic Chroma (Wired)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

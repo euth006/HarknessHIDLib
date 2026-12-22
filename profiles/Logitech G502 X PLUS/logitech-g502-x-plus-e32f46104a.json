@@ -1,14 +1,18 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "logitech-g502-x-plus-e32f46104a",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g502-x-plus.svg",
-    "sha256": "adf6fe6cd3ffb8ea9c8c01e43ec36b8c8202033a8946dc44ff48398e0f6c54ab"
+    "sha256": "78bda858e2733dbc6168922a204049a8a1276c27e70c274c8a32b636cbaa1b6d"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G502 X PLUS",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

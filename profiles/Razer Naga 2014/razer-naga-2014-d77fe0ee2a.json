@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-naga-2014-d77fe0ee2a",
-  "imagem": null,
+  "imagem": {
+    "autor": "osman gucel",
+    "licenca": "CC-BY-2.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%202014%20MMO%20Gaming%20Mouse%20%2814714867599%29.jpg",
+    "sha256": "98bd3d295c3baabf893bf5355f32cc8195d1756c0d3338cf2775a20aeedaee49"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Naga 2014",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

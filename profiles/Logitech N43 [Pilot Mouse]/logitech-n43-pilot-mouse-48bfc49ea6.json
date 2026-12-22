@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-n43-pilot-mouse-48bfc49ea6",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "N43 [Pilot Mouse]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

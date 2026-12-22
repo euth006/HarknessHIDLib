@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "razer-blade-17-pro-mid-2021-7af6b93a7a",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Blade 17 Pro (Mid 2021)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "logitech-g535-wireless-gaming-headset-9c346f0f22",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G535 Wireless Gaming Headset",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

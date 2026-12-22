@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-blackwidow-x-ultimate-798010324c",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow X Ultimate",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

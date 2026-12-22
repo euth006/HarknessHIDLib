@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "corsair-strafe-mk2-2163084644",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp",
+    "sha256": "58119ad087c2e18038ab5771dd108004fcf727399551b9da7d3f52407f115e00"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "STRAFE MK2",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

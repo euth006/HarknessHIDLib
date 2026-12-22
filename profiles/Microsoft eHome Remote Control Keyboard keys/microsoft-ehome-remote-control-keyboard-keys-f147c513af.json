@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-ehome-remote-control-keyboard-keys-f147c513af",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "eHome Remote Control Keyboard keys",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-logicool-hid-compliant-keyboard-106-key-cd7c5fdb01",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "Logicool HID-Compliant Keyboard (106 key)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

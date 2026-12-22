@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-viper-f503018090",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Viper",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

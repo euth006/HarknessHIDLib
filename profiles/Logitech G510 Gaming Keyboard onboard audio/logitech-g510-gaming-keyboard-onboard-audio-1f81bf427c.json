@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g510-gaming-keyboard-onboard-audio-1f81bf427c",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G510 Gaming Keyboard onboard audio",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

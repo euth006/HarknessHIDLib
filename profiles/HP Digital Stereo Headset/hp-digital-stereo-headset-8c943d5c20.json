@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-digital-stereo-headset-8c943d5c20",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "Digital Stereo Headset",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

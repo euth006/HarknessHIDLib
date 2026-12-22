@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-q7-ansi-de47e18905",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q7/ansi.json",
-    "sha256": "7451c6f7af7b8289fc5deab69df8dce58ebbce7fbf30ad6736d3a6524f8cc873"
+    "sha256": "cfb98147c1a664a7e2d0d77a00bd7e1bb5818b0f55a4ea4a925e3f505350e084"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "Q7 ANSI",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

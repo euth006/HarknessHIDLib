@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "redragon-mouse-compx-usb-compartilhado-11f2a37f1a",
   "imagem": null,
   "marca": "Redragon",
   "minimo": "0.0.0",
   "modelo": "Mouse Compx (USB compartilhado)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

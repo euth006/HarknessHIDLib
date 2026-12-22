@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-ku-0316-keyboard-34fa12970f",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "KU-0316 Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

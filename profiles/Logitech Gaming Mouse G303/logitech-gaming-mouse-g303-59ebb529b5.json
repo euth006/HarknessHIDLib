@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-gaming-mouse-g303-59ebb529b5",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g303.svg",
-    "sha256": "a50a07ad46377329796638c6a2f0f931d40cd1e4d2e4833d02d38474c155415d"
+    "sha256": "e6a38b9dce6ddcc3b5c37f6b339bdb6e7d0d3e7d3eeea5aa893b3df79599764a"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "Gaming Mouse G303",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

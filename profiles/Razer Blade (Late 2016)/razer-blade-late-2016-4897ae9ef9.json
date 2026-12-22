@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "razer-blade-late-2016-4897ae9ef9",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Blade (Late 2016)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

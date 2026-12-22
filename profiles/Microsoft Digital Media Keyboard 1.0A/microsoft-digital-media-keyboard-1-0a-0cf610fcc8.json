@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-digital-media-keyboard-1-0a-0cf610fcc8",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Digital Media Keyboard 1.0A",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "roccat-kone-xtd-a3dc579e2a",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/roccat-kone-xtd.svg",
-    "sha256": "0c7500e280dcffbcea78ed83fe614ae87d53dede2669128e8963235ce2eef380"
+    "sha256": "6c84e6ec6636985f70fcc6d5516986bf9456abeb8361acde0d09bead957e015c"
   },
   "marca": "Roccat",
   "minimo": "0.0.0",
   "modelo": "Kone XTD",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

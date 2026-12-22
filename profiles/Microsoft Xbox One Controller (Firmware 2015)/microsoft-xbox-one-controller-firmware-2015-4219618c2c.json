@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "microsoft-xbox-one-controller-firmware-2015-4219618c2c",
-  "imagem": null,
+  "imagem": {
+    "autor": "Evan-Amos",
+    "licenca": "Domínio público",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AMicrosoft-Xbox-One-controller.jpg",
+    "sha256": "0992bbb126e88d806951f719625678d79a7c40efda6fce78a6ecb9b547f6a8e7"
+  },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox One Controller (Firmware 2015)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

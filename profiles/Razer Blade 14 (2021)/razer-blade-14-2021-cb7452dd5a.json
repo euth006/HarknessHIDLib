@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "razer-blade-14-2021-cb7452dd5a",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Blade 14 (2021)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

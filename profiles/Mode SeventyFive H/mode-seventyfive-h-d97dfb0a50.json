@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "mode-seventyfive-h-d97dfb0a50",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m75/m75h.json",
-    "sha256": "dae300dd4c81a485625d99f3321d2e0316444ea62cc31dc52109e44251998918"
+    "sha256": "d9e673d520e423cd3b87630b879e382fcaf2c600bf5ac886f4ec395be5e680d1"
   },
   "marca": "Mode",
   "minimo": "0.0.0",
   "modelo": "SeventyFive H",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

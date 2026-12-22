@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "kbdfans-odinmini-12550d7358",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/odinmini/odinmini.json",
-    "sha256": "6c3a6079fd5710aa4220ebcd188af410ad1e4e418894464bd5be343cbe1458b4"
+    "sha256": "88c233b57417cb81ce40f960e5c67b923853a5b3bd094ede7b4cf1727084fa78"
   },
   "marca": "KBDfans",
   "minimo": "0.0.0",
   "modelo": "odinmini",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

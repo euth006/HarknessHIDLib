@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "kbdfans-bella-rgb-iso-237335d46c",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bella/bella_rgb_iso.json",
-    "sha256": "25bb4d98187a2343a2d6ef1b7cadc5b6eb11f10aa12e3fecd4d1c2bfd2497542"
+    "sha256": "1baa478b8aa4dfbc2512e0b304801a3301ee9b836a8de79513f2ca30037f3df1"
   },
   "marca": "KBDfans",
   "minimo": "0.0.0",
   "modelo": "BELLA_RGB_ISO",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

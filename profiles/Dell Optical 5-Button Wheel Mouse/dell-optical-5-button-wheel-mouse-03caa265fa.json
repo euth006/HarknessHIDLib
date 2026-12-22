@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-optical-5-button-wheel-mouse-03caa265fa",
   "imagem": null,
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "Optical 5-Button Wheel Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

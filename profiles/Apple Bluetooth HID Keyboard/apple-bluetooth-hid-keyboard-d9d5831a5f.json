@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "bluetooth"
+  ],
   "id": "apple-bluetooth-hid-keyboard-d9d5831a5f",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Bluetooth HID Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

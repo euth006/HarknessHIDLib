@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "microsoft-surface-pro-embedded-keyboard-52fd7c524d",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Surface Pro embedded keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "logitech-m185-compact-wireless-mouse-30205a87a9",
-  "imagem": null,
+  "imagem": {
+    "autor": "Raimond Spekking",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20M185-2899.jpg",
+    "sha256": "2461a89a814d49b4cbb6a99f16267bf5d533bc8edcd3ae83693bc5c05d720f35"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "M185 compact wireless mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

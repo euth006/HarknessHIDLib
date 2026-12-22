@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "apple-internal-keyboard-trackpad-macbook-retina-b3b5e26e74",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Internal Keyboard / Trackpad (MacBook Retina)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "razer-blackwidow-v3-mini-hyperspeed-wireless-a50ad2508f",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow V3 Mini HyperSpeed (Wireless)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

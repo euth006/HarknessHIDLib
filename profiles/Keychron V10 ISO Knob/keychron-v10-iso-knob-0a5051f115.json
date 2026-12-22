@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-v10-iso-knob-0a5051f115",
   "imagem": null,
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "V10 ISO Knob",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

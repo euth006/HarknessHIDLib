@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-sidewinder-joystick-18ccb67b81",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "SideWinder Joystick",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

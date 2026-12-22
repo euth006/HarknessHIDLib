@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-abyssus-2014-0cd68944ac",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Abyssus 2014",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

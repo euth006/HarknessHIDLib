@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-blackwidow-2019-f90b5d131b",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow (2019)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

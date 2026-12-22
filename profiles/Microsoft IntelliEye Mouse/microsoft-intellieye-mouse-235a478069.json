@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-intellieye-mouse-235a478069",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "IntelliEye Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-wingman-extreme-joystick-with-throttle-683ea59bd4",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "WingMan Extreme Joystick with Throttle",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

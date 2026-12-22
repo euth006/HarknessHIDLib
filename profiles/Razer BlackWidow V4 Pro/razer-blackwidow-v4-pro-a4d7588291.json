@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-blackwidow-v4-pro-a4d7588291",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blackwidow_v4_pro_en_US.svg",
+    "sha256": "461724a43b6d70511a2f44796999232b91ee977b0dff6b9ce926e4783b72fd9f"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow V4 Pro",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

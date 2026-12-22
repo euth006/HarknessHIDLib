@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-q10-ansi-knob-7e3c3800b4",
   "imagem": null,
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "Q10 ANSI Knob",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

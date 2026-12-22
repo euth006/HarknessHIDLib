@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g15-refresh-keyboard-01e9d0fb62",
-  "imagem": null,
+  "imagem": {
+    "autor": "Alphathon",
+    "licenca": "CC-BY-SA-3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20G15v2.png",
+    "sha256": "f82a56ac3f0206175e833639f62ce00fedfcb0988930a09c910381421c43f2b8"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G15 Refresh Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

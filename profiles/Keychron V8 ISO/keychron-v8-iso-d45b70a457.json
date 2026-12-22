@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-v8-iso-d45b70a457",
   "imagem": null,
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "V8 ISO",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

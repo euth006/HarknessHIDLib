@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "razer-blade-15-advanced-early-2022-2f1e8c566f",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Blade 15 Advanced (Early 2022)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

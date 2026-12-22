@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "bluetooth"
+  ],
   "id": "sony-wh-1000xm4-wireless-noise-canceling-headphones-7f7a111747",
   "imagem": null,
   "marca": "Sony",
   "minimo": "0.0.0",
   "modelo": "WH-1000XM4 [Wireless Noise-Canceling Headphones]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

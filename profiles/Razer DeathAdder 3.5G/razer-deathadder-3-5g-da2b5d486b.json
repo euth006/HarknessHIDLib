@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-deathadder-3-5g-da2b5d486b",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder 3.5G",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-kraken-tournament-edition-26e31f8707",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Kraken Tournament Edition",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

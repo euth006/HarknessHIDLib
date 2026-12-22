@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-x500-optical-mouse-e71b949c26",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "X500 Optical Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "steelseries-rival-100-105-57b0d13256",
   "imagem": null,
   "marca": "SteelSeries",
   "minimo": "0.0.0",
   "modelo": "Rival 100/105",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

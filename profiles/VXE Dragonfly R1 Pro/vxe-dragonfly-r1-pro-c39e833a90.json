@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "vxe-dragonfly-r1-pro-c39e833a90",
   "imagem": null,
   "marca": "VXE",
   "minimo": "0.0.0",
   "modelo": "Dragonfly R1 Pro",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

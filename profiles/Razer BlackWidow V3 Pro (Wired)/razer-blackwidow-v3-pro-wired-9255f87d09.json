@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "razer-blackwidow-v3-pro-wired-9255f87d09",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow V3 Pro (Wired)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

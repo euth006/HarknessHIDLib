@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-m90-m100-optical-mouse-3b21aff9a4",
-  "imagem": null,
+  "imagem": {
+    "autor": "Sandro Halank (WMDE)",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20M100%20%28Lost%26Found%20WikiCon%202017%29.jpg",
+    "sha256": "b093dec1102075a0d905202317f1bf2abbaf6cb4ae582d4c51e25a6ec4574b7d"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "M90/M100 Optical Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

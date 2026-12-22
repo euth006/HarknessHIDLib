@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "attack-shark-x68-he-4de39c2959",
   "imagem": null,
   "marca": "Attack Shark",
   "minimo": "0.0.0",
   "modelo": "X68 HE",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

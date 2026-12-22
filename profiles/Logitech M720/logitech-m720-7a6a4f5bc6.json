@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-m720-7a6a4f5bc6",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-m720.svg",
+    "sha256": "f73328367ba7bd50cbee2ab2fbb722e4ca2d6f1c5635b3d283d62bbe2b79b8f2"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "M720",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

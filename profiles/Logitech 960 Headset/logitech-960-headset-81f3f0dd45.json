@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-960-headset-81f3f0dd45",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "960 Headset",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

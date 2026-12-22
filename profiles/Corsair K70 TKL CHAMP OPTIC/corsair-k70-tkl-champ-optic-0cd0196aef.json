@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "corsair-k70-tkl-champ-optic-0cd0196aef",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp",
+    "sha256": "cdf9ef795ffb08f2e1f82e13f477f1d91eb81106e3000d26ed88aacd9bcf6a2c"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "K70 TKL CHAMP OPTIC",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

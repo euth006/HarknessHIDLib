@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-kraken-7-1-7984005a45",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Kraken 7.1",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

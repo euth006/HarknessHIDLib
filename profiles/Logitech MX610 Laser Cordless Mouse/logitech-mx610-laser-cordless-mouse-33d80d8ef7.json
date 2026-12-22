@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "logitech-mx610-laser-cordless-mouse-33d80d8ef7",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX610 Laser Cordless Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

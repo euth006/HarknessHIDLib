@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-deathadder-1800-f84ea81b5b",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder 1800",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

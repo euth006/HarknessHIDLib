@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "corsair-k65-mini-daf1e5b8ab",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp",
+    "sha256": "979d4135967563b01dbd3f0d865855d90c59cb8631187411b16ffba63da41516"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "K65 MINI",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

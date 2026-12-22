@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-ornata-v3-tenkeyless-57911c6244",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Ornata V3 Tenkeyless",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

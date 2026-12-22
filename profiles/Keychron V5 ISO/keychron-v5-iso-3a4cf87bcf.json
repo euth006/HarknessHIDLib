@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-v5-iso-3a4cf87bcf",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/iso.json",
-    "sha256": "c647bc55de310df74044df4fc52b7185378230849d669959f22f96445ee9045d"
+    "sha256": "ea7b6503c988d62f20975a943c9e6be472a6838af6ba14cbaf42548cd705b796"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "V5 ISO",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

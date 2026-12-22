@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "razer-blade-15-advanced-mid-2021-77f7567a41",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blade_advanced_2021_en_US.svg",
+    "sha256": "470ad353a7ab04697b6ee8a13b953803c2d12400acaf75a9d7e38498c9979e59"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Blade 15 Advanced (Mid 2021)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

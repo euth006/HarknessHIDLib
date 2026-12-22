@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-blackwidow-ultimate-2013-10857afe96",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow Ultimate 2013",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

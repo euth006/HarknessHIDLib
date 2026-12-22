@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "steelseries-arctis-7-671047d7c6",
   "imagem": null,
   "marca": "SteelSeries",
   "minimo": "0.0.0",
   "modelo": "Arctis 7",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

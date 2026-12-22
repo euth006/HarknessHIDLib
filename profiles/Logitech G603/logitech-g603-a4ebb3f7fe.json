@@ -1,14 +1,18 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-g603-a4ebb3f7fe",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g603.svg",
-    "sha256": "b9999bcc81f556d5420e3e22e5494009a82fc98e93d790f5cabbb52c3fd23826"
+    "sha256": "76a1f6ad8cc8b4c5388dc68f5c6a4c07facf881248c0b377611991d4778926be"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G603",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

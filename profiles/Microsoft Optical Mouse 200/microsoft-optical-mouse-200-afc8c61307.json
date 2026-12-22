@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-optical-mouse-200-afc8c61307",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Optical Mouse 200",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

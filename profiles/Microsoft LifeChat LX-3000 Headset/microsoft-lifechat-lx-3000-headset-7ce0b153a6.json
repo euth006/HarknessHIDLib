@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-lifechat-lx-3000-headset-7ce0b153a6",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "LifeChat LX-3000 Headset",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

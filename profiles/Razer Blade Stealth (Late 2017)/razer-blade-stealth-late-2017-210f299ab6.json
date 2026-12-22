@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "razer-blade-stealth-late-2017-210f299ab6",
-  "imagem": null,
+  "imagem": {
+    "autor": "Limiteddays",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20Blade%20Stealth%20Late%202017.png",
+    "sha256": "8d51a300a25df24dbb6b0069289e63ac7de9fcb6ed500bab3633ad4b824b87f8"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Blade Stealth (Late 2017)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "bluetooth"
+  ],
   "id": "sony-wf-1000xm3-wireless-noise-canceling-headphones-556e0b816f",
   "imagem": null,
   "marca": "Sony",
   "minimo": "0.0.0",
   "modelo": "WF-1000XM3 [Wireless Noise-Canceling Headphones]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

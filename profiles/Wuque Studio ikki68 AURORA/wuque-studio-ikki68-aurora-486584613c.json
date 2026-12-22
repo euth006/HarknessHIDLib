@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "wuque-studio-ikki68-aurora-486584613c",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/ikki68_aurora/ikki68_aurora.json",
-    "sha256": "5ac08acc576918f2519512d515d0116910dcefcd188184ce0925001fd02334d5"
+    "sha256": "ce05375151f3bcd245c41a2ae865263564db485fc4fe51a3c6192d3b6157528a"
   },
   "marca": "Wuque Studio",
   "minimo": "0.0.0",
   "modelo": "ikki68 AURORA",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

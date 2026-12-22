@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "p2",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "atk-n9-pro-92a0fdf0c5",
   "imagem": null,
   "marca": "ATK",
   "minimo": "0.0.0",
   "modelo": "N9 PRO",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

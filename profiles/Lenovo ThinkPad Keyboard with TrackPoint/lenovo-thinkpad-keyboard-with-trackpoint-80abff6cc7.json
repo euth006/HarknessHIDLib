@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "lenovo-thinkpad-keyboard-with-trackpoint-80abff6cc7",
-  "imagem": null,
+  "imagem": {
+    "autor": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
+    "licenca": "CC-BY-2.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AThinkPad%202009%20USB%20keyboard%20%284353301689%29.jpg",
+    "sha256": "1d025d6bb8c5ab66c6e41feed3cc3b77f1d206c9c3b735e82039db92c9368a10"
+  },
   "marca": "Lenovo",
   "minimo": "0.0.0",
   "modelo": "ThinkPad Keyboard with TrackPoint",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

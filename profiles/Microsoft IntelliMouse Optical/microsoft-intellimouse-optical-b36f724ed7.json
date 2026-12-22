@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-intellimouse-optical-b36f724ed7",
-  "imagem": null,
+  "imagem": {
+    "autor": "Darkone (talk · contribs)",
+    "licenca": "CC-BY-SA-2.5",
+    "origem": "https://commons.wikimedia.org/wiki/File%3A5%20Tastenmaus%20Microsoft%20IntelliMouse%20Optical%20Black.jpg",
+    "sha256": "c2b823f563244fd6ebfe792a792e9d5b2e74b1c5f40aebc4f6eeef556cfb8d7c"
+  },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "IntelliMouse Optical",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-mx-vertical-37ca483582",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-vertical.svg",
+    "sha256": "322c60bf5967002c52a0a32221bfcb1867e11ff94339d28ed107071504bb724b"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX Vertical",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

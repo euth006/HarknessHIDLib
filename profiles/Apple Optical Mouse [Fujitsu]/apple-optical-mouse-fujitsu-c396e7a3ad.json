@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "apple-optical-mouse-fujitsu-c396e7a3ad",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Optical Mouse [Fujitsu]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

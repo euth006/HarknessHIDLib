@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-q2-ansi-4c41400764",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/ansi.json",
-    "sha256": "df262b1bfa1b940be41b8eac02e5aaf6913594d66ffbe850a3bce635a71f0f1a"
+    "sha256": "bd63e0462f5d80200490560b42f8a8095ce2b5a1c94c6768c7587388634caef9"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "Q2 ANSI",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

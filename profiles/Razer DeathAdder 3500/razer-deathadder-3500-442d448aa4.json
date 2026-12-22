@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-deathadder-3500-442d448aa4",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder 3500",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

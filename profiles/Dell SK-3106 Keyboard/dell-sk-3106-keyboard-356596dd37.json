@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-sk-3106-keyboard-356596dd37",
   "imagem": null,
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "SK-3106 Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,14 +1,18 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "logitech-g-pro-x-wireless-superlight-3e356a4226",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g-pro-x-wireless-superlight.svg",
-    "sha256": "52215a19225667aef3a0c0b0764c0b8e820ef31d62e94087dcc9d793264da03a"
+    "sha256": "e366db2ba861aa3366e8b29922c61ba382e2146b04b147dae0b5ae8f55d3909e"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G Pro X Wireless Superlight",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

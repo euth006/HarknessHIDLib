@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "corsair-scimitar-pro-c29c197ef9",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_scimitar.png",
+    "sha256": "340c29002150aaec7b063dd50f64ed38872d8e866c2345bd8b832597fc9c9162"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "SCIMITAR PRO",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

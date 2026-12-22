@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-deathadder-v2-mini-f41725ff2b",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder V2 Mini",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

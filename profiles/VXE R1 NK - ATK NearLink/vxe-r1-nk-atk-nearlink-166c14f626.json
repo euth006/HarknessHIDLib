@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "vxe-r1-nk-atk-nearlink-166c14f626",
   "imagem": null,
   "marca": "VXE",
   "minimo": "0.0.0",
   "modelo": "R1 NK / ATK NearLink",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

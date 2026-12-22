@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-kraken-ultimate-54a1d9babd",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Kraken Ultimate",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

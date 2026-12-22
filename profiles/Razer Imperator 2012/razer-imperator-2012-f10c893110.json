@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-imperator-2012-f10c893110",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Imperator 2012",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

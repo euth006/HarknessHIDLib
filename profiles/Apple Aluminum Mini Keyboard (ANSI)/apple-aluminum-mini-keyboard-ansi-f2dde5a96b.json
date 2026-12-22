@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "apple-aluminum-mini-keyboard-ansi-f2dde5a96b",
-  "imagem": null,
+  "imagem": {
+    "autor": "JohnHWiki",
+    "licenca": "CC-BY-SA-3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AApple%20Keyboard.JPG",
+    "sha256": "87cac8aa5522aeea8a0d15457141307ac133cac8e2a6b93ab44ee4a36b1d4bc3"
+  },
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Aluminum Mini Keyboard (ANSI)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

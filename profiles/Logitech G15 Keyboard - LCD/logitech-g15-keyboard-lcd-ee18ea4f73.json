@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g15-keyboard-lcd-ee18ea4f73",
-  "imagem": null,
+  "imagem": {
+    "autor": "Original uploader was Der Franke at de.wikipedia",
+    "licenca": "Domínio público",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20Gaming-Keyboard%20G15.jpg",
+    "sha256": "d0119095eb305cf488a58a112176cd35d6466d6763b8a6b276ba283014b6833e"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G15 Keyboard / LCD",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

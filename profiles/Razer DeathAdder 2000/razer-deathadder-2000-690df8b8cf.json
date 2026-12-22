@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-deathadder-2000-690df8b8cf",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder 2000",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "razer-blade-pro-fullhd-2017-b5181e6e41",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Blade Pro FullHD (2017)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

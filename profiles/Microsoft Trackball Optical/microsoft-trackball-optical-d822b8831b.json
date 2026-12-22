@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-trackball-optical-d822b8831b",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Trackball Optical",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

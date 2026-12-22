@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "logitech-mx-revolution-g7-cordless-mouse-d804a6b54e",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX Revolution/G7 Cordless Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-mx518-57f0095962",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx518.svg",
+    "sha256": "0309d584c177a28b5c5a244226e85efb2cf5ecf3732e236402f9beaad2c32a09"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX518",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

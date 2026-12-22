@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-abyssus-essential-c5902358ac",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Abyssus Essential",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

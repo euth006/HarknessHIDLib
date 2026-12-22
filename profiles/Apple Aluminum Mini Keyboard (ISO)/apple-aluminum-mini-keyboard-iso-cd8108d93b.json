@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "apple-aluminum-mini-keyboard-iso-cd8108d93b",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Aluminum Mini Keyboard (ISO)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

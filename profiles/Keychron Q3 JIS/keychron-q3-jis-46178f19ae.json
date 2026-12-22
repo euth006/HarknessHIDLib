@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-q3-jis-46178f19ae",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/jis.json",
-    "sha256": "3dbd31cf4fb20f58074f74c5a5032ae2dc4c1e694a05b3a338e0ac61735888b8"
+    "sha256": "9fc717197a4567fe775625befce0282e73b935221c36eb6b842853c4ec4d9342"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "Q3 JIS",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,0 +1,7 @@
+# ASUS ROG Keris
+
+**Categoria:** Mouse  
+**Conexão:** USB  
+**VID:PID:** `0B05:195C`
+
+Este modelo ainda não tem imagem com licença que permita publicar.

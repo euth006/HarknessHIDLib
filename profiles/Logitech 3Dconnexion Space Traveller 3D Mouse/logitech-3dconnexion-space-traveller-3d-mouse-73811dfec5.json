@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-3dconnexion-space-traveller-3d-mouse-73811dfec5",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "3Dconnexion Space Traveller 3D Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

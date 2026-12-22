@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-v6-iso-knob-e8c7f9f1a1",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/iso_encoder.json",
-    "sha256": "614ec2a8043343414358b5a03f8d80814fbe275c130a4153bf00ecd0897aaa35"
+    "sha256": "7866bea16c37bd8d14a4df68d14103598a2edcad083c66b900994e802c7e1384"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "V6 ISO Knob",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

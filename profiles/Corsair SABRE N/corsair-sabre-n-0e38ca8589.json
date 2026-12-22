@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "corsair-sabre-n-0e38ca8589",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_sabre.png",
+    "sha256": "c2da30800dad96d6b58ba985c2c7d2e9753fdcfc8416120a5163f2032d11f09d"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "SABRE N",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-deathadder-elite-85c047b675",
-  "imagem": null,
+  "imagem": {
+    "autor": "D-Kuru",
+    "licenca": "CC-BY-SA-3.0-AT",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20DeathAdder%20Elite-top%20PNr%C2%B00466.jpg",
+    "sha256": "51884b93f119484388d6639e9b08bf1d704409fe3078febd219af5b4adbd6c77"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder Elite",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

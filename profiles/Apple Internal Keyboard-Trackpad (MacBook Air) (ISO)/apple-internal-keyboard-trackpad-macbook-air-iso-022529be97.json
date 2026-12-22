@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "apple-internal-keyboard-trackpad-macbook-air-iso-022529be97",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Internal Keyboard/Trackpad (MacBook Air) (ISO)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

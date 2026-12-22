@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-headset-h340-d7e89db191",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "Headset H340",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

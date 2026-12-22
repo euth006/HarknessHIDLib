@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-hid-internet-keyboard-e6482341c1",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "HID Internet Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

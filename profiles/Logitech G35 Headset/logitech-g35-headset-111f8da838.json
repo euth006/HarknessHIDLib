@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g35-headset-111f8da838",
-  "imagem": null,
+  "imagem": {
+    "autor": "Simon A. Eugster",
+    "licenca": "CC-BY-SA-3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20G35%20side%20view.jpg",
+    "sha256": "f9425f87c945744cc146450db66948cac82c6496b4d01b79a860088efc501a06"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G35 Headset",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-natural-keyboard-elite-2e0bb086bc",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Natural Keyboard Elite",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

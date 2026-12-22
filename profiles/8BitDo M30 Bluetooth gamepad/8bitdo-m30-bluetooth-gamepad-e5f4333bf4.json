@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "bluetooth"
+  ],
   "id": "8bitdo-m30-bluetooth-gamepad-e5f4333bf4",
-  "imagem": null,
+  "imagem": {
+    "autor": "Llapissera",
+    "licenca": "CC-BY-SA-3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3A8BitDo%20M30.png",
+    "sha256": "2aba0bd6aad0cede14e5356b4f6218e0e8f8391019a0cfb90ed836869230197b"
+  },
   "marca": "8BitDo",
   "minimo": "0.0.0",
   "modelo": "M30 Bluetooth gamepad",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

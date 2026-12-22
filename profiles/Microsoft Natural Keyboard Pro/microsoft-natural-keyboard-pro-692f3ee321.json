@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-natural-keyboard-pro-692f3ee321",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Natural Keyboard Pro",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

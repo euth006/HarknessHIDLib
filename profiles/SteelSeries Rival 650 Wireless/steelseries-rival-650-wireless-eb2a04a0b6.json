@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "steelseries-rival-650-wireless-eb2a04a0b6",
   "imagem": null,
   "marca": "SteelSeries",
   "minimo": "0.0.0",
   "modelo": "Rival 650 Wireless",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

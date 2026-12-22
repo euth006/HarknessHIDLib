@@ -3,12 +3,2046 @@
   "image_sources": [
     {
       "derived_pngs": [
-        "images/2c668ec12c9de94bcb1c7420331818be2e32f356ef678d06fb74562d57d015a8.png"
+        "images/aa428d981b61681c61279b3bf6b5d803623a7fa02b7e0ea7252f78fa98f8b8b5.png"
       ],
-      "file": "via-017ff983233ef804.svg",
+      "file": "corsair-darkcore.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "c22426e24bcd1c67785863e4565e556a001d059cd847ade6dc1c93b6a7783bee",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_darkcore.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7b1439589b020b941953c6c70e9fe611151449a8425df16b49df2cff548aa6d9.png"
+      ],
+      "file": "corsair-darkcore_rgb_pro.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "d77ffccfa3f65234e7eacc37f1073b8116be207395e9e63a8c706ae34f718ec4",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_darkcore_rgb_pro.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/434d0d83318d5a95511722c0dde72f59586a2da126bb6c06403d9fcd71844731.png"
+      ],
+      "file": "corsair-glaive.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "3badb07ad0f80e3b2d03c1ca89d4e8a15796ff7a4de57a11f06d32ac7f753138",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_glaive.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/62716eddc1143a2e19382387b6e7e5f219b1ff32cc0ad8f380af68dfabc309ce.png"
+      ],
+      "file": "corsair-glaivepro.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "8193192521a22a98f1f013d321c286ec8dfc01c84ab4c67ace1726ba4ec61230",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_glaivepro.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c4c0413122525b6b2c8642834988b4b75d38277e8fb4eb068395c927fab20199.png"
+      ],
+      "file": "corsair-harpoon.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "3f5bd18066283d93b0081272da40d9736ef7e045d9dfbed45e34d053e1d7d686",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_harpoon.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/0ef6a41d483f9206f7e57e93a2baf84fc6c8a22cf26114fcf1a0a0e1725d63ac.png"
+      ],
+      "file": "corsair-ironclaw.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "0d4f5d12221379192d51d5e678bb98828300de3cca34da136505f814ab37df24",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_ironclaw.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/9e1cd75cb0c57942e4f8285af84f624c54fbe41a89dfb06a69c7017b6497a0f5.png"
+      ],
+      "file": "corsair-k55.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "f01ea1caf52c67ee8a0800862d437e575dc53cdc9e8c941a06d6512bddf0fb50",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/e072a912db4959f2cac3dd67b51cbc20337ca366683f5d28bc3db94ca9c7c455.png"
+      ],
+      "file": "corsair-k60.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "35a72c8b29a13d96d8bfbb9a26269cbdbb401a3817e57a3860527a5941d651ca",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/f2901b8b32aa1e6579d637e80d9fb008e99674c251bc69320aeab21a40b454fb.png"
+      ],
+      "file": "corsair-k60_tkl.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "1fa9f12e5d16a67f8dbdeab313647c814fd8c65efb541575e1c847ee323d65a1",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/8b2ae3ae5b410c0aaab05fa2e66f3eee925b3bf148d7d10b37b452ef6b90e74a.png"
+      ],
+      "file": "corsair-k63.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "610f57b9fc6e901dfe2fbe63b67091eef886240385365fe3b2029a20d4bf17eb",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/fa9ca3ad8a5727cf36a528dc7dec240e852b8d66cce382ca96be1b0fd67c7427.png"
+      ],
+      "file": "corsair-k65.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "0351eac23d304a21466e1daf92cab0003aa6d8e310701b976329e7d0b46be15f",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/979d4135967563b01dbd3f0d865855d90c59cb8631187411b16ffba63da41516.png"
+      ],
+      "file": "corsair-k65_mini.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "bc69e33149702b6b6015ae327c33543c8fc912206295796f08236bbdc74eabe5",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/6b0dc0250eed258fac7ff2cac329128cd77932170a3c8c38138ffeeb3ccd6ab8.png"
+      ],
+      "file": "corsair-k68.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "f1af3b9a1a14d5b4707cc95c013dad550d3cd8589a887dc65c70a7523ab1e4f2",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/fe23cf13d446b6dfa28a5f0013af5e7e5fa50271b91c244cd50a1a0230c5f706.png"
+      ],
+      "file": "corsair-k70.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "be3a83b6eaae1be44e86067a30ad9254b82bbb34eb77a380de778bf74a15ce0d",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/cdf9ef795ffb08f2e1f82e13f477f1d91eb81106e3000d26ed88aacd9bcf6a2c.png"
+      ],
+      "file": "corsair-k70_tkl.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "04daf1979fef5500d6c408a960615cdfd1138a02eb86bd65d7db8a74de274403",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/be558da9de6fa762d779368b950d04a75939b462b3e78ae3880652ac661b9d23.png"
+      ],
+      "file": "corsair-k95.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "3a0aada9b909f326f55fdec4ccccdec68a0d52cff590bcfde2b55960261ccfdb",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/48ec271458a12524e0de6aa533058e2ea0387879fca231ef70dceaecc3a4839a.png"
+      ],
+      "file": "corsair-k95p.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "9fc35b86426454b5e2d7dd61d38b39bd3f83106e8f43fa3f8ea7634328b17ff6",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/fa91348a50f03b4332c6522c069f40c9b77a249f614bc59682ff2a7ecc384128.png"
+      ],
+      "file": "corsair-katar.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "4b9e9083a944e440d17cfce3648f5ea63f25378b8f4fdc1e987e376c1273be8e",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_katar.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/809dc593734f2bbd2aa5e3eadd4a0d90ad79629c642cc214f27c46f859db1599.png"
+      ],
+      "file": "corsair-m55.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "60d25aeab25af72bfb3cb1b07d0c3b3de5e656a8f12da5f6379c42685ab50992",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_m55.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/f1e4dde1c70a47d7b1ad78423de3a455175526f9f2061609bcb430ac0cf64fab.png"
+      ],
+      "file": "corsair-m65.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "ad0acae0702ad95313181a0afe1375109169941b226fd4401aaa648a6978e1cf",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_m65.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/0c4b25ab6ddaf186c9cc198b73893bdb24a1c935e6b795e181ee4cd4791b686e.png"
+      ],
+      "file": "corsair-m95.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "471c63738f23d22ea49925722bc9202b2ce90bef23693f4c07da56e5106d9bff",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_m95.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/56d8ead8dba4c7f9a89955d9fd1bb2c39257b7123f972b488286c4a930409d34.png"
+      ],
+      "file": "corsair-nightsword.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "ab019fe4f61c888764acf70b3175b78b86f54552f8671efb604cf5b7c4391704",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_nightsword.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c2da30800dad96d6b58ba985c2c7d2e9753fdcfc8416120a5163f2032d11f09d.png"
+      ],
+      "file": "corsair-sabre.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "fbd737be47a201697365ef1473305fb58ba583f146d002dffdd26e5b7de97a00",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_sabre.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/340c29002150aaec7b063dd50f64ed38872d8e866c2345bd8b832597fc9c9162.png"
+      ],
+      "file": "corsair-scimitar.png",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "8ed3d6f2552a2036405cbef41df5cb34bfe816fd7158e9727cdb2014adbeb28b",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_scimitar.png"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/58119ad087c2e18038ab5771dd108004fcf727399551b9da7d3f52407f115e00.png"
+      ],
+      "file": "corsair-strafe.svg",
+      "license": "GPL-2.0",
+      "source": "ckb-next",
+      "source_sha256": "204b93298c955212670ae245883b0488005030a7de2402820d34568c17eb03d7",
+      "upstream": [
+        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/113bab63f481a13e8c53d65d59f6f133dfdbb44332ba7ab94693b4ae99857b70.png"
+      ],
+      "file": "commons-2023-mysz-komputerowa-logitech-m705.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "f039703d5fc74c225a9f7b9a5538c6787f2bbff5712ab1cb41ccfcf0cc1f67a5",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3A2023%20Mysz%20komputerowa%20Logitech%20M705.jpg"
+      ],
+      "author": "Jacek Halicki"
+    },
+    {
+      "derived_pngs": [
+        "images/c1edc7921b539a0d61804ce297156ce5aae2290cd7c1cc0db1abc9b286e09808.png"
+      ],
+      "file": "commons-3dconnexion-space-navigator-at-institute-of-geography-of-mas.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "c7fc03adbc1f8e3e03909e021446cff031450ccd86f0f0dbdf7fd4d8b3e3ba17",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3A3Dconnexion%20Space%20Navigator%20at%20Institute%20of%20Geography%20of%20Masaryk%20University%20in%20Brno%2C%20Brno-City%20District.jpg"
+      ],
+      "author": "Jiří Sedláček - Frettie"
+    },
+    {
+      "derived_pngs": [
+        "images/c2b823f563244fd6ebfe792a792e9d5b2e74b1c5f40aebc4f6eeef556cfb8d7c.png"
+      ],
+      "file": "commons-5-tastenmaus-microsoft-intellimouse-optical-black.webp",
+      "license": "CC-BY-SA-2.5",
+      "source": "commons",
+      "source_sha256": "e321505705ee508a40bf6aade64969cff4e7c01d9f3f627e7587dba21b0114fa",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3A5%20Tastenmaus%20Microsoft%20IntelliMouse%20Optical%20Black.jpg"
+      ],
+      "author": "Darkone (talk · contribs)"
+    },
+    {
+      "derived_pngs": [
+        "images/2aba0bd6aad0cede14e5356b4f6218e0e8f8391019a0cfb90ed836869230197b.png"
+      ],
+      "file": "commons-8bitdo-m30.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "e4544ae005d6ac0d2dd8b69ba9b2a528241867db62543381b5efd834440105d2",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3A8BitDo%20M30.png"
+      ],
+      "author": "Llapissera"
+    },
+    {
+      "derived_pngs": [
+        "images/a86a7386b7005434c48deda3d45316398fc3099fe7a92c855f3a74ad2cca78d9.png"
+      ],
+      "file": "commons-8bitdo-sf30-bluetooth-gamepad.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "5933ad66945b984312e9c1afbfca1ea751716f54ad35df6f21a8022fe46269fa",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3A8BitDo%20SF30%20Bluetooth%20Gamepad.jpg"
+      ],
+      "author": "StroggPicker"
+    },
+    {
+      "derived_pngs": [
+        "images/84fdbd20b95ff5a44000c911fa1d1ec60b3d9812585820f0c82a6d81b054139f.png"
+      ],
+      "file": "commons-apple-keyboard-a1048.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "bf5b1834faf9d5b2d605243c4f1d11bf002b31cbeee1905ba427ad82acfde458",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AApple%20Keyboard%20A1048.jpg"
+      ],
+      "author": "Santeri Viinamäki"
+    },
+    {
+      "derived_pngs": [
+        "images/707732aa0a993ae6574a64d9ba3b2b934a00e35c1c20ee0bed1cbf4d82132d06.png"
+      ],
+      "file": "commons-apple-keyboard-with-numeric-keyboard-9612.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "cbf725dbca7ea8878c5077a03d9f2eac891524a52763cf4b65027e4eae12f259",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AApple%20Keyboard%20with%20Numeric%20Keyboard%209612.jpg"
+      ],
+      "author": "Ashley Pomeroy"
+    },
+    {
+      "derived_pngs": [
+        "images/87cac8aa5522aeea8a0d15457141307ac133cac8e2a6b93ab44ee4a36b1d4bc3.png"
+      ],
+      "file": "commons-apple-keyboard.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "73f6c99a73b833cce5287a0e6d9e068c41f444fe32e8e450ddbe691d30e25f02",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AApple%20Keyboard.JPG"
+      ],
+      "author": "JohnHWiki"
+    },
+    {
+      "derived_pngs": [
+        "images/1ddd0912916f4b0811ce1d3d198136ff435af27b238910c2e6fcb406712512b0.png"
+      ],
+      "file": "commons-apple-magic-keyboard-us.webp",
+      "license": "CC-BY-4.0",
+      "source": "commons",
+      "source_sha256": "4339ed7e32e0cf0d28c5554d3b7dc7872d7282e5d401418720be029a0d8bf78a",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AApple%20Magic%20Keyboard%20-%20US.jpg"
+      ],
+      "author": "Fletcher"
+    },
+    {
+      "derived_pngs": [
+        "images/cb226214c2f94edd6c76961aeefe11e2446601678eb120de12c2775ebd0e51be.png"
+      ],
+      "file": "commons-apple-magic-mouse.webp",
+      "license": "Domínio público",
+      "source": "commons",
+      "source_sha256": "996374752ee202ddef7f79773c4d7fe291a9d40425a74ab5665146f7f3ab4d91",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AApple%20Magic%20Mouse.jpg"
+      ],
+      "author": "Johannes Blau"
+    },
+    {
+      "derived_pngs": [
+        "images/6eef07d9ec8d135c5c046e5c7519f890ec9ea339e280316ff526d78a7b4a0fbc.png"
+      ],
+      "file": "commons-apple-mighty-mouse-top-viewo.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "7427070ea9106af07829ace5d80b81274bfd4e5253dfb4fe8cd3e938c3c6d3ab",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AApple%20Mighty%20Mouse%20top%20viewo.jpg"
+      ],
+      "author": "Feureau"
+    },
+    {
+      "derived_pngs": [
+        "images/348c4b58d26ac1ae89e200f7cb67ee9d4902225ba0eb3b39d8b56b60f2f462e5.png"
+      ],
+      "file": "commons-apple-usb-keyboard-a.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "1cdcb005a04fc035c1c4d5f3fc8bf615e8c65b3ed83f1689c73b9016f9edd08b",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AApple%20USB%20Keyboard%20A.jpg"
+      ],
+      "author": "Museo All About Apple, enviada por Hellisp"
+    },
+    {
+      "derived_pngs": [
+        "images/6d73eaa50e868872a8f135dc036d4b2893933076160dcb1f49641a18ebff5c55.png"
+      ],
+      "file": "commons-apple-usb-mouse.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "bb5fabec47ebfed64960a7bfe176ce3f507209514ee35011ea52250b294076e8",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AApple%20USB%20Mouse.JPG"
+      ],
+      "author": "Factory"
+    },
+    {
+      "derived_pngs": [
+        "images/26d6efe6a2afaa45372ce0dc2632a436d83c22965c27cf02fa7247fe1af046dd.png"
+      ],
+      "file": "commons-dell-l100-top.webp",
+      "license": "Domínio público",
+      "source": "commons",
+      "source_sha256": "6983cd82d929124e726cae07f2af64d671eaeebbdc0b21b9e6e951af7fa6abc3",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ADell%20L100%20--%20top.jpg"
+      ],
+      "author": "Daniel beardsmore"
+    },
+    {
+      "derived_pngs": [
+        "images/807dcdaf84eb294b6e0deb50ecc6d9a05a215b6aa91a8cfc5a9761ff77114bc3.png"
+      ],
+      "file": "commons-dell-rt7d50-top.webp",
+      "license": "Domínio público",
+      "source": "commons",
+      "source_sha256": "41d9705888edaf3453cc6a68cd3642e04c5d1289a01ed72e3a15a7ee928fd121",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ADell%20RT7D50%20--%20top.jpg"
+      ],
+      "author": "Daniel beardsmore"
+    },
+    {
+      "derived_pngs": [
+        "images/469f4084af489450ea501213ad10ac2bfa077c10897f1c393367434afddcd915.png"
+      ],
+      "file": "commons-dell-sk-8115-keyboard-52512065638.webp",
+      "license": "CC0-1.0",
+      "source": "commons",
+      "source_sha256": "5a4d7053b2aae657325824676e1041b31298d4922d35454e101169d40640be6d",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ADell-SK-8115-keyboard%20%2852512065638%29.jpg"
+      ],
+      "author": "Maarten Tromp from Netherlands"
+    },
+    {
+      "derived_pngs": [
+        "images/9a7be5ff05a2970bc535ed599866027cf3c2ad7cec12abcbb5da77dafc88d09c.png"
+      ],
+      "file": "commons-dualsense-edge-controller.webp",
+      "license": "CC0-1.0",
+      "source": "commons",
+      "source_sha256": "c52a197eb9110af3162d69e2b752ef34ec9df1c6911d0580b8d16025502c065b",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ADualSense%20Edge%20Controller.jpg"
+      ],
+      "author": "Sonson2"
+    },
+    {
+      "derived_pngs": [
+        "images/7d81b7bce099ecb18585d92fc075ddec82e4184800c843e8cffb96f05a8f2035.png"
+      ],
+      "file": "commons-dualshock-4-1.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "16f97b604dadd1c5a24c337488ae29fd519233d36d2eb83f27b95e7c9049a006",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ADualshock%204.1.jpg"
+      ],
+      "author": "Kamekonas"
+    },
+    {
+      "derived_pngs": [
+        "images/6406051254cf53b3f55556a61d7c1b4dfb8b31425c0d4cc8be4ea769da02f02b.png"
+      ],
+      "file": "commons-dualshock-4.webp",
+      "license": "Domínio público",
+      "source": "commons",
+      "source_sha256": "8203092af853b3337b45e6f267eef0519b974d7998a61e07dce708b56f9e9d13",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ADualShock%204.jpg"
+      ],
+      "author": "Evan-Amos"
+    },
+    {
+      "derived_pngs": [
+        "images/a6f0e244371919f248debd0e5511c1ad3f433893a2b37eae5969301348630499.png"
+      ],
+      "file": "commons-intellimouse-explorer-3-0-2014-04-27.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "9bd442653a22108eee420c1a3f6659dbc0cb9570a4778fba81d1099081c2b680",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AIntelliMouse%20Explorer%203.0%20-%202014-04-27.jpg"
+      ],
+      "author": "KylieTastic"
+    },
+    {
+      "derived_pngs": [
+        "images/ccc33d7b4d16ed1038fa40318c443b81f2a53a7b6e33ff87ec43cd16a40a8020.png"
+      ],
+      "file": "commons-logitech-attack-3.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "b883ea74800234ae7933837247feffaf294819d6869c6417efc01fea576fc4e0",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20Attack%203.jpg"
+      ],
+      "author": "Diego Salatino"
+    },
+    {
+      "derived_pngs": [
+        "images/c40be6fad1025419e3de229043a5e89bc37b804b9f80fb8c946e0377497a8ffd.png"
+      ],
+      "file": "commons-logitech-f310.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "7d1b5f7f5a34b3fa7bd722c6fb9a62a3e3f7e9222d0f1b091d80017d17865ce3",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20F310.jpg"
+      ],
+      "author": "Wstomsk"
+    },
+    {
+      "derived_pngs": [
+        "images/afbf48fd1fd440deb296c9b78394344df071ccc5cd03c4d595c0f5f0f8e366ec.png"
+      ],
+      "file": "commons-logitech-f710.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "109f87cb0c3b27ae8a6c8b6f885a26ccd795b4e548bb57ae2103d06261e0005d",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20F710.jpg"
+      ],
+      "author": "Wstomsk"
+    },
+    {
+      "derived_pngs": [
+        "images/f82a56ac3f0206175e833639f62ce00fedfcb0988930a09c910381421c43f2b8.png"
+      ],
+      "file": "commons-logitech-g15v2.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "0784a7a7dc606c4fc03c14f6afe7ded6dd3a570b5cfe0ed473859aafd41da840",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20G15v2.png"
+      ],
+      "author": "Alphathon"
+    },
+    {
+      "derived_pngs": [
+        "images/f9425f87c945744cc146450db66948cac82c6496b4d01b79a860088efc501a06.png"
+      ],
+      "file": "commons-logitech-g35-side-view.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "cbc8556f56162ea343972fcd1e43926a5d92803ee4bc318b76d4593a203c6493",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20G35%20side%20view.jpg"
+      ],
+      "author": "Simon A. Eugster"
+    },
+    {
+      "derived_pngs": [
+        "images/b1b5f159aece642eee059a190050b7f855da4e8e05f40768b81f45bc1ce323c3.png"
+      ],
+      "file": "commons-logitech-g5-2007.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "a79149c4daed9b12655f237c8cf872d93243a126a3d9154e2ed4a99f1709e1bd",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech-G5-2007.jpg"
+      ],
+      "author": "cncplyr"
+    },
+    {
+      "derived_pngs": [
+        "images/90108361e8c830db78529639675825a97de036501ca05537fad41bfbaafd9739.png"
+      ],
+      "file": "commons-logitech-g5-mouse-rust.webp",
+      "license": "CC-BY-SA-2.5",
+      "source": "commons",
+      "source_sha256": "0c78b761720f86fa23141e4f95b9fc2f33577dda17d676206d2ef048b9f5187f",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech-G5-Mouse-Rust.jpg"
+      ],
+      "author": "Red (Wikipédia em inglês)"
+    },
+    {
+      "derived_pngs": [
+        "images/3ac9665d95d6540d587f61e1a455019b0aa879510a13a11bcbf2ad613bbddf07.png"
+      ],
+      "file": "commons-logitech-g710-gaming-keybord.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "a60f53309f198c214806deae90faeb972c731615092f7e09d28a8bd3fdb4d208",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20g710%2B%20Gaming%20Keybord.JPG"
+      ],
+      "author": "Ryanx7"
+    },
+    {
+      "derived_pngs": [
+        "images/736e0ec5cc6137b05a892beac5ef9e2f1ddaafbf44defa490cf0b8e0d67532aa.png"
+      ],
+      "file": "commons-logitech-g910-1-2017-01-01.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "6708bdc3587e68ffd0cad8d59003649176500ab7a5d76b1c33b0b830225e8909",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20G910%201%202017-01-01.jpg"
+      ],
+      "author": "FASTILY"
+    },
+    {
+      "derived_pngs": [
+        "images/d0119095eb305cf488a58a112176cd35d6466d6763b8a6b276ba283014b6833e.png"
+      ],
+      "file": "commons-logitech-gaming-keyboard-g15.webp",
+      "license": "Domínio público",
+      "source": "commons",
+      "source_sha256": "64063ab135bb0d9ea2e687f2006ff4c19755ad52ba8c39eb31b2bcba4968c35e",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20Gaming-Keyboard%20G15.jpg"
+      ],
+      "author": "Original uploader was Der Franke at de.wikipedia"
+    },
+    {
+      "derived_pngs": [
+        "images/f7dba1d11f9cfe59e4e4821303995aabd5a5e1f088f52feac6006b904d0ef459.png"
+      ],
+      "file": "commons-logitech-k120-keyboard.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "d04673d7567dc86100589f0c72db23aa33cfdf7330b0cfeddb1312ab272752f2",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20K120%20Keyboard.jpg"
+      ],
+      "author": "TaurusEmerald"
+    },
+    {
+      "derived_pngs": [
+        "images/375bd49bf0708bd6dec2770f456e0ffe1ca0c2138c2821337258a0bd9d26ae07.png"
+      ],
+      "file": "commons-logitech-laser-mx400.webp",
+      "license": "Domínio público",
+      "source": "commons",
+      "source_sha256": "379e50c274e7be68e25e37501b917586a33ff329fce8f3f2e0b98943828b45ce",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20Laser%20MX400.jpg"
+      ],
+      "author": "User:Daniel beardsmore"
+    },
+    {
+      "derived_pngs": [
+        "images/b093dec1102075a0d905202317f1bf2abbaf6cb4ae582d4c51e25a6ec4574b7d.png"
+      ],
+      "file": "commons-logitech-m100-lost-found-wikicon-2017.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "4eb46127e53dd62e17d98e18eeec1dcc1bd61a574aea82df1a1009f6c92af231",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20M100%20%28Lost%26Found%20WikiCon%202017%29.jpg"
+      ],
+      "author": "Sandro Halank (WMDE)"
+    },
+    {
+      "derived_pngs": [
+        "images/2461a89a814d49b4cbb6a99f16267bf5d533bc8edcd3ae83693bc5c05d720f35.png"
+      ],
+      "file": "commons-logitech-m185-2899.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "91eb49462b25e1b183d430b838323278385f26c059d68413c3d229bb6a908fe8",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20M185-2899.jpg"
+      ],
+      "author": "Raimond Spekking"
+    },
+    {
+      "derived_pngs": [
+        "images/b81162915671555f7146382084bfa57fb5934d2ddbac75ebb0212db7d100d0a0.png"
+      ],
+      "file": "commons-logitech-m570-cropped.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "039ff0304d03989139ced7a199b7ee6cc93fb9e3f9630c7123283475465caa91",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20M570%20%28cropped%29.jpg"
+      ],
+      "author": "Alexsh"
+    },
+    {
+      "derived_pngs": [
+        "images/9dfd3a7f4809ee2197d4ea2972534469f1d7036f4033559731926252ef4691a4.png"
+      ],
+      "file": "commons-logitech-mx-300-7121.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "6c5841f25e974a6aca92a8b8ade7df12c89b866f5ad37642ea0e162fe3645783",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20MX%20300%20-7121.jpg"
+      ],
+      "author": "Raimond Spekking"
+    },
+    {
+      "derived_pngs": [
+        "images/97745c9bb3a1bd3b2f0c8557ffdac66e15371f6eddcd7d4b6b309a3c3046e3da.png"
+      ],
+      "file": "commons-logitech-mx-revolution.webp",
+      "license": "CC-BY-SA-2.5",
+      "source": "commons",
+      "source_sha256": "1efd091bc0d7da3dbcda6abfbc106b0f97dde039a790ebcc7690d2d5fd663036",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20MX%20Revolution.jpg"
+      ],
+      "author": "ColinHelvensteijn"
+    },
+    {
+      "derived_pngs": [
+        "images/9c72975861b14518babdebc4877cf60d0f746e5a63f7730cbb3d99dc62b4dcb9.png"
+      ],
+      "file": "commons-logitech-mx518-gaming-mouse-4777334208.webp",
+      "license": "CC-BY-2.0",
+      "source": "commons",
+      "source_sha256": "a77999db531a265cbe26e18660a1e5b442b24fd6acd06df31d30ca77060e0cbc",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20MX518%20Gaming%20Mouse%20%284777334208%29.jpg"
+      ],
+      "author": "gcg2009"
+    },
+    {
+      "derived_pngs": [
+        "images/9c55ff767fca196f4ea088d3f2c605f95a7726907db0a63a9fd834520e93993d.png"
+      ],
+      "file": "commons-logitech-rumblepad-f510-1.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "7e28055a14442117fd06e5abe4147e49a5bc51d814de5c71c2cc29d0a587b9c6",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ALogitech%20Rumblepad%20F510%2C%201.jpg"
+      ],
+      "author": "Morn"
+    },
+    {
+      "derived_pngs": [
+        "images/7013f498085146ac91af6f56a76e8c026c70ab59cbbfc398e6f953b28b6b2b03.png"
+      ],
+      "file": "commons-magic-mouse-2-2018-05-06.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "5a7b1d569f3f035113d51941e9cd774d420582dd8cc0437fdcac9cea6b1a193f",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AMagic%20Mouse%202%202018-05-06.jpg"
+      ],
+      "author": "FASTILY"
+    },
+    {
+      "derived_pngs": [
+        "images/86e1e57b9f92eb3ebae1f0e8a1cf8f4abbb23d90ab76a82d2c5039bad543beea.png"
+      ],
+      "file": "commons-microsoft-intellimouse-explorer-40a.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "1661c98d6d575e2052451b2ef7c35d4482a4b9333d7a54ad42ffe3420d5847d1",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20IntelliMouse%20Explorer%2040A.jpg"
+      ],
+      "author": "Nzeemin"
+    },
+    {
+      "derived_pngs": [
+        "images/2b26d54d1b0ece6910f5a1177528c8bfb0074e15bc376ac3806b14fa5a328d67.png"
+      ],
+      "file": "commons-microsoft-natural-ergonomic-keyboard-4000.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "6470aa8933e0ed08236ae1a284a9facb88868bb0299f0e9d2b9df1bb45397f47",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Natural%20Ergonomic%20Keyboard%204000.jpg"
+      ],
+      "author": "Mliu92"
+    },
+    {
+      "derived_pngs": [
+        "images/ec9eacee26d39468430ee8501e3d1a0c79cf6767947965aad18d5c833bfa0739.png"
+      ],
+      "file": "commons-microsoft-pro-intellimouse-1.webp",
+      "license": "CC0-1.0",
+      "source": "commons",
+      "source_sha256": "1d00d221c5ac9d92f06fbbe27b016877b4282bd98a00847c4348775344a34bd6",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Pro%20IntelliMouse%20--%201.jpg"
+      ],
+      "author": "Pathfinbird"
+    },
+    {
+      "derived_pngs": [
+        "images/d31a989a7b0f9bedc4384dc72837cc1dafd24c069c748ea870bb6a36ed2d7b44.png"
+      ],
+      "file": "commons-microsoft-sidewinder-mouse-2636593023.webp",
+      "license": "CC-BY-2.0",
+      "source": "commons",
+      "source_sha256": "4741b22083b54247e6a0260dc7fdb22f3f0299ce660f1e1e1ebffa5271a8fe56",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Sidewinder%20Mouse%20%282636593023%29.jpg"
+      ],
+      "author": "Robert from Zoetermeer, Netherlands"
+    },
+    {
+      "derived_pngs": [
+        "images/099a37d5798f9d0c34778378c5618e77074d8c2804e0dd52ff7a92bb5c00b684.png"
+      ],
+      "file": "commons-microsoft-sidewinder-x5-adjusted.webp",
+      "license": "CC0-1.0",
+      "source": "commons",
+      "source_sha256": "c2f826029167cdbb199ebbaa703cbd354a2c54db0f26df2d4f2c0d7b81a359fe",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Sidewinder%20X5%20%28adjusted%29.jpg"
+      ],
+      "author": "Hanno Böck"
+    },
+    {
+      "derived_pngs": [
+        "images/579833b13e34cf147042d9bf019cb6ec0a9ac11ab7c45187cf468b1d8e5df0f6.png"
+      ],
+      "file": "commons-microsoft-wired-keyboard-200-5454.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "93e77f1522416558a6c8ae2499f381a066d769a0581a41500c63d17bc725552c",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Wired%20Keyboard%20200-5454.jpg"
+      ],
+      "author": "Raimond Spekking"
+    },
+    {
+      "derived_pngs": [
+        "images/0992bbb126e88d806951f719625678d79a7c40efda6fce78a6ecb9b547f6a8e7.png"
+      ],
+      "file": "commons-microsoft-xbox-one-controller.webp",
+      "license": "Domínio público",
+      "source": "commons",
+      "source_sha256": "e34f5488e5579190eeb2c43f4971a19cee4d5981ead0c3444ff0162108198d81",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AMicrosoft-Xbox-One-controller.jpg"
+      ],
+      "author": "Evan-Amos"
+    },
+    {
+      "derived_pngs": [
+        "images/7059403f63c44a9f738a44ed7752b80228b6270f42aba38ea79752b825427b55.png"
+      ],
+      "file": "commons-ms-digital-media-pro-keyboard-model-1031.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "297bec0377e9f9e87811fbefb2d0a758180aebf9e73f2f8e6f36971cd52111a9",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AMS%20Digital%20Media%20Pro%20Keyboard%20Model%201031.JPG"
+      ],
+      "author": "BrokenSphere"
+    },
+    {
+      "derived_pngs": [
+        "images/00be2ef479a7978be6e7f8f6adb25c80125f9a6fec4a46f5a95485882132c0f7.png"
+      ],
+      "file": "commons-ms-ff2-joystick-3839550620.webp",
+      "license": "CC-BY-SA-2.0",
+      "source": "commons",
+      "source_sha256": "499cb0279c253d67af6b82c882052456bdd1bf18f48382d405f4e3e5faacb8c1",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AMS-FF2-JoyStick%20%283839550620%29.jpg"
+      ],
+      "author": "Oliver Mezger"
+    },
+    {
+      "derived_pngs": [
+        "images/2d377d7c44126d1496ecd2b0ccad96d7dbcad02dc4db635f1aabeacb2f6f688e.png"
+      ],
+      "file": "commons-playstation-5-dualsense-controller-in-midnight-black-2026-02.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "b6aec6b0895ae3d4c025b70081f2e476ad7943a09865846d50bb2f0c1261e81e",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3APlaystation%205%20DualSense%20controller%20in%20Midnight%20Black%2C%202026-02-07%20%28front%29.jpg"
+      ],
+      "author": "Chris Woodrich"
+    },
+    {
+      "derived_pngs": [
+        "images/22f47bdc2a7638d3073d8b1834f6864955c7bd7fa5423c6ae2d5210854316185.png"
+      ],
+      "file": "commons-razer-abyssus-v2-1-2017-03-13.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "77bf5fbbf4db8df1ec7e6c00dea0150a43aac063141ec619749e324285850e92",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20Abyssus%20v2%201%202017-03-13.jpg"
+      ],
+      "author": "FASTILY"
+    },
+    {
+      "derived_pngs": [
+        "images/8d51a300a25df24dbb6b0069289e63ac7de9fcb6ed500bab3633ad4b824b87f8.png"
+      ],
+      "file": "commons-razer-blade-stealth-late-2017.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "7e6ec3dbd776a47403b9b2b664b866028aa3dadbf84bc0160924a6aa940e2467",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20Blade%20Stealth%20Late%202017.png"
+      ],
+      "author": "Limiteddays"
+    },
+    {
+      "derived_pngs": [
+        "images/e8c9ecf82fd0c45e730dfa4553c3ceaf11b8b5ed852cb202c415c03d29519283.png"
+      ],
+      "file": "commons-razer-deathadder-2013-edition-front-oblique-ar-16to10-fs-pnr.webp",
+      "license": "CC-BY-SA-3.0-AT",
+      "source": "commons",
+      "source_sha256": "24553e95ab528f8093e609dab31255157a2585c2c32c11e65c0f2da25993fb88",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20DeathAdder%202013%20Edition-front%20oblique-ar%2016to10-fs%20PNr%C2%B00400.jpg"
+      ],
+      "author": "D-Kuru"
+    },
+    {
+      "derived_pngs": [
+        "images/d4fe7eff806d76ab289d83438ac631719196710e26ad1d539c25247bcc1136cd.png"
+      ],
+      "file": "commons-razer-deathadder-chroma-1-2017-01-01.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "9ba6b6f116fdea0195759574736fbb9d0517444a67b9ac23cc89e0e481382163",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20Deathadder%20Chroma%201%202017-01-01.jpg"
+      ],
+      "author": "FASTILY"
+    },
+    {
+      "derived_pngs": [
+        "images/51884b93f119484388d6639e9b08bf1d704409fe3078febd219af5b4adbd6c77.png"
+      ],
+      "file": "commons-razer-deathadder-elite-top-pnr-0466.webp",
+      "license": "CC-BY-SA-3.0-AT",
+      "source": "commons",
+      "source_sha256": "27b2ea42b5c0ebc2b7506832a6509f4e41f5f579c11bc6b57fe599f7b7eeb92f",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20DeathAdder%20Elite-top%20PNr%C2%B00466.jpg"
+      ],
+      "author": "D-Kuru"
+    },
+    {
+      "derived_pngs": [
+        "images/0491e13d06622f0a07b16410f5fc4a4f82cc1ee9363f687dbe27cc861aa2f163.png"
+      ],
+      "file": "commons-razer-deathadder-v2-pro-wireless-on-a-mousepad.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "9ce10d538d4310113941915521879bc11caf98d3cc37ad587d6a929fb53902ef",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20DeathAdder%20V2%20Pro%20Wireless%20on%20a%20mousepad.jpg"
+      ],
+      "author": "FingerWiki"
+    },
+    {
+      "derived_pngs": [
+        "images/f6740dce96120f00e4f0478cebd7f085aaa78c86baef668d4b3412346b1a674d.png"
+      ],
+      "file": "commons-razer-mamba-1-2017-01-01.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "c493b0c4f65fcdff5a893b5aa3c293f1556261d4156895e4e8e69b99d96f9321",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20Mamba%201%202017-01-01.jpg"
+      ],
+      "author": "FASTILY"
+    },
+    {
+      "derived_pngs": [
+        "images/98bd3d295c3baabf893bf5355f32cc8195d1756c0d3338cf2775a20aeedaee49.png"
+      ],
+      "file": "commons-razer-naga-2014-mmo-gaming-mouse-14714867599.webp",
+      "license": "CC-BY-2.0",
+      "source": "commons",
+      "source_sha256": "9234506fa031dbb533beb02a16f20fe292035c47d924481a39a17871a8318262",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%202014%20MMO%20Gaming%20Mouse%20%2814714867599%29.jpg"
+      ],
+      "author": "osman gucel"
+    },
+    {
+      "derived_pngs": [
+        "images/c729c348776b39e57d1d02c819cfcd201d25d18433003b2b066a9fb734f557c9.png"
+      ],
+      "file": "commons-razer-naga-chroma-1-2017-01-01.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "5f1e80d82f6cedc853c9c3e04928d32d6a24a03991bfd0948471e893f0a86658",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%20Chroma%201%202017-01-01.jpg"
+      ],
+      "author": "FASTILY"
+    },
+    {
+      "derived_pngs": [
+        "images/ef0c80118f2b44e0598599dd88c6a821f68ead7154e6255d5705f58a67f8cd4c.png"
+      ],
+      "file": "commons-razer-naga-classic.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "ab74acbb4144698f77e13ef75025585c8584e14906b7fd9a9724e76c56b07815",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%20Classic.jpg"
+      ],
+      "author": "Fugitron"
+    },
+    {
+      "derived_pngs": [
+        "images/0797a895d1493b77af85f93032d08b2a309950dc35fb265bc50e53aa2243a3d2.png"
+      ],
+      "file": "commons-razer-naga-epic-chroma-top-view.webp",
+      "license": "CC-BY-3.0",
+      "source": "commons",
+      "source_sha256": "ed9b5541fc4da15b98ea8a4eefc766a51e0e13d9145ee02332d6430dcc8d3578",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%20Epic%20Chroma%20top%20view.png"
+      ],
+      "author": "XtremeHardware on YouTube"
+    },
+    {
+      "derived_pngs": [
+        "images/a3fc30e5b7243d7ee1074e44ff0196539eb5c4b2514554ed166695d2809ac10b.png"
+      ],
+      "file": "commons-razer-naga-hex-green-with-razer-mousepad.webp",
+      "license": "CC-BY-3.0",
+      "source": "commons",
+      "source_sha256": "2f52b33b2e8560b980e67fb1553bd18ff143390e1de86d0572210c669b856294",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%20Hex%20Green%20with%20Razer%20mousepad.jpg"
+      ],
+      "author": "дмитрий дугин on YouTube"
+    },
+    {
+      "derived_pngs": [
+        "images/9fd314b2b8e01dead05741ba6862926b66df65a428f44a4ca2789eed5dac5bb0.png"
+      ],
+      "file": "commons-razer-naga-hex-v2-side-on.webp",
+      "license": "CC-BY-3.0",
+      "source": "commons",
+      "source_sha256": "cbad0539cea9393d3190064dcf89f2814e63ae1fa4234ee4f92e2563afca1172",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20Naga%20Hex%20v2%20side%20on.jpg"
+      ],
+      "author": "GamersNET on YouTube"
+    },
+    {
+      "derived_pngs": [
+        "images/39467e1859171c0b4a5df0e5f88abb2b03d4acc4fca61ddb9adaf2410e2d6e4d.png"
+      ],
+      "file": "commons-razer-ornata-chroma-keyboard-top-pnr-0463.webp",
+      "license": "CC-BY-SA-3.0-AT",
+      "source": "commons",
+      "source_sha256": "a1739a1da7cb9f08d632e3262f747d931af0663c789b587c6f05e165f7f0130f",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3ARazer%20Ornata%20Chroma%20keyboard-top%20PNr%C2%B00463.jpg"
+      ],
+      "author": "D-Kuru"
+    },
+    {
+      "derived_pngs": [
+        "images/1d025d6bb8c5ab66c6e41feed3cc3b77f1d206c9c3b735e82039db92c9368a10.png"
+      ],
+      "file": "commons-thinkpad-2009-usb-keyboard-4353301689.webp",
+      "license": "CC-BY-2.0",
+      "source": "commons",
+      "source_sha256": "b6e4a54f15fa44444d3cc4fe6a27e676d09ec26ea782ea01f7182250d2de8854",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AThinkPad%202009%20USB%20keyboard%20%284353301689%29.jpg"
+      ],
+      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan"
+    },
+    {
+      "derived_pngs": [
+        "images/c08bcf78abe1fab5b2103f5dbbb4bc1d74598a36b1412832dac94d05a0d7dbf0.png"
+      ],
+      "file": "commons-xbox-360-wired-controller.webp",
+      "license": "Domínio público",
+      "source": "commons",
+      "source_sha256": "9b8fbe1217830fa67a9fd446c89c477dec137def50196b46df41075d131b119d",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AXbox-360-Wired-Controller.jpg"
+      ],
+      "author": "Evan-amos"
+    },
+    {
+      "derived_pngs": [
+        "images/715ee54abe788e220ec09a9a356595d75e42e03aeee3320b39bb547195cc7fac.png"
+      ],
+      "file": "commons-xbox-360-wireless-controller-white.webp",
+      "license": "Domínio público",
+      "source": "commons",
+      "source_sha256": "03b2324f6fc2462237a22fa1aa867a700bc1a1ef298b00742b7e738095669bf1",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AXbox-360-Wireless-Controller-White.png"
+      ],
+      "author": "Evan-amos"
+    },
+    {
+      "derived_pngs": [
+        "images/a2795d59964ac1bf5842c8897663d0c441a1df3ccbea565eeb81a7d692eb9761.png"
+      ],
+      "file": "commons-xbox-duke-controller.webp",
+      "license": "CC0-1.0",
+      "source": "commons",
+      "source_sha256": "5219edd8c985c91e58ef016c35cbb7b075039124414f67871f371a74936e428d",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AXbox-Duke-Controller.jpg"
+      ],
+      "author": "Evan-Amos"
+    },
+    {
+      "derived_pngs": [
+        "images/159ab4a4a948b369f9f73a5a50ee3767cd40d637f7c8642c0cade045bf5ec02f.png"
+      ],
+      "file": "commons-xbox-one-elite-controller-front.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "8d161deffac012a3c1dbeb431beff46b8f0724c2e5cc9c27d96c4d66fab00661",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AXbox%20One%20Elite%20Controller%20%28front%29.jpg"
+      ],
+      "author": "Mliu92"
+    },
+    {
+      "derived_pngs": [
+        "images/3ae47077e9f21fdd91753058a56fda1eee29eb2d57e07d05b8a3343a126a2019.png"
+      ],
+      "file": "commons-xbox-one-elite-wireless-controller-series-2-model-1797.webp",
+      "license": "CC-BY-SA-2.0",
+      "source": "commons",
+      "source_sha256": "436d43981fb10c39ec8087dde09371f69c0d1e3d125636c9398e7b83a626ea99",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AXbox%20One%20Elite%20Wireless%20Controller%20Series%202%20%28Model%201797%29.jpg"
+      ],
+      "author": "mliu92"
+    },
+    {
+      "derived_pngs": [
+        "images/923d6069e023f085cc3ef8adcfddf6dab34c1b2c7a7fcdbf6ca387339e12effc.png"
+      ],
+      "file": "commons-xbox-one-s-x-controller-model-1708-cropped.webp",
+      "license": "CC-BY-SA-3.0",
+      "source": "commons",
+      "source_sha256": "a4f232b70adffdbd3d9ffe161cf98b4b47658610b9e6b7de3d0aac81b6e997f1",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AXbox%20One%20S%20%26%20X%20controller%20model%201708%20%28cropped%29.jpg"
+      ],
+      "author": "DavidLoveXbox"
+    },
+    {
+      "derived_pngs": [
+        "images/3430b3eec665971b065280c5bbd5dd681115df6864c38890b7ff751390ce9385.png"
+      ],
+      "file": "commons-xbox-s-controller.webp",
+      "license": "Domínio público",
+      "source": "commons",
+      "source_sha256": "25b1bfbe517e96b2116483229ab74d8126376f86f605fcde7e02777936003e98",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AXbox-s-controller.jpg"
+      ],
+      "author": "Evan-Amos"
+    },
+    {
+      "derived_pngs": [
+        "images/02409e2d4577597fd213ae79c78d166b51b7235905baf60694d1f3d1607b7389.png"
+      ],
+      "file": "commons-xbox-wireless-controller-carbon-black.webp",
+      "license": "CC-BY-SA-4.0",
+      "source": "commons",
+      "source_sha256": "d9a91f22a584564d417a83c11ae3b7936817db01b2de5acba90369e522a75138",
+      "upstream": [
+        "https://commons.wikimedia.org/wiki/File%3AXbox%20Wireless%20Controller%20Carbon%20Black.jpg"
+      ],
+      "author": "Der. Bellemer"
+    },
+    {
+      "derived_pngs": [
+        "images/2d1115c37e6425725536f0599d2117277fdf0fb14543b72a78dc0a70c024db01.png"
+      ],
+      "file": "via-04977f6950f82c24.svg",
       "license": "GPL-3.0",
       "source": "keyboards",
-      "source_sha256": "017ff983233ef804f7a572c3757533d248ba118a69a1b2234d1847e1c6edbab5",
+      "source_sha256": "04977f6950f82c24a24ff995a14bae9378be537308ad42887872cdcd1cf09c49",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/ab6d2301354c2604b3d45476168fa2af1e725d5c79cf144fe8a41b60f3400eac.png"
+      ],
+      "file": "via-0674031ad5d02af5.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "0674031ad5d02af51766fb2351dfc355f664d3bd3dde6220c26e261d850a494d",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/ansi_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/87cb00d2c6615499c27e4482fa922fa1db590ba1e32900a9d65e92acd6c2763b.png"
+      ],
+      "file": "via-0f8721260e2098eb.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "0f8721260e2098eb9e0e23c018fed3a7f8ce1c3265b04067758d084645c35fb2",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q12/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c347317ea11171907ef4aedc0cde6117e4ad8d6548ccfc2583b6b11b7a9514b8.png"
+      ],
+      "file": "via-13606bbb97ee8965.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "13606bbb97ee896538ae772748f33af921892337c33caaf4dbff80886bf11301",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/promise87/promise87_wkl.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7727130dba31f3836ae1261bba6b13cbacf67d9f8a962eb8a21693b0c8a4da22.png"
+      ],
+      "file": "via-1a4cc21abe2736c8.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "1a4cc21abe2736c865793cb9a9fe3ec6a2ffdb956fa6c327c2b3a2ae339e4d49",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/jis_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/jis_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/b1dad8134e267a9135018b830329f9fe16dd8bf0ca0c84a802f68d33be39ae1d.png"
+      ],
+      "file": "via-1c3478d3e7cd1eae.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "1c3478d3e7cd1eae9a6e0d67163ab9ddaabd0fb28e6bc1fabf5fea18770f0866",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80h/m80v1h.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80h/m80v2h.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80s/m80v1s.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80s/m80v2s.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/a60102670292d88878bcb4537bc920dc1a6eeed9f38d5e146e52cfb9afc75c12.png"
+      ],
+      "file": "via-1c6b1c511388587d.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "1c6b1c511388587d39d9b602ae76554c955f4e4881beff52a3dcc454ef55356e",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd19x/kbd19x.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/6183ef7594498a8b928a0d7317a032a032f43d7d7d6c8199883ca7a62df05f15.png"
+      ],
+      "file": "via-20b14193db1e0bb8.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "20b14193db1e0bb888b66dee20e1105a0427970b5c55ef1ce2a304b54adff02f",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/jis.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/jis_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/672b64af28782d83fdd2baefadefa60fda6ad6c2eb00be7efa230c49db3e9813.png"
+      ],
+      "file": "via-223d65b57dc7dd62.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "223d65b57dc7dd62f1c5b9315397bf81b735d568c69d1bdb4ed562497c3b7031",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/jis_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/jis_white.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/4dbf11e420cf5c368ae98b91536355a1ac723bd9fe19c11de1339bccba85c392.png"
+      ],
+      "file": "via-243d295c9b1b4795.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "243d295c9b1b4795524927ba01acbb8af0fcdca72cc403d8d18a1edb15199ce7",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/baguette66/baguette66rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/baguette66/baguette66soldered.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/43d8222506daf74f803cc6e6fdb1c7613b3b7d01357f2f8477d99e4e09f19364.png"
+      ],
+      "file": "via-299e35d44f3e92a1.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "299e35d44f3e92a15ff05688a2240267460ee7dbcad89a9bf89bd747c6c32df8",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k2_pro/iso_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k2_pro/iso_white.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k3_pro/iso_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k3_pro/iso_white.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/bd63e0462f5d80200490560b42f8a8095ce2b5a1c94c6768c7587388634caef9.png"
+      ],
+      "file": "via-320b0b4ee9567d7c.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "320b0b4ee9567d7cbd85112c22adeaedc61cbcb8a1f27169f8e7b4a1ceaf69b3",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/05e99840bc3c729a40184da001b57709ff5d669d4fe0acd9e562abdbeb7871e4.png"
+      ],
+      "file": "via-348794bd69b2ed9d.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "348794bd69b2ed9d901af6ecc5436115abe1266bb3f11881f73f8d7219a8b2bd",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/tata80/wk/tata80_wk.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/tata80/wkl/tata80_wkl.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/d9e673d520e423cd3b87630b879e382fcaf2c600bf5ac886f4ec395be5e680d1.png"
+      ],
+      "file": "via-3859f58c223caac6.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "3859f58c223caac697dbceb0c6062c922f813a63280afe49e6564d6255aab2be",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m75/m75h.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m75/m75s.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/16430a250cd61156c295de017290602c8131a84a349d70c8112037d97b977fbf.png"
+      ],
+      "file": "via-3a104f977c3d1a2f.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "3a104f977c3d1a2f5f9ae92d8ea9e410af0054ed8f32fdf2c5d6937338c9a3e9",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/iso_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/iso_white.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/4404907373f0a259b51106e95f16fed3d7d75b4bf677d482e3750ccfcc1ffd29.png"
+      ],
+      "file": "via-3ab3f278dae1f359.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "3ab3f278dae1f3597b674467789b8e1d13018c6dd0e1aa47b5cea3b1f92ac994",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/ansi_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/612c86d10606b8b8a3eb81296d8213bb4409ba52abafeec05338ea0cf4d49a8f.png"
+      ],
+      "file": "via-3e07671407592e33.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "3e07671407592e339e4f538937cafb2f1b066ae8fd945f4b1b347b18c428d4b5",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/creek70/creek70.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/cfb98147c1a664a7e2d0d77a00bd7e1bb5818b0f55a4ea4a925e3f505350e084.png"
+      ],
+      "file": "via-4229307127eeabf7.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "4229307127eeabf79492b0ea0be2f3ee63d27b124de3c3012f97d9574cb30a58",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q7/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v7/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/5bb21bd47055671bd48646800d6fa9d20bb3f249d073145167485b595a42afef.png"
+      ],
+      "file": "via-429959c6207fa4f5.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "429959c6207fa4f5e98202f2da3ab8e37e4f1b7ae9e9d4de2457ba80c342fefe",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/drop/alt/alt.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgbv1.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgbv2.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgbv3.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67rev1/kbd67rev1.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/phaseone/phaseone.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m65ha/m65ha_alpha.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m65s/m65s.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/2e06a0855bf42fcaa487dbe173044dd328f0f4dd86d97d56d496c7b40e36baeb.png"
+      ],
+      "file": "via-444e0985f293ba78.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "444e0985f293ba787e909e256e95d7787bdc4eff1b7e3094b6834cf963b0d35c",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/promise87/promise87_ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7a61ef188a3d5346ccb9fcd11aa27815684465bc183b55753c0e27fec4a80077.png"
+      ],
+      "file": "via-4451a1b39d8406be.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "4451a1b39d8406be93fa67366a77e55947e5020207206ebe30a258ec9c546c31",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/ansi_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/ansi_white.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/8e8b84bf505782985fd68b99190ecf4d12ed4bb6a11d15c7976a542d35704176.png"
+      ],
+      "file": "via-44ee51f8636beecc.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "44ee51f8636beecc1f8cef2d6e7c3ea37fc9adb2874cfddc5127ad7d31d6f6d8",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/jis_stm32l432.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/jis_stm32l432_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/jis.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/jis_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/d4b1be94edd2c4fad2b41d9bc9866bb1cf2803273f540feb1620c229f2dbd546.png"
+      ],
+      "file": "via-4611f2478eddb8be.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "4611f2478eddb8be18a16d94a1fc90eb8698353b5362cf318735e0a319c7d970",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_atmega32u4.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_atmega32u4_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_stm32l432.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_stm32l432_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1_pro/iso_rgb_knob.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7a339f9dc36786bc1f52b6cae20e94ddd116cdb153ba59e5b957b09c833fe42f.png"
+      ],
+      "file": "via-4a27dd37df7841f9.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "4a27dd37df7841f9456bed20f0d7f62efaf1543d2067edff229dde6ec016d30b",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/bd63e0462f5d80200490560b42f8a8095ce2b5a1c94c6768c7587388634caef9.png"
+      ],
+      "file": "via-4bedc7885e295ca8.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "4bedc7885e295ca8d33771b4cff964bf3a18c7da46d01f9d21dafbdad0c10392",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/anis.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c483dff61a6dfaebaec22d9fed0a110f8ef6db51409e9013ad1306e3f6261f89.png"
+      ],
+      "file": "via-4c43685d1ea3c4f7.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "4c43685d1ea3c4f71902dca6b2c8d194f92e4001ff5230bf6e15fa3bbab3746c",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/iso.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/0f672778659e52c51131b8d1c84be04be3e8e08575dc17e811491cf7c29132eb.png"
+      ],
+      "file": "via-4d08ad409dd10365.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "4d08ad409dd1036579f04ec47ba0ed3d32df202da29c808f21cad8cec910cba1",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67hotswap/kbd67hotswap.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/f9085987f88d6959b9c1cf091d2bd0c72eedd51e1084e7f3051efa48fbef7bd5.png"
+      ],
+      "file": "via-4d29551230ed26b2.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "4d29551230ed26b2dbaf3ed9c47ffdbcb43d32672418e3c953cc02e9487d941f",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/915a573199312db1fc0505691bd22585cfbe9207cb5dc04435467a7d83dc72fe.png"
+      ],
+      "file": "via-4ee98ed6ea029de0.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "4ee98ed6ea029de077e591fcf22ebe5ebd21c3546430dca0457a63b3f624202e",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/feker/ik75/ik75.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/5f5bd1222188168d301a578da1da973441c941d7b722b870a92e2f29c8c601ae.png"
+      ],
+      "file": "via-50408454b322b5d2.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "50408454b322b5d2dd670cb46834bdf1bd4c5bdfb64269b70887eb59944d7ac3",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/mammoth75x/mammoth75x.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/61679e6ede2ef276b4d294f0d587699bcd3da6c12f58f776b5d860acd564895b.png"
+      ],
+      "file": "via-558d4846617f1403.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "558d4846617f14031893c58df52203ec29ec39a7a4cc2d6204b8c6517f6b2c81",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67rev2/kbd67rev2.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/ansi_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/ansi_white.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k7_pro/ansi_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k7_pro/ansi_white.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/5bd869d3d5af30589b41f8a1a5ef749baf70c7ba1bf7b04196ebc34ffc7df092.png"
+      ],
+      "file": "via-599e1ed880013da1.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "599e1ed880013da1e7be2c36fae1266efe48d5278d95d292b3a4e5ffcb98ea34",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/niu_mini/niu_mini.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/e2e285a8c975d8aed92151a976e5c272d26786b78d5eaa43156abd991d08fa49.png"
+      ],
+      "file": "via-5d71d8a3ff8b53e4.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "5d71d8a3ff8b53e4e1ca3a954b3096303f75f2215c6568d228a0d0d59e7c783c",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bella/bella_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bella_soldered/bella_soldered.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/df2524f3824e933df7f049da881b21ffdc1d046d87ac8432164102e22d44fb59.png"
+      ],
+      "file": "via-62cf628896a17906.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "62cf628896a1790645b6077a59795a887b28764f7831d7c664d1f27c805f9e24",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q4/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v4/iso.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/e98b52a30f07116a47e294d971546f67a7e9844695f7fdc53b5cabe18b146dbf.png"
+      ],
+      "file": "via-65e48b0e2f9cbc53.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "65e48b0e2f9cbc5317089a39a2e306862e3854ae51fa1018fe4d8a8661609deb",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7841ed692ef4889731e5f2b6748bbdb8bf70aa48120d31df468f440ef6af4c80.png"
+      ],
+      "file": "via-6845e844dfd557f9.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "6845e844dfd557f9f11b440550bbb7b6ff1d07f74731e798b5d3f703d450ec9a",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/856df42d0733f1f96b028c5fc77681d0a4103ec47fb8f6eb8c6347bf02358f85.png"
+      ],
+      "file": "via-69313221f32a5eb6.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "69313221f32a5eb6a2342ccc52097241b1ae8faae96d7d3d833d603e50d202d1",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q60/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/4c0d9fb6e81311bdfce6bae49278710a2882660b12ee2bb3b6ca0f5e8c0f468f.png"
+      ],
+      "file": "via-6bddac78d8dd1e8f.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "6bddac78d8dd1e8fbb9bd702f89378cd5d33d8f1cf6c5e8737531fd380a37458",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom65/zoom65.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom65_lite/zoom65_lite.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/ac293d288fd92ebe0964ad49e2633c2d28416a6657a79d38206325f94db1668c.png"
+      ],
+      "file": "via-73d0f3e206acacef.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "73d0f3e206acaceff4598f4256c808118e6094fa01c68c452599402cc6bfc65b",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom87/zoom87.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/ea7b6503c988d62f20975a943c9e6be472a6838af6ba14cbaf42548cd705b796.png"
+      ],
+      "file": "via-74f482a487d49580.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "74f482a487d4958085113b614f0040004ed898067684bd7a68c54f67266a3ee7",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/iso.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/de7c3e0994e136297a2e64bc18c9f1201fffe68d260bc69947a7c58a159095bf.png"
+      ],
+      "file": "via-759cdc5073cc7273.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "759cdc5073cc72736e34b76e3491dc50dc88ca3fc49513750a02e0334c46849f",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/8b5595911090f1ae9089c16a644ad042bac16e268dfbd52591c8810927ecab76.png"
+      ],
+      "file": "via-87ef7435791ddc80.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "87ef7435791ddc80332d98d20d9376343c48843a22a4512b39fb04d8748cfc43",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q7/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v7/iso.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/9fc717197a4567fe775625befce0282e73b935221c36eb6b842853c4ec4d9342.png"
+      ],
+      "file": "via-8a08117f8b0b1523.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "8a08117f8b0b15237af9fbeff14278f2c954b49e9ad06d020e6a3854c86bcc4a",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/jis.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/jis.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c483dff61a6dfaebaec22d9fed0a110f8ef6db51409e9013ad1306e3f6261f89.png"
+      ],
+      "file": "via-8dd8c4f119b02b56.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "8dd8c4f119b02b56fe0b0a1abcda4faf51bc9aa4bf8b2e0f0c87bcb4beb82dbd",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7866bea16c37bd8d14a4df68d14103598a2edcad083c66b900994e802c7e1384.png"
+      ],
+      "file": "via-919cf47fefc1aa37.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "919cf47fefc1aa3762c64c80b43c819e0d38a7e710112e1b88928954cccb4406",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/iso_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/404df4b04235d545ae4fe5dae68655f4b7fc5732f3ead8e9c50c2f875008649f.png"
+      ],
+      "file": "via-9200a9e993118626.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "9200a9e993118626a397ff263db18851588dbd0f4332ef38bfa44ed28162bace",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/93721a117f9c51b9f1470fe774f55e90a8000273d0881f4b0c6bc1f3dded98aa.png"
+      ],
+      "file": "via-922fd4cc907c0cfa.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "922fd4cc907c0cfaeb64bb81aa196bed3409595fda10b76140c81cd618810d0f",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/ikki68/ikki68.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/f1e31c50ce2cdd43ffcb6dfb9a191347e3ae232e3e5a0518e40091ef05f0beb8.png"
+      ],
+      "file": "via-92e77bc6da772b64.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "92e77bc6da772b6498e69ec516c969bea730343ede58b6688fd8f03509dd3623",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/drop/sense75/sense75.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_atmega32u4.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_atmega32u4_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_stm32l432.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_stm32l432_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1_pro/ansi_rgb_knob.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/beb3e22c3b3287c28de451373b79c04529a6247b7d695152fc7a534a0451ad54.png"
+      ],
+      "file": "via-931c4e94d02a20ea.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "931c4e94d02a20ea84ed57afb0a65b953bfba44eda729bcbee89fe5e12afa232",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k10_pro/ansi_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k10_pro/ansi_white.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/f9e76024887542c6b5571fba10d8c1598654c3baf5136904ab242fbce6fe94f3.png"
+      ],
+      "file": "via-9c3fec8a9cfd70cf.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "9c3fec8a9cfd70cf6b7513eb30b02484faa48a26a484d7a2bab733ffe63738d0",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/59cd608990c22aa60508a2c554034c8d08e096375c70a949c3a83877ae133cd4.png"
+      ],
+      "file": "via-9ff92ec1ae467a34.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "9ff92ec1ae467a3414ff14653a56f7fca03ac576e5a77bf8d468b281f8225ae8",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q12/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/1a8ce5c30e407ff248428154206964b0f3e6bef54693727c19341356b1ee2d50.png"
+      ],
+      "file": "via-afa401f9127aaf86.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "afa401f9127aaf8695fc4c9fdde34f13bbad62c2ffa063f2900d37c123b9c2fb",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/odin/odin_rgb.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/ce05375151f3bcd245c41a2ae865263564db485fc4fe51a3c6192d3b6157528a.png"
+      ],
+      "file": "via-bce81f54f8cb8cb2.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "bce81f54f8cb8cb26a94023067aa6ead34136851847a3e3584899a62f6b21d2c",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/ikki68_aurora/ikki68_aurora.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/ab311bbadcba08bca4ca8473bbdbc934ea4b94cb00dd073b18518426885938ab.png"
+      ],
+      "file": "via-bf6c75ec352ba27d.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "bf6c75ec352ba27d49a76d3c8c2943e97fa621cf3a7b476590debad361bd16a3",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiisoldered.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/acabcf937fa78ed29b695f7d9ff85fcf4399404e20898bf61241f3de0bbc6d59.png"
+      ],
+      "file": "via-c4a10f01a73dea5e.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "c4a10f01a73dea5e6efb32c66e9c371801c029ee6866740c1c4409ea4126faed",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bounce/bonce75_hotswap.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bounce/bonce75_soldered.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/fab1f51d33b00dc2e5daa2530a48a2fc6940e6234db47694242dd62e3a754516.png"
+      ],
+      "file": "via-ccaab79019ddc50a.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "ccaab79019ddc50ac1a7fa2a5f6279303885f559fddb5c6c653b647872970ee3",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q65/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/6183ef7594498a8b928a0d7317a032a032f43d7d7d6c8199883ca7a62df05f15.png"
+      ],
+      "file": "via-cd59b49325ce4dde.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "cd59b49325ce4dde316beb47eabe81fe217f9cb8a897357d2a201933204ebd15",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/jis.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/jis_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/88c233b57417cb81ce40f960e5c67b923853a5b3bd094ede7b4cf1727084fa78.png"
+      ],
+      "file": "via-d06156a521696ef2.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "d06156a521696ef2d5f2a405f7c7b8dee133c9a2b608c9608a9d65b8b1f28746",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/odinmini/odinmini.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/dae3a40e45a7fc2497b00d0743dc31eb9f895b9d58add79d3442b5326097fc07.png"
+      ],
+      "file": "via-d1360f92217dc856.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "d1360f92217dc85681432388f31c0aa495d289e4aaa36755b7eabcc0b49294d9",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q4/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v4/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/5ca8a2e6af2f19c0f4b0c0d0b592f018aba38fb85e8511abbd8344517637f043.png"
+      ],
+      "file": "via-d6aa383eb0c540a2.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "d6aa383eb0c540a2ea0e0d7d3bdf3a11109da368167b331e082e56eb8849ed21",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/serneity65/serneity65.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/0ab9a2e7acadc3545ab36ca5477f1ff50e34494660c8e9001df758dcd0d06c43.png"
+      ],
+      "file": "via-d89c1e0b4e7cb520.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "d89c1e0b4e7cb52065cf8b868c43bb5192880a741fd67f677d71c30162180425",
       "upstream": [
         "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd75/kbd75hs.json",
         "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd75/kbd75rev1.json",
@@ -24,12 +2058,12 @@
     },
     {
       "derived_pngs": [
-        "images/95ae64fe30b563db03b8e681c4bccf56f6d4e21fccf979a9ff5a785af8a1ef39.png"
+        "images/7b0218e842cf7c2cf39c6c28e0af105b5973a40009320504a646573c43623789.png"
       ],
-      "file": "via-11655e2442aeda82.svg",
+      "file": "via-dc927908f47599e5.svg",
       "license": "GPL-3.0",
       "source": "keyboards",
-      "source_sha256": "11655e2442aeda8262e88b6c2130357a9f76f2f2eef0522043e8216331d929ae",
+      "source_sha256": "dc927908f47599e53d05efcd1522da2aaf77d7f5c6a424b1aef4844a23db72d5",
       "upstream": [
         "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/iso_rgb.json",
         "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/iso_white.json",
@@ -38,487 +2072,12 @@
     },
     {
       "derived_pngs": [
-        "images/f309c878d25150e4537ea7af73f5362907e81365b236f4d041ab3132b022757f.png"
+        "images/d771ea8c2d915a6664dcb153eb43fbe467f0b829ec57bbb1b2a76a69c7c7eed3.png"
       ],
-      "file": "via-11b6186efd4788c5.svg",
+      "file": "via-e037d35e3cb675b9.svg",
       "license": "GPL-3.0",
       "source": "keyboards",
-      "source_sha256": "11b6186efd4788c560692e39286923502d319e34b3d8de35aafa41fa557b055b",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/creek70/creek70.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/0fd4278fe4f29bd4365d8cb0cfc1a0fc63358631b151e5c6e02dc9127f4f95fb.png"
-      ],
-      "file": "via-18e20ba7245fa909.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "18e20ba7245fa9098822ccc81c45c720dac3630f5974951430c861fce45c779c",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q4/ansi.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v4/ansi.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/919e49f0d4ccb2056caa92bc53f59d3c7f05faa0719cb0fe6aac609b0cd4ef22.png"
-      ],
-      "file": "via-19671d066286a414.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "19671d066286a4144d652126afe15aa09d198eea2756784a7a2726cfc975862d",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bella/bella_rgb.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bella_soldered/bella_soldered.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/33b77343a79d4105f34de9c27c27473ac26b954af8e6c47c47911b9f17505c1e.png"
-      ],
-      "file": "via-1a810d670e8c00b3.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "1a810d670e8c00b3821ed294619bab0eb86bc618a715d2036bf9dc9287d3b196",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67rev2/kbd67rev2.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/ansi_rgb.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/ansi_white.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k7_pro/ansi_rgb.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k7_pro/ansi_white.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/5ac08acc576918f2519512d515d0116910dcefcd188184ce0925001fd02334d5.png"
-      ],
-      "file": "via-1af9d24e95ac74ca.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "1af9d24e95ac74ca4d776a572d9fc5da498cfe5092c05e74288e7cf97e69f4a0",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/ikki68_aurora/ikki68_aurora.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/f9b2b9abee82fdeda758812454d3bb5f9604b9a007f9735a19bb673bee0af368.png"
-      ],
-      "file": "via-1ca5acfd4056dcc2.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "1ca5acfd4056dcc233feef7a35c4cfa5e30e47c08ad5d180ae8f2ee6892abae5",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q60/ansi.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/d0eed913d923fbe265a08b7b8cba0ac0ef963701a1bd804df826677ac52403fe.png"
-      ],
-      "file": "via-1d2229472dfed891.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "1d2229472dfed891e77a6395ff5ce90a3bc6b4074b9ef8706ec29622ca4aba73",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/promise87/promise87_ansi.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/c647bc55de310df74044df4fc52b7185378230849d669959f22f96445ee9045d.png"
-      ],
-      "file": "via-1e6321850323d18e.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "1e6321850323d18ec3fc1e1dc476a228be72e00cdd7e94094b5418fb7bc8653a",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/iso.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/iso.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/7d5efc864c1513637a584c3188bfb7b435a8b236f81955a40c0731d39b6091d9.png"
-      ],
-      "file": "via-20094c8907c30e1a.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "20094c8907c30e1a107b51c7b81d7488b00820324ba596d2441e4c2f3ce5404b",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/odin/odin_rgb.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/25bb4d98187a2343a2d6ef1b7cadc5b6eb11f10aa12e3fecd4d1c2bfd2497542.png"
-      ],
-      "file": "via-2217271140f504b0.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "2217271140f504b00aa7ff5adc77d50ba5a92b89b13ba55afaedbd09aa58c020",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bella/bella_rgb_iso.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/c625a0eb59e5618973f435badd5a6ef4a2daa263b6acdca59c2923b73b820a33.png"
-      ],
-      "file": "via-238cf87a53f5064f.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "238cf87a53f5064fae89715d14164eb4779c1be08667c27022a7298a4e5c73f0",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80h/m80v1h.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80h/m80v2h.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80s/m80v1s.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80s/m80v2s.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/3b98c6747414dcf0e1108e5fda0310a9ecd3259c4ac2ebda5ba1f9d787134e90.png"
-      ],
-      "file": "via-26eecf923376ee87.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "26eecf923376ee873545dbc36479911961e76fa2c2c46c6227739ce0fdeb0eb0",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/iso.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/iso_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/53e366d5d24a129e017ef2ae12356cbb38f8e0ccc028c4aabf716f4f8c6474ad.png"
-      ],
-      "file": "via-2fdc092800e746b6.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "2fdc092800e746b6d1a06df1cd7ae96f2a215f8e24fab254dbf090f264a66cd3",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/tiger80/tiger80.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/1f5ecd98aa2c0c3daa205f0dc4cbb64ed19330b754ed553944470303f2a09d44.png"
-      ],
-      "file": "via-3407378215dafaa9.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "3407378215dafaa982ef9272ca2ec834e339d766e506e28c009f1a96352989f7",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/ansi.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/ansi_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/746f4cb16c013f30ae31a68da0048ed89fd0de7daa9fc5a868cc6d6e758352f4.png"
-      ],
-      "file": "via-35465e935e6777a1.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "35465e935e6777a1b41160b101820cbf5a2252c1094d992ef2fb5576fef6dadd",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/jis.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/jis_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/f670a126eed21cb91de8a1fdd64abddaa24aaf7308a00780809a17284b05e508.png"
-      ],
-      "file": "via-355d77e210e01feb.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "355d77e210e01febbbc48c03267543c3404a51ff9e31cf594013c91b029e81cc",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/iso_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/43dc864ecb7f5b9e1f0f7231cd3e948d52c05c315530729b91a5f8ebabc2c59f.png"
-      ],
-      "file": "via-3eefac0c2862f08b.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "3eefac0c2862f08b4512f354465d29fd6e52bdb40d58319a8a2b9e5a98d37d76",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67hotswap/kbd67hotswap.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/7d1be070c0033e22ca948512d58d7337f9b03d706401388a23e1ce2e46dba4fc.png"
-      ],
-      "file": "via-40da5452442c1097.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "40da5452442c1097448cdf738af4c1da0e1d3a842aab0ea632d54d5191fa5684",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/iso.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/b74843f16835200364f7276a48731b240ebf8cb89f4b35fc8ab3a7817d777d8a.png"
-      ],
-      "file": "via-4a5ea2abe81bef08.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "4a5ea2abe81bef087c0e405d758e92fc87e6a2bbf4b0255e577c15f2496920b0",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q12/ansi_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/9a9c4ee8eec4470199d529e3db60811f5ab995cb7271569cbec107a368dbd768.png"
-      ],
-      "file": "via-5583e79e55e9c2fd.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "5583e79e55e9c2fd017deefe38ef453959aa5c31e63a23b61d3a104b102fa3a2",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k10_pro/ansi_rgb.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k10_pro/ansi_white.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/ansi.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/ansi.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/df89bc857b092f623b93265f603cb6a0a141219a03943660b403be045f567841.png"
-      ],
-      "file": "via-57cedd7173646bca.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "57cedd7173646bca69f4ff22f00b9689470847a16b01b0e264162d0b076599a4",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/feker/ik75/ik75.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/a1d6ec5a4b4ed2d7e42bdc0b0b3e1ee574553df9045c775094af91cfe5e3f8e3.png"
-      ],
-      "file": "via-5b3ef0b184b9ae7c.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "5b3ef0b184b9ae7cca6792e144fc4736a7d33ca6e89360644562c2da5e13c4e2",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgb_iso.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m65hi/m65hi_alpha.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/e678188ec1b56b618c144918ac453c1e8de871ed5cf0ff590ba881313d528fe3.png"
-      ],
-      "file": "via-5bfff65be17307be.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "5bfff65be17307be8e045cf4b99ed09bb54a5739493ec9cdf06e873e01bfc1fe",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q7/iso.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v7/iso.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/82e478bb9ac2176f87085f9821b8208094a768ca8c6834c2883cfb96bf457f61.png"
-      ],
-      "file": "via-63b886e7be05c2da.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "63b886e7be05c2dab5d153db25c227635011d4d11db3f2218010d81dc8164984",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/drop/alt/alt.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgbv1.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgbv2.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgbv3.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67rev1/kbd67rev1.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/phaseone/phaseone.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m65ha/m65ha_alpha.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m65s/m65s.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/50aa930cd63ed1b2028468cd4d7f45abf058abc0d9162534c5cb5943341c36a9.png"
-      ],
-      "file": "via-688a38adf389f9c4.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "688a38adf389f9c4ae8c7ecfa8ff8baaa970d2c2e0cb41acc604e018d62af99b",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k2_pro/iso_rgb.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k2_pro/iso_white.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k3_pro/iso_rgb.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k3_pro/iso_white.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/54b1b18e83c4a19e852138b5c60245288cd27dc3faac02e69239627633e009a0.png"
-      ],
-      "file": "via-6a91fd4887089ab6.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "6a91fd4887089ab634a3d01a7dae28581e06e2c1debea48027a13f16967ba675",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/drop/sense75/sense75.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_atmega32u4.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_atmega32u4_encoder.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_stm32l432.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_stm32l432_encoder.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1_pro/ansi_rgb_knob.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/ansi.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/ansi_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/e7839fe8793f5bfef0ca8b9da4ca5b24ce6b041c8df6f931a4249f99ebe9063e.png"
-      ],
-      "file": "via-6d74b2368b7a617b.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "6d74b2368b7a617b8e3123bcc70b9df4bf09799b0fdd2a2e14816d3674aaf726",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_atmega32u4.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_atmega32u4_encoder.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_stm32l432.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_stm32l432_encoder.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1_pro/iso_rgb_knob.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/iso.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/iso_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/c40049697d103c53eda958f15ddbb08da40b09ce16172f88a4d5a77bed679a0b.png"
-      ],
-      "file": "via-6f5b7a658973ceb0.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "6f5b7a658973ceb0240b0b403bd0034aeabc4805bcdde54959491245bafdf20c",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/ansi_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/6c3a6079fd5710aa4220ebcd188af410ad1e4e418894464bd5be343cbe1458b4.png"
-      ],
-      "file": "via-6fd292d56aa97954.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "6fd292d56aa979541e26d20135b45c4524c6bc5768aea0b61d7717c9241a3f2e",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/odinmini/odinmini.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/0f0844f015c5d401d1ec5e94de5f77a3db9c23a23cb750fa330beec10fca9002.png"
-      ],
-      "file": "via-7165934edbdd58f7.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "7165934edbdd58f7293000cfada1b8dd9d99f76ca556e5e3ca6db078103f7bdc",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiisoldered.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/837926f0dccd30fa52c20da987a30302e3c7ab205c45ca0d8653189e669b6920.png"
-      ],
-      "file": "via-7d38c3172d8315c3.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "7d38c3172d8315c3d1ab06f873244e450402e339b04019f3f585470f9ff83754",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom87/zoom87.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/cb34fce59bc5d09cd6a696581fe0959021d433ad986ecd74262eb7ae566ae97e.png"
-      ],
-      "file": "via-7d6bfb65b72ee634.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "7d6bfb65b72ee634fcb374f6a9c70cbec71e527285ceaea5d2a84e210cbaf21a",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/ansi_encoder.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/ansi_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/b7ccbb34badcaf8d9626bca4996aa8c78bf3dfecdd59c9ce52137583385186c5.png"
-      ],
-      "file": "via-7dc83608485da56f.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "7dc83608485da56f876b137db39f0152e64fe76057dd0e47bc71482d07011c27",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/iso_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/e68a08fc97534c56ed9ca5f4ebe430482b4882d5783b32b87ed4e3a9ce832607.png"
-      ],
-      "file": "via-7f45d704f1731512.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "7f45d704f1731512f808c546eeb94a7042566c688e731e12423870dcb887b7c5",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/jis_encoder.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/jis_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/05463323af03b47d01fc4419ca148b4124eabef8e869868d546222d9b4d9a7d4.png"
-      ],
-      "file": "via-8eb68e9786ee2ce5.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "8eb68e9786ee2ce59fe8a7cb396be316f30220656f4a0ce57324a4fc0b6bc3f8",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/jis_rgb.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/cb82d4cd1d1c2a254568df63b565434e8aff93344d0fe787afbccac49e63cf6c.png"
-      ],
-      "file": "via-946684c240bd23d0.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "946684c240bd23d0fdee6fb4cfb2f5bc9f9c249a67d433babebfb0b9bf874010",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom75/zoom75.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/386e41c93b68341c058104e4bbccdebe7cbc5187f1d4595a8c3b101a9a18d080.png"
-      ],
-      "file": "via-965c7400ecab23d1.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "965c7400ecab23d147a93173be91e003a7fe81214bdad2f920d1973e7b730f56",
+      "source_sha256": "e037d35e3cb675b965e3328abb7393710c41237a890b7db56def88bd9268887d",
       "upstream": [
         "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/iso.json",
         "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/iso_encoder.json",
@@ -527,76 +2086,61 @@
     },
     {
       "derived_pngs": [
-        "images/8b566cd9037c90b6042510d88db39851b814fa0f1df22fb4659c8e2c5d7790e8.png"
+        "images/b0d1bac1f44767935c88e13840cd5907d44f10836a14696b493dc04b9473b6da.png"
       ],
-      "file": "via-96eabc6a21b691ec.svg",
+      "file": "via-e06e8e8c2a18398f.svg",
       "license": "GPL-3.0",
       "source": "keyboards",
-      "source_sha256": "96eabc6a21b691ecba7c022e827ae9ae54833ca89a70c57da285bcb6231dfa5c",
+      "source_sha256": "e06e8e8c2a18398fcbb64cab4707e60cd89bf55f84ca4085f53d58e248177f0a",
       "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/iso_rgb.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/iso_white.json"
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgb_iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m65hi/m65hi_alpha.json"
       ]
     },
     {
       "derived_pngs": [
-        "images/483e926e49f27818f5e9f049b907f8049dc9ca19071aa10be24dbcd61b8dd033.png"
+        "images/1baa478b8aa4dfbc2512e0b304801a3301ee9b836a8de79513f2ca30037f3df1.png"
       ],
-      "file": "via-971859cf9c2b4219.svg",
+      "file": "via-e941cb0729a8d7ad.svg",
       "license": "GPL-3.0",
       "source": "keyboards",
-      "source_sha256": "971859cf9c2b4219fe56dd81e0dfea31289e08756a1dabb2cf99da08dc08764e",
+      "source_sha256": "e941cb0729a8d7adadfd51d11fa9ba633c8a84406d4bfb3f42c8dc52fc4d01df",
       "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/ansi.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/ansi.json"
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bella/bella_rgb_iso.json"
       ]
     },
     {
       "derived_pngs": [
-        "images/df262b1bfa1b940be41b8eac02e5aaf6913594d66ffbe850a3bce635a71f0f1a.png"
+        "images/5067d9296f9a72218804bfab3967e79e623e3f4a5e28efe01fe78d47bb670d74.png"
       ],
-      "file": "via-9764010830ca623e.svg",
+      "file": "via-ea38da18dd07d31e.svg",
       "license": "GPL-3.0",
       "source": "keyboards",
-      "source_sha256": "9764010830ca623e37179e4a6bf64e8cdc69be7ed5dc360aebc85931ff706166",
+      "source_sha256": "ea38da18dd07d31ea35f6a45349427f4621700a9142f3221ba4fab87b11cb883",
       "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/anis.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/ansi_encoder.json"
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/jis_rgb.json"
       ]
     },
     {
       "derived_pngs": [
-        "images/d98693c1b88785e4c37c23d7aa2061c1cb81b8c0808c252dfc3b2f81003ada10.png"
+        "images/d06c37a3140973ef1418c9fce8042631bb65bf26e68be1a089da83df709395da.png"
       ],
-      "file": "via-97bfb920131f5a77.svg",
+      "file": "via-ef8ec5f34527ee37.svg",
       "license": "GPL-3.0",
       "source": "keyboards",
-      "source_sha256": "97bfb920131f5a77b2552c8f1c55c19021cbfa8594c8189058c74a3c8482e1e1",
+      "source_sha256": "ef8ec5f34527ee378461886cb27b32b2fe341bebb57559945a4c6bbc625acb91",
       "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/baguette66/baguette66rgb.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/baguette66/baguette66soldered.json"
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/tiger80/tiger80.json"
       ]
     },
     {
       "derived_pngs": [
-        "images/455570ee8b3c2cb34a2bf93ddc551dbef7f705427d3c3b10ceac1643dba08e71.png"
+        "images/5affc0ddb34c6cab0a789dc6b65219ff479ee8e788fc0b076d151fa941171e6e.png"
       ],
-      "file": "via-9ef0825773e3efad.svg",
+      "file": "via-efe36d19f14d2908.svg",
       "license": "GPL-3.0",
       "source": "keyboards",
-      "source_sha256": "9ef0825773e3efadf284f56325fa39f97c487fff8042f614ef06c16ffff4b5e6",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/serneity65/serneity65.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/6e26606610035e0e7bb496c902808d1c64fe96c24d948fdf2fa962b9600c1f66.png"
-      ],
-      "file": "via-a1ef3eb9ef705d34.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "a1ef3eb9ef705d34c56b3388c48b9156e35fbca34f517aa2453a78c1455b8ecc",
+      "source_sha256": "efe36d19f14d2908562f06634ded90fa549f3f630d82c3cbbf83c9c1922746b1",
       "upstream": [
         "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/iso.json",
         "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/iso.json"
@@ -604,314 +2148,19 @@
     },
     {
       "derived_pngs": [
-        "images/1ad3e5291f6e2e677361a94fdc8181ab3fa1f5fa07e69bc4352aa3d1738865e3.png"
+        "images/27d9c2e71a1c4e2f3f6072b5ed82f9309e11284450bf08a268c87f9cadea6fd8.png"
       ],
-      "file": "via-a582476b05ca8274.svg",
+      "file": "via-f258bda860bfdec6.svg",
       "license": "GPL-3.0",
       "source": "keyboards",
-      "source_sha256": "a582476b05ca827402263f9f6cf6c8c1342e33e50635702b8f689441cf92e699",
+      "source_sha256": "f258bda860bfdec676610fd3dfdd6fc387ce08b57298f6b73fce7fc6841c99df",
       "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bounce/bonce75_hotswap.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bounce/bonce75_soldered.json"
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom75/zoom75.json"
       ]
     },
     {
       "derived_pngs": [
-        "images/6240c75e07058e42257b722fe28ffb111570c63f3b213c86e02e21f7af8532f6.png"
-      ],
-      "file": "via-a59169caf9bab1a1.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "a59169caf9bab1a1a4aa8d77dc8060eb5c6bfa0f591598feb8ab4af6aa792977",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/ansi_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/06de8e786a4cc5dca2f453a53b11e28759a98f0f4ec0c08277e85b3c8754581b.png"
-      ],
-      "file": "via-a93012364bae33f6.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "a93012364bae33f645623313a9bfac64d97b8f1366a94a4300d8d14293b3a60a",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/iso_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/3e5fc0e040d9663a6af4f86b64a7926d9f25d8417ded2ef8976c9b64faae0409.png"
-      ],
-      "file": "via-abb11ca7db5f61b1.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "abb11ca7db5f61b1300ecd3d803a11fbccac0e925aab23bb8bd2f90f7aad76dd",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q12/iso_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/cc7173029075e4af3825c75884839fecd06c18a439fa03bad5c4a66c614f8811.png"
-      ],
-      "file": "via-af8cbb52e3501b20.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "af8cbb52e3501b2061f4112d0cde88e717ef346d47e7e3a3450e9901b5f1a342",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/jis_stm32l432.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/jis_stm32l432_encoder.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/jis.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/jis_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/99810b16b926054dcd73a5246e9e594b14d82106627772b0cf5462e28397504d.png"
-      ],
-      "file": "via-b0db1e4dc67c7750.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "b0db1e4dc67c7750cf617b0db8acedb0a657b04caf6c60fbf49bb5d7e21ab1fa",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom65/zoom65.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom65_lite/zoom65_lite.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/3ea29b3a9f4a58f2f069c3fdefcedce8c5ad44db0f28f975b6476b06252ed216.png"
-      ],
-      "file": "via-b36ebd98622afa57.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "b36ebd98622afa57cb65511e8b1b6e7259df1e31c23140b302465f44f3c54d90",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/ansi_encoder.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/ansi_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/c4bbc2ccd5a32c1712c833bb25b414a8bfb01fa5a1e821b473c3bf8bf19d5059.png"
-      ],
-      "file": "via-b746d095eaf5ae9f.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "b746d095eaf5ae9fb3d155b27d4ee065e7ec5bada9e97a197c5049242bc6b123",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q65/ansi_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/54e26054172408c4cb8853e85c32814586a0d3a317ca52cfdca7832ae3b11f9f.png"
-      ],
-      "file": "via-c1e4ef85e14fbb7f.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "c1e4ef85e14fbb7fa212c3dde4145766cfbe19a4a88fc775efa4c89d1563a17b",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/niu_mini/niu_mini.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/1d7e5e412aa6686c917cb765e202906c6f3b8ac3cde141dcfc042f4da5e8ae7c.png"
-      ],
-      "file": "via-c7f85b25b3ebed20.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "c7f85b25b3ebed209fdffd31dc25e6469e5d70775c1568eef87ef766dbfd55b8",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/jis_rgb.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/jis_white.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/751b89da13dad04f562054b06c9ea4cb5484f4e62b15c043ba65a97117152bee.png"
-      ],
-      "file": "via-c95be1782047004f.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "c95be1782047004fa62bac7381987e11816ede47934bdee5cabdc2272166d55a",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/promise87/promise87_wkl.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/708d6172056d067848700e40885e29b1fc2077a2fbb2abdd8759d5e5a5a1efb0.png"
-      ],
-      "file": "via-ca16fa4e2835716a.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "ca16fa4e2835716a64781c5e82483fb89614ff5b50d5f2e0253537da461f7fd5",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/tata80/wk/tata80_wk.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/tata80/wkl/tata80_wkl.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/7124e7a6096d16d7a0c28383c36db0be7fbe6bce633a5c856e64fb6e11ad9f8b.png"
-      ],
-      "file": "via-cedb97e5cab6acda.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "cedb97e5cab6acda340e7381e5bc0bc9f6f8b8cf32d3ba6a9416dde53dc9c105",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q4/iso.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v4/iso.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/da96877c2945818e8dc223a4295aacb8a372bd40bfabd05a9d1c0ccb3166f17d.png"
-      ],
-      "file": "via-d04123245d70eb2f.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "d04123245d70eb2fc244a037a786c640df15978c2ce51bfa812ee535a44d4efe",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/ikki68/ikki68.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/3dbd31cf4fb20f58074f74c5a5032ae2dc4c1e694a05b3a338e0ac61735888b8.png"
-      ],
-      "file": "via-d0c5ba10d179e62e.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "d0c5ba10d179e62e02746cf4f4ebf1bdfb1c2e2beab8ef6e95819d605291d465",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/jis.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/jis.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/c177cf6d27927644100857d1d779a65d5121c24f4f5bb9f130462af05afb759b.png"
-      ],
-      "file": "via-d9847bace076245e.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "d9847bace076245e2eb233c02b9d5b6b6b5aa37fcc212494aab763060c323ad1",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd19x/kbd19x.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/df262b1bfa1b940be41b8eac02e5aaf6913594d66ffbe850a3bce635a71f0f1a.png"
-      ],
-      "file": "via-db6a0aaec3434eaf.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "db6a0aaec3434eafb4f3aeaa28b9f63c19406d5cb60c9073395b62382bc68c01",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/ansi.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/ansi_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/dae300dd4c81a485625d99f3321d2e0316444ea62cc31dc52109e44251998918.png"
-      ],
-      "file": "via-e1600d68540403be.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "e1600d68540403bef1a477cfcd665143fa9c78ed733d561b6771e94c7afcc8ef",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m75/m75h.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m75/m75s.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/746f4cb16c013f30ae31a68da0048ed89fd0de7daa9fc5a868cc6d6e758352f4.png"
-      ],
-      "file": "via-ea0f90dbd77eeabf.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "ea0f90dbd77eeabfbdc9625c7f88517f2ab96ab61aa967afd92cc02e2d806f9b",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/jis.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/jis_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/31731634703f44cfc27a87c015b5f041ed417cc2df1dd803a8cf039a09f25922.png"
-      ],
-      "file": "via-ea73492788434673.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "ea734927884346730363f7322df6161acdfffca9d0efccc705ca561c1b3adcf5",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/ansi_rgb.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/ansi_white.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/ansi.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/ansi.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/7d1be070c0033e22ca948512d58d7337f9b03d706401388a23e1ce2e46dba4fc.png"
-      ],
-      "file": "via-f743981ed68e3c0d.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "f743981ed68e3c0dc0272e099e530f491972bd7de2b6ee1a24c98ba0e4f4f6bd",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/iso.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/iso_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/614ec2a8043343414358b5a03f8d80814fbe275c130a4153bf00ecd0897aaa35.png"
-      ],
-      "file": "via-fd359c55d399c771.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "fd359c55d399c7716148826c83331c90dff3015dc932584b95397a4164cd85d0",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/iso_encoder.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/iso_encoder.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/7451c6f7af7b8289fc5deab69df8dce58ebbce7fbf30ad6736d3a6524f8cc873.png"
-      ],
-      "file": "via-fe58d43a0823b377.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "fe58d43a0823b377dd0e07815d37c2cb01a70fffa64acddc68fda4660f749333",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q7/ansi.json",
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v7/ansi.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/91b16b2e7e8e9c43ac2929fb2464cd5a2a262a9a609daee4e7cd4db032caf916.png"
-      ],
-      "file": "via-fed52bfc29113e5e.svg",
-      "license": "GPL-3.0",
-      "source": "keyboards",
-      "source_sha256": "fed52bfc29113e5e6de09a486d194293e37182a3594c44bb57c9c9cd4b60e354",
-      "upstream": [
-        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/mammoth75x/mammoth75x.json"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/08293de1d16451c1ce349cf546e1ede955faa422ae0dfff7b5eac471d3ff40f9.png"
+        "images/a15643bf45434d14e216896427b6dfffbbdfe09085a561d6e17055d369dee04f.png"
       ],
       "file": "asus-rog-chakram-x.svg",
       "license": "GPL-2.0",
@@ -923,7 +2172,7 @@
     },
     {
       "derived_pngs": [
-        "images/b0fb292f9bea801dca71fe415e7076b542a3c52f3ebebf1863a90dc7402a3f62.png"
+        "images/55e38224c6e7b0b893dc51e283159a958bd15be4a23cedefe3145dd6e91af7af.png"
       ],
       "file": "glorious-model-d.svg",
       "license": "GPL-2.0",
@@ -935,7 +2184,19 @@
     },
     {
       "derived_pngs": [
-        "images/52b3aa478f220fb2de82a38c3f74265526b4af0b175913abe3fb68c9d275d069.png"
+        "images/0bcc1e7444be0a90ac5968808725f79be85246e32bfd58947d2c1575735eac51.png"
+      ],
+      "file": "glorious-model-o.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "678e4531849d0748dc69158a354a5c7a4baf81618c05ea70f608ed3f9f0e566a",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/glorious-model-o.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/762a9c472f03712ef82b55861f9d13095680daf75322587fc9a15526b97ddca7.png"
       ],
       "file": "logitech-g-pro-keyboard.svg",
       "license": "GPL-2.0",
@@ -947,7 +2208,7 @@
     },
     {
       "derived_pngs": [
-        "images/3a29b0f4acc8ee37025e8551aafe396a1d626991e5bdb023e949225b4f128f6c.png"
+        "images/5ec3e55b7861f46c3bb8efb617788bca908b89d292eccfa395e3077ca48cc4fb.png"
       ],
       "file": "logitech-g-pro-wireless.svg",
       "license": "GPL-2.0",
@@ -959,7 +2220,7 @@
     },
     {
       "derived_pngs": [
-        "images/52215a19225667aef3a0c0b0764c0b8e820ef31d62e94087dcc9d793264da03a.png"
+        "images/e366db2ba861aa3366e8b29922c61ba382e2146b04b147dae0b5ae8f55d3909e.png"
       ],
       "file": "logitech-g-pro-x-wireless-superlight.svg",
       "license": "GPL-2.0",
@@ -971,7 +2232,7 @@
     },
     {
       "derived_pngs": [
-        "images/77e6e7a631a962e4c198b14c98d4ab9f4b2e6b346381b438d699e3f274f0b309.png"
+        "images/7c1e50478986277f1633c663eccc0c67198b1e50b8adc796e50fecd6b9f41795.png"
       ],
       "file": "logitech-g-pro.svg",
       "license": "GPL-2.0",
@@ -983,7 +2244,7 @@
     },
     {
       "derived_pngs": [
-        "images/e6302e0f692c382ac67b416557e4ed97e32faa3d14c1ec12a3dc5a8590c94f65.png"
+        "images/12d1c8210ddedbad3512b8451d1efab76d3d199bc12c4d4708af8051450fdec9.png"
       ],
       "file": "logitech-g300.svg",
       "license": "GPL-2.0",
@@ -995,7 +2256,19 @@
     },
     {
       "derived_pngs": [
-        "images/a50a07ad46377329796638c6a2f0f931d40cd1e4d2e4833d02d38474c155415d.png"
+        "images/fa33e4361d6cd6129687d5bf13c337873ebd8881d8ed1d667a51bdbf4b4b3643.png"
+      ],
+      "file": "logitech-g303-se.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "5a2372b695dc989f2e331c34505220fe5426489d07d3af8afc99db8e003f8158",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g303-se.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/e6a38b9dce6ddcc3b5c37f6b339bdb6e7d0d3e7d3eeea5aa893b3df79599764a.png"
       ],
       "file": "logitech-g303.svg",
       "license": "GPL-2.0",
@@ -1007,7 +2280,7 @@
     },
     {
       "derived_pngs": [
-        "images/e052b71b42bdd5d81ba6f535310d735e004ed3d47686aee3dc091523cd67e657.png"
+        "images/58a06855d7bf260788e97c693eff8ec7c8652e76e9d384576cded407d99eb42e.png"
       ],
       "file": "logitech-g402.svg",
       "license": "GPL-2.0",
@@ -1019,7 +2292,7 @@
     },
     {
       "derived_pngs": [
-        "images/273576734a77a1685b6ab972413721c0e1fedb0340feb9f6fd9a4ceba2e151ad.png"
+        "images/38612739c8f95164ff3b763fada637057acab1e1b08a553d925ad30524aa0b23.png"
       ],
       "file": "logitech-g403.svg",
       "license": "GPL-2.0",
@@ -1031,7 +2304,7 @@
     },
     {
       "derived_pngs": [
-        "images/02041867259ec068aa2ef77b59f90a1533ed9c02617cc5220bb5bdf29b705a99.png"
+        "images/b1b3a6cc90583d97ddfebfa845c1953babde2497de4dbe6af2856a0e381fc2c8.png"
       ],
       "file": "logitech-g500.svg",
       "license": "GPL-2.0",
@@ -1043,7 +2316,7 @@
     },
     {
       "derived_pngs": [
-        "images/adf6fe6cd3ffb8ea9c8c01e43ec36b8c8202033a8946dc44ff48398e0f6c54ab.png"
+        "images/78bda858e2733dbc6168922a204049a8a1276c27e70c274c8a32b636cbaa1b6d.png"
       ],
       "file": "logitech-g502-x-plus.svg",
       "license": "GPL-2.0",
@@ -1055,7 +2328,7 @@
     },
     {
       "derived_pngs": [
-        "images/78817a912e4f349ffaf83a2ebbfd39eeb3a524edc4290570c5066a51e77f64e8.png"
+        "images/267064454149d40b7888cda90662f9271a4b33b24c1bb58c75d79100dda46e33.png"
       ],
       "file": "logitech-g502-x.svg",
       "license": "GPL-2.0",
@@ -1067,7 +2340,19 @@
     },
     {
       "derived_pngs": [
-        "images/92542899d8142b4e4e1fda045a59c239e1ffb5cfc810f182451846383316560c.png"
+        "images/8ba57d5817d3234414c02c308afccde6b20db546dcd169268844e48b06b21bdb.png"
+      ],
+      "file": "logitech-g502.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "ea0bf769d5d3adc406c754c1163fcae91f1991aa14b2c4b25a5ff076c144fa3c",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g502.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/30f9f5b830e6851093845f30ea919a44d17cc0940628374ca2da0baa40b6a443.png"
       ],
       "file": "logitech-g513.svg",
       "license": "GPL-2.0",
@@ -1079,7 +2364,7 @@
     },
     {
       "derived_pngs": [
-        "images/1ad56f3478192467d05fecd285ed90e398349e550e762782a7bf47024476f410.png"
+        "images/61335d3d8a1538514b47a35aa6d3f541eff72b9c0580ee53a2343f4fc07b6c10.png"
       ],
       "file": "logitech-g600.svg",
       "license": "GPL-2.0",
@@ -1091,7 +2376,7 @@
     },
     {
       "derived_pngs": [
-        "images/d113456403a23f982c1bc7eaf0c2aa54f0bb1fc158b8dc0dd5e327ec849397e3.png"
+        "images/abbfe660c8b9a9ebae3d3815b94409b8df4749bf541ba00d7db2ef80e5258067.png"
       ],
       "file": "logitech-g602.svg",
       "license": "GPL-2.0",
@@ -1103,7 +2388,7 @@
     },
     {
       "derived_pngs": [
-        "images/b9999bcc81f556d5420e3e22e5494009a82fc98e93d790f5cabbb52c3fd23826.png"
+        "images/76a1f6ad8cc8b4c5388dc68f5c6a4c07facf881248c0b377611991d4778926be.png"
       ],
       "file": "logitech-g603.svg",
       "license": "GPL-2.0",
@@ -1115,7 +2400,7 @@
     },
     {
       "derived_pngs": [
-        "images/fcf430f5104535d1ff0574e5ee158f9c245ddf1a8f20169d14d4a40d2c710ceb.png"
+        "images/f5bb7ff4191638a56708f1a5bcbd443501851dbd702023d66f027aaa78430553.png"
       ],
       "file": "logitech-g604.svg",
       "license": "GPL-2.0",
@@ -1127,7 +2412,7 @@
     },
     {
       "derived_pngs": [
-        "images/8f812e7850c6edb600a3bc75feda908f6bc7f3937ae0459f0344b4694718b768.png"
+        "images/ac4fb75a7992278e2b40025b3dbbbe7209ded4dde848bb6e1a8e174416650818.png"
       ],
       "file": "logitech-g700.svg",
       "license": "GPL-2.0",
@@ -1139,7 +2424,7 @@
     },
     {
       "derived_pngs": [
-        "images/0d0822ea8c44721d7faec586519668a2a43f5e269add0b272cf5b2c5e9319cf6.png"
+        "images/29908eed877a189f263ab19b71103ece22ec8201440d2a3ce45a4591b44df3f8.png"
       ],
       "file": "logitech-g705.svg",
       "license": "GPL-2.0",
@@ -1151,7 +2436,7 @@
     },
     {
       "derived_pngs": [
-        "images/67f413d04c4115e3017bbfd73933dbb4825186ca4d4c86aeba848ee823058a32.png"
+        "images/a6a9f74b9772ec6f3118008e01e47f448c7730945456005bdb6f5b831d31cf3f.png"
       ],
       "file": "logitech-g815.svg",
       "license": "GPL-2.0",
@@ -1163,7 +2448,7 @@
     },
     {
       "derived_pngs": [
-        "images/acd9ff6876ab08c7d94ba944410a845dc32ad692a4ddae62f64c029b7732d915.png"
+        "images/c85ef5aee16c7388d158cff078cdc46d287cc833771b42a0edc0dfb7c294db83.png"
       ],
       "file": "logitech-g9.svg",
       "license": "GPL-2.0",
@@ -1175,7 +2460,7 @@
     },
     {
       "derived_pngs": [
-        "images/d018984f4ee0cf869be947c7237278a434e795b7f04a9f27308676f74e43c3fe.png"
+        "images/1663740d67ae459eeaa5a27010ef355f953e90f298aa516fbd21b2dfc0e30174.png"
       ],
       "file": "logitech-g900.svg",
       "license": "GPL-2.0",
@@ -1187,7 +2472,127 @@
     },
     {
       "derived_pngs": [
-        "images/3b66789f4dd45935dd791a397fd745dbe7b61b20db4907413a5a55e6115b59aa.png"
+        "images/d5de682e463f361c0becf39abe6f3fd7a78fbe72767aaf68cf5ca7ac90d9cbab.png"
+      ],
+      "file": "logitech-m500s.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "79f297792beb1811f75e916af346dc47bc0e7717ee9d282cf75c016d84d03b02",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-m500s.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/f73328367ba7bd50cbee2ab2fbb722e4ca2d6f1c5635b3d283d62bbe2b79b8f2.png"
+      ],
+      "file": "logitech-m720.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "258cc39dc65822a72e15438df339b5389244bf4751e3cd025098cf2d0a3fb594",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-m720.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/24b2df69b49d66d5ecb5afcc53a119bf0598904aefe1d3317bfcd4cb97c7c4f2.png"
+      ],
+      "file": "logitech-mx-anywhere2.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "870dc77afe062cb9c4d6885f6a267fb7cf22c3998d5e6e406c462174e3921803",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-anywhere2.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/252b32f6a2f81fc632b06992da9f81b6a14750b6ffb298b3d9d4c9b3a32c3d94.png"
+      ],
+      "file": "logitech-mx-anywhere3.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "95b9a671a4299e7949784705e191bb8c1374188b796a517e4aa19fd58fc952dc",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-anywhere3.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/79d73f626f96711f369b20f5754bf4eb5939caa38e3e857c34bbb406bf76e96e.png"
+      ],
+      "file": "logitech-mx-ergo.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "5e95e6c86b5243ab63f8aeae1536d2c307902bc3ab5c2fbc40c26c2855ba1996",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-ergo.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/b854130f0e066390f46d9f58dc73627aa84046eac4e85f00986d795b6fb946ca.png"
+      ],
+      "file": "logitech-mx-master-2s.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "d8b59b37e5211d280216c091a53892c08a16834528b1ac449d3f632ffd989d67",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-master-2s.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/972bc067ae59b59606d7fae4653a8f61461974b925f1d14f372e5205193a2777.png"
+      ],
+      "file": "logitech-mx-master-3.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "71888073814e0f632285c376a548855e461d666339b952f3341e2a2234050688",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-master-3.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/972bc067ae59b59606d7fae4653a8f61461974b925f1d14f372e5205193a2777.png"
+      ],
+      "file": "logitech-mx-master-3s.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "64e6f238585caa3e2d339729a7296b4307e10ca6910883fdcea98171a8cfd7b1",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-master-3s.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/322c60bf5967002c52a0a32221bfcb1867e11ff94339d28ed107071504bb724b.png"
+      ],
+      "file": "logitech-mx-vertical.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "fc8380223116557292eb1d962339a74deace836198877443846ccf38b1a3d39e",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-vertical.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/0309d584c177a28b5c5a244226e85efb2cf5ecf3732e236402f9beaad2c32a09.png"
+      ],
+      "file": "logitech-mx518.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "af9103c5661286cf1a86c0d208f1222cf016488d507d92b3f85fd3161c09d375",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx518.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/1dc6abce8fb3de535d4f2f771e0cd1e868a15360f3119439a2b14a1083ecae53.png"
       ],
       "file": "marsgaming-mm4.svg",
       "license": "GPL-2.0",
@@ -1199,7 +2604,7 @@
     },
     {
       "derived_pngs": [
-        "images/605a2963344583a1a9a9a7b4f63a63a363fd75c4d700dae02ff4ccf72b9e91fe.png"
+        "images/a8a0cdad5f024b005a6483114e28784fbbe8f07ca1564fc750063b50e669ca0a.png"
       ],
       "file": "roccat-kone-pure.svg",
       "license": "GPL-2.0",
@@ -1211,7 +2616,7 @@
     },
     {
       "derived_pngs": [
-        "images/0c7500e280dcffbcea78ed83fe614ae87d53dede2669128e8963235ce2eef380.png"
+        "images/6c84e6ec6636985f70fcc6d5516986bf9456abeb8361acde0d09bead957e015c.png"
       ],
       "file": "roccat-kone-xtd.svg",
       "license": "GPL-2.0",
@@ -1223,7 +2628,7 @@
     },
     {
       "derived_pngs": [
-        "images/4a247e45ee8058cc128b92ddcbb2285f55eeb6e07a9ea5f156c4dd5864f7669f.png"
+        "images/feed341517f247455f70e6e7173c4a3807ebdefb605ffff8076b202f469bba46.png"
       ],
       "file": "steelseries-kinzu-v2.svg",
       "license": "GPL-2.0",
@@ -1235,7 +2640,7 @@
     },
     {
       "derived_pngs": [
-        "images/bf047ece7657bbf709c5f4a85cdabbcab2f76d98fff11bb2166e7c65339f6173.png"
+        "images/5b0d12ee9589ac8093111c46bd32ea50a5bab581be19fb890843f355a97cdf04.png"
       ],
       "file": "steelseries-kinzu-v3.svg",
       "license": "GPL-2.0",
@@ -1243,6 +2648,306 @@
       "source_sha256": "08d5457223f383272809d0af91f04b425a994e0a251e23ced176296a7718a40a",
       "upstream": [
         "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-kinzu-v3.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/dce2421aea3c88274e52c417e4e70ad889dfaed2ef12286821c3d742d8c0dd5c.png"
+      ],
+      "file": "steelseries-rival.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "72fd8b0ee8354d3efdda0ee1c62ea7d640c6cf261b0ec427057c80666b896983",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-rival.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/669a933e863e51eedcfea290ca197b7a096da2c887406edcfef7446c1b43c525.png"
+      ],
+      "file": "steelseries-rival310.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "4224101b78407ec6790b1f8e48ec07c1fba5379399706faec83d5a0fb3653b84",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-rival310.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/e7fce3db0554af851f72b1ed1002838612b74e2832b1cd65339d6058df71c559.png"
+      ],
+      "file": "steelseries-rival600.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "9058cb6cd7bb4efbe1020339ba2df47890d2be624a54ce4a1053fba0ae70e3ad",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-rival600.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/4b30b9920ca7181ea044b83ec226044ed28e7db0e5a9386c3bdbe0ce6904f396.png"
+      ],
+      "file": "steelseries-sensei310.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "2aeb4c26406d2da0b8f58655f5c20351f992a589637f7545d5417b675113b984",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-sensei310.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/e4a94230483ef3851ff376c36d86097694bd03074f57fafdf7e932a863035ef3.png"
+      ],
+      "file": "steelseries-senseiraw.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "9a4521161ebf858945ae90da97cd68e0088028a6dd3a4d0ea81af2c56fca9c1a",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-senseiraw.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/68909b849e7b7a9e1b635a161cf5e53af0437eaa5757f8a054ecfabe9f09974d.png"
+      ],
+      "file": "razer-basilisk_v3.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "8dc32634d27b93d8d3bff46c48d92cb4fb9d0f6f235f4ee744c590dc32614ca2",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/basilisk_v3.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/5d535e302f14e2e0de84c3618579fdac434e5ca54aca8f99f7b6a7c024562053.png"
+      ],
+      "file": "razer-blackwidow_elite_en_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "7cf459c34fbe5c38b3058ff43e3283d47804743b97ef52a577c183aec3f4268c",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blackwidow_elite_en_US.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c91c4336fb45807685f751a5149f0b36bc66c3ad6d8ec56d579e1268708659f7.png"
+      ],
+      "file": "razer-blackwidow_m_keys_en_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "552c69a7c557e5dcf9a06ab4e97d3d004aaad7fb9639b30c5feb28b3ab208117",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blackwidow_m_keys_en_US.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7cacd88bb8324ab0bdf90bb29602b77a381fd1d9427c3e00ad9d577f1d9dfa7f.png"
+      ],
+      "file": "razer-blackwidow_v3_en_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "c483ffd29c557b4a5cdb42de30f0bec6ffe65589eb6c5506d0c6ff78c4a4224d",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blackwidow_v3_en_US.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/461724a43b6d70511a2f44796999232b91ee977b0dff6b9ce926e4783b72fd9f.png"
+      ],
+      "file": "razer-blackwidow_v4_pro_en_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "e61c535e2b146d93b1a79e98d681fb2d5224595130afe4a45206623da4b9c415",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blackwidow_v4_pro_en_US.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/5a3c98f8adcc5b86b8aebe36b8d045b27dc41431e7e275045534525891998408.png"
+      ],
+      "file": "razer-blade_16_2023_en_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "4ede924d329e79b8d7240f6add14429a43b7a05a945b4601736a1f122b2028c0",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blade_16_2023_en_US.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/6da6aa1fb0e430e00b64cc9e07f3f122252dec3852c9c80b8f71f5ab04ff80be.png"
+      ],
+      "file": "razer-blade_2018_en_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "fc604f5660aee0da19e1cb6515f199b3c25df1564fbdcdaf3be1866f46db5620",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blade_2018_en_US.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/470ad353a7ab04697b6ee8a13b953803c2d12400acaf75a9d7e38498c9979e59.png"
+      ],
+      "file": "razer-blade_advanced_2021_en_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "215ec66c2f0563e1372e479d66fa9ea489dbdec2ef6eeab7050949f41bb202b6",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blade_advanced_2021_en_US.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/02eea57e226b9f138de077f7fa8cad23945523a7fc0a7da78075d29e9c553a48.png"
+      ],
+      "file": "razer-blade_pro_2019_de_de.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "675cdec7588b54c31b4b5376a3bdc5bea39d75b512e89482d62101a7553c0b26",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blade_pro_2019_de_DE.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/ba3d587ef5d4c982f600bf65c9af3eb0f729a56978b80adc6f440f36990dd4df.png"
+      ],
+      "file": "razer-blade_stealth_2016_en_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "dd3c9847f32060e2d4e0d262d145001037752d6047fa68c4e4806747fbb93cc8",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/blade_stealth_2016_en_US.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7b1c0fcc1c8ea2c0c46aaada9bb7af0ce1a569268ffdbda89b0fbfc32bc59455.png"
+      ],
+      "file": "razer-cynosa_v2_en_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "23fae3ce6331a4007cee618e22c6cb0182cfd92cc8e987c5d1c23656eb48f356",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/cynosa_v2_en_US.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/08fc57e2e9da6697d330751c16f2967afd18bcb13390141fe75cb9c800bee27f.png"
+      ],
+      "file": "razer-deathstalker_chroma_en_gb.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "ff2d722944118851cc5c7a2e022fbdeb7d751f1bfcd0c253660d85091de810cb",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/deathstalker_chroma_en_GB.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/9e3dcb2708da1f85965bad15d0e9cf759a0759366d96f8b9043a679b22c8ed2d.png"
+      ],
+      "file": "razer-huntsman_elite_de_de.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "40e902ea912c4e0c907b5fd5c35e27cc7f56eb1b0cd9cd6f3247136364970115",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/huntsman_elite_de_DE.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/14f67225408ad8b346fcc1fe563d6763a9eae35e9745f91327869cc6a43a0efd.png"
+      ],
+      "file": "razer-huntsman_mini_en_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "9e86d145b8fc98239ac11ba70c2599dbb89d9340f3c9cd3bc1074c5d225c750a",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/huntsman_mini_en_US.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/8e41d89edb8dd0362ab78cc5dd9e51218e5a9193af3ec9c7600308614caa1916.png"
+      ],
+      "file": "razer-huntsman_te_en_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "c3de45d1529e729e8e6eb401ec8cb93bc0bcb8b90e23d1a79aa8bb97a1f11012",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/huntsman_te_en_US.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/21e6936f47d816a72cfe75f85050274f70aef445a36964c731a33a907f9322d2.png"
+      ],
+      "file": "razer-huntsman_v2_analog_en_gb.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "9497aad425bdf6ef39d930de8efb7967abf2716abfbfece89845ad1e062bf49b",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/huntsman_v2_analog_en_GB.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/19250436db2a9a9a85b04a6a4663e266fbd2708468cdbdf5e170e83f301eee1c.png"
+      ],
+      "file": "razer-huntsman_v3_pro_de_de.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "bc08abbe5cc1f47cca756e634c4eb1d1fb643a6c2033b2ea24383ff0a5ca546b",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/huntsman_v3_pro_de_DE.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/16e49b693f6f6db281fcc7b49bd3e21d459938d59d2e32543d655bdedaa5d13f.png"
+      ],
+      "file": "razer-mamba.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "f1d146ad6e06f314672062c7912f813cbe4ce94dba6e68f2e72410c9f79f9d63",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/mamba.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c395e69bb4dcabdbc5f8ca1a151494e2122e8b5b0cc7bfde540dae093f333d03.png"
+      ],
+      "file": "razer-mamba_elite.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "d23cb41f3a99713932c551ab5f2b925d22326c07e3a0080590d0ed1d509a3ceb",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/mamba_elite.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/bec75862fdbe54f74a0cccd4e6f484e0ffd6310068286048f2c9919f4d73b364.png"
+      ],
+      "file": "razer-ornata_v2_us.svg",
+      "license": "GPL-3.0",
+      "source": "polychromatic",
+      "source_sha256": "ef4234f38922bb96c025be854de9b5d5a94736b84cc3cab2de362707a23f1ea2",
+      "upstream": [
+        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/ornata_v2_us.svg"
       ]
     }
   ],
@@ -6759,6 +8464,16 @@
       "license": "GPL-3.0",
       "license_text": "LICENSES/upstream/usbids.txt",
       "url": "https://github.com/usbids/usbids/tree/ccc5a57d84913b05486abf86696d36f7574ba483/"
+    },
+    "polychromatic": {
+      "license": "GPL-3.0",
+      "license_text": "LICENSES/upstream/polychromatic.txt",
+      "url": "https://github.com/polychromatic/polychromatic/tree/9baaec5e5e210955e0cdc332b26b52e04146fe06/"
+    },
+    "commons": {
+      "license": "Per file, see image_sources",
+      "license_text": "LICENSES/upstream/commons.txt",
+      "url": "https://commons.wikimedia.org/wiki/"
     }
   }
 }

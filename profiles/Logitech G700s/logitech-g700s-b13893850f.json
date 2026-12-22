@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "logitech-g700s-b13893850f",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g700.svg",
+    "sha256": "ac4fb75a7992278e2b40025b3dbbbe7209ded4dde848bb6e1a8e174416650818"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G700s",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

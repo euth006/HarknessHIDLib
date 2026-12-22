@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-keyboard-sk-8115-65437c0ce0",
-  "imagem": null,
+  "imagem": {
+    "autor": "Maarten Tromp from Netherlands",
+    "licenca": "CC0-1.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ADell-SK-8115-keyboard%20%2852512065638%29.jpg",
+    "sha256": "469f4084af489450ea501213ad10ac2bfa077c10897f1c393367434afddcd915"
+  },
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "Keyboard SK-8115",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

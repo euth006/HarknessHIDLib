@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "lenovo-m-u0025-o-mouse-e1fbf18d56",
   "imagem": null,
   "marca": "Lenovo",
   "minimo": "0.0.0",
   "modelo": "M-U0025-O Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

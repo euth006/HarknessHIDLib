@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-huntsman-v2-b34c6d9378",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Huntsman V2",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

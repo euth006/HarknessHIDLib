@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-naga-2012-5616efc968",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Naga 2012",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

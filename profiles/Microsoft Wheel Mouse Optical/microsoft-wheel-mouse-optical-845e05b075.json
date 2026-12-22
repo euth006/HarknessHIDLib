@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-wheel-mouse-optical-845e05b075",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Wheel Mouse Optical",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

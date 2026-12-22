@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "corsair-k90-legacy-cc4f76c42a",
   "imagem": null,
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "K90 LEGACY",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

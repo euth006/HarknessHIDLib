@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-mx-anywhere-2-be18b5217f",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-anywhere2.svg",
+    "sha256": "24b2df69b49d66d5ecb5afcc53a119bf0598904aefe1d3317bfcd4cb97c7c4f2"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX Anywhere 2",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

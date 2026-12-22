@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-intellimouse-explorer-3-0-c9720f3425",
-  "imagem": null,
+  "imagem": {
+    "autor": "KylieTastic",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AIntelliMouse%20Explorer%203.0%20-%202014-04-27.jpg",
+    "sha256": "a6f0e244371919f248debd0e5511c1ad3f433893a2b37eae5969301348630499"
+  },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "IntelliMouse Explorer 3.0",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

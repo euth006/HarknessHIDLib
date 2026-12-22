@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "razer-cobra-hyperspeed-wired-b4a31bc517",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Cobra HyperSpeed (Wired)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

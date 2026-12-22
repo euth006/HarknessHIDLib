@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "apple-keyboard-alps-833b7868df",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Keyboard [ALPS]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

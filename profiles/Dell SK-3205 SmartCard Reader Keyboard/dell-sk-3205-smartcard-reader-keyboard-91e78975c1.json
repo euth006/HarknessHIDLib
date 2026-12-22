@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-sk-3205-smartcard-reader-keyboard-91e78975c1",
   "imagem": null,
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "SK-3205 SmartCard Reader Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

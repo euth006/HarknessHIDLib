@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "microsoft-xbox-one-wireless-controller-eea2b6c66d",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox One Wireless Controller",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

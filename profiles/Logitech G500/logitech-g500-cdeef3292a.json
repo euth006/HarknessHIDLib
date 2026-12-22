@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g500-cdeef3292a",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g500.svg",
-    "sha256": "02041867259ec068aa2ef77b59f90a1533ed9c02617cc5220bb5bdf29b705a99"
+    "sha256": "b1b3a6cc90583d97ddfebfa845c1953babde2497de4dbe6af2856a0e381fc2c8"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G500",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

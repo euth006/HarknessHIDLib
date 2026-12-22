@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "logitech-g933-headset-battery-charger-23a902979f",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G933 Headset Battery Charger",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

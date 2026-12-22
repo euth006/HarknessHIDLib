@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-huntsman-v3-pro-8khz-80c4256b8b",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Huntsman V3 Pro 8KHz",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

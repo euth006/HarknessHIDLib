@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "wuque-studio-mammoth75x-179c432b30",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/mammoth75x/mammoth75x.json",
-    "sha256": "91b16b2e7e8e9c43ac2929fb2464cd5a2a262a9a609daee4e7cd4db032caf916"
+    "sha256": "5f5bd1222188168d301a578da1da973441c941d7b722b870a92e2f29c8c601ae"
   },
   "marca": "Wuque Studio",
   "minimo": "0.0.0",
   "modelo": "mammoth75x",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

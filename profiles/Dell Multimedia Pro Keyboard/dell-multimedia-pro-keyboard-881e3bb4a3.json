@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-multimedia-pro-keyboard-881e3bb4a3",
   "imagem": null,
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "Multimedia Pro Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

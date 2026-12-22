@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "razer-orochi-v2-bluetooth-f53dc8f3fc",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Orochi V2 (Bluetooth)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

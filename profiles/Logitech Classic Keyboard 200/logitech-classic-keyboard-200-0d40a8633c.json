@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-classic-keyboard-200-0d40a8633c",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "Classic Keyboard 200",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

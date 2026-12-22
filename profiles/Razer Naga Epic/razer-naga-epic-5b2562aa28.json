@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "razer-naga-epic-5b2562aa28",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Naga Epic",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

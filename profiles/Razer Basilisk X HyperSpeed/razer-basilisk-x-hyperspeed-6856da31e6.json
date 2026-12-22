@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "razer-basilisk-x-hyperspeed-6856da31e6",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Basilisk X HyperSpeed",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

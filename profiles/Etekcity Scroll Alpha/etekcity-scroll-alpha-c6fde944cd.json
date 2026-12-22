@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "etekcity-scroll-alpha-c6fde944cd",
   "imagem": null,
   "marca": "Etekcity",
   "minimo": "0.0.0",
   "modelo": "Scroll Alpha",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

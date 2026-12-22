@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-hid-compliant-mouse-1968528bbf",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "HID-compliant mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

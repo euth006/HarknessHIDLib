@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-compact-optical-mouse-500-dce8999ae8",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Compact Optical Mouse 500",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

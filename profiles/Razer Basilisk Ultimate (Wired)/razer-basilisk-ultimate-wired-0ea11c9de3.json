@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "razer-basilisk-ultimate-wired-0ea11c9de3",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Basilisk Ultimate (Wired)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

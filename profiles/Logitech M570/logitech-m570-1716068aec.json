@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "logitech-m570-1716068aec",
-  "imagem": null,
+  "imagem": {
+    "autor": "Alexsh",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20M570%20%28cropped%29.jpg",
+    "sha256": "b81162915671555f7146382084bfa57fb5934d2ddbac75ebb0212db7d100d0a0"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "M570",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

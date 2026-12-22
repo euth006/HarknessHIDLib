@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "mars-gaming-mm4-382811ff81",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/marsgaming-mm4.svg",
-    "sha256": "3b66789f4dd45935dd791a397fd745dbe7b61b20db4907413a5a55e6115b59aa"
+    "sha256": "1dc6abce8fb3de535d4f2f771e0cd1e868a15360f3119439a2b14a1083ecae53"
   },
   "marca": "Mars Gaming",
   "minimo": "0.0.0",
   "modelo": "MM4",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

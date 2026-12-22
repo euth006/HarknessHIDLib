@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-mx-anywhere-3s-df10eadf3a",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-anywhere3.svg",
+    "sha256": "252b32f6a2f81fc632b06992da9f81b6a14750b6ffb298b3d9d4c9b3a32c3d94"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX Anywhere 3S",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

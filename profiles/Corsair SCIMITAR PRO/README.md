@@ -1,0 +1,9 @@
+# Corsair SCIMITAR PRO
+
+<img src="../../images/340c29002150aaec7b063dd50f64ed38872d8e866c2345bd8b832597fc9c9162.png" alt="Corsair SCIMITAR PRO" width="360">
+
+**Categoria:** Mouse  
+**Conexão:** USB  
+**VID:PID:** `1B1C:1B3E`
+
+Imagem: GPL-2.0 · [origem](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_scimitar.png)

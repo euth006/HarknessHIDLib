@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "redragon-mouse-compx-receptor-compartilhado-1277244476",
   "imagem": null,
   "marca": "Redragon",
   "minimo": "0.0.0",
   "modelo": "Mouse Compx (receptor compartilhado)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

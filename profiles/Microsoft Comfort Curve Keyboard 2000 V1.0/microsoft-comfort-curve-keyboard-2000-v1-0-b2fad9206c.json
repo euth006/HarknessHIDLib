@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-comfort-curve-keyboard-2000-v1-0-b2fad9206c",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Comfort Curve Keyboard 2000 V1.0",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

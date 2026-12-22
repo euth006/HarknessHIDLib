@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "mode-m80v2-h-86ef032780",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80h/m80v2h.json",
-    "sha256": "c625a0eb59e5618973f435badd5a6ef4a2daa263b6acdca59c2923b73b820a33"
+    "sha256": "b1dad8134e267a9135018b830329f9fe16dd8bf0ca0c84a802f68d33be39ae1d"
   },
   "marca": "Mode",
   "minimo": "0.0.0",
   "modelo": "M80V2 H",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

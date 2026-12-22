@@ -1,14 +1,18 @@
 {
+  "conexoes": [
+    "usb",
+    "bluetooth"
+  ],
   "id": "keychron-k6-pro-ansi-rgb-50f88e3235",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/ansi_rgb.json",
-    "sha256": "33b77343a79d4105f34de9c27c27473ac26b954af8e6c47c47911b9f17505c1e"
+    "sha256": "61679e6ede2ef276b4d294f0d587699bcd3da6c12f58f776b5d860acd564895b"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "K6 Pro ANSI RGB",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

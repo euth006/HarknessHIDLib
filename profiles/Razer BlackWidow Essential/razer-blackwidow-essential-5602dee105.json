@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-blackwidow-essential-5602dee105",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow Essential",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

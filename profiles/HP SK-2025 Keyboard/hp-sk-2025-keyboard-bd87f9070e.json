@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-sk-2025-keyboard-bd87f9070e",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "SK-2025 Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "atk-zero-1b1ef7b746",
   "imagem": null,
   "marca": "ATK",
   "minimo": "0.0.0",
   "modelo": "Zero",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

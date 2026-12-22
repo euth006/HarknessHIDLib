@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-optical-wheel-mouse-1f1a4e0004",
   "imagem": null,
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "Optical Wheel Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

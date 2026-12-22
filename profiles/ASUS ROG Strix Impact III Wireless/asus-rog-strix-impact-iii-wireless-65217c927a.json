@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "asus-rog-strix-impact-iii-wireless-65217c927a",
   "imagem": null,
   "marca": "ASUS",
   "minimo": "0.0.0",
   "modelo": "ROG Strix Impact III Wireless",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

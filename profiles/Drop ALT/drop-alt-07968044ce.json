@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "drop-alt-07968044ce",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/drop/alt/alt.json",
-    "sha256": "82e478bb9ac2176f87085f9821b8208094a768ca8c6834c2883cfb96bf457f61"
+    "sha256": "5bb21bd47055671bd48646800d6fa9d20bb3f249d073145167485b595a42afef"
   },
   "marca": "Drop",
   "minimo": "0.0.0",
   "modelo": "ALT",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

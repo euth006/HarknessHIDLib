@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g631-keyboard-835a124a1e",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G631 Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

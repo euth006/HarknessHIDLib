@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-model-l100-keyboard-bec50d9635",
-  "imagem": null,
+  "imagem": {
+    "autor": "Daniel beardsmore",
+    "licenca": "Domínio público",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ADell%20L100%20--%20top.jpg",
+    "sha256": "26d6efe6a2afaa45372ce0dc2632a436d83c22965c27cf02fa7247fe1af046dd"
+  },
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "Model L100 Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

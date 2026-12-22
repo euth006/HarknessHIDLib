@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-slim-keyboard-96077c477a",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "Slim Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

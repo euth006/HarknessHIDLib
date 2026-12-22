@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "razer-basilisk-v3-pro-wired-b846919d7a",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Basilisk V3 Pro (Wired)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

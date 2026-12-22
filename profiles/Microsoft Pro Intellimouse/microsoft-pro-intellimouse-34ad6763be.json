@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-pro-intellimouse-34ad6763be",
-  "imagem": null,
+  "imagem": {
+    "autor": "Pathfinbird",
+    "licenca": "CC0-1.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Pro%20IntelliMouse%20--%201.jpg",
+    "sha256": "ec9eacee26d39468430ee8501e3d1a0c79cf6767947965aad18d5c833bfa0739"
+  },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Pro Intellimouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

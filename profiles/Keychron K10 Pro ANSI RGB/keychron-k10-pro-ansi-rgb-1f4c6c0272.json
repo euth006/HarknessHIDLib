@@ -1,14 +1,18 @@
 {
+  "conexoes": [
+    "usb",
+    "bluetooth"
+  ],
   "id": "keychron-k10-pro-ansi-rgb-1f4c6c0272",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k10_pro/ansi_rgb.json",
-    "sha256": "9a9c4ee8eec4470199d529e3db60811f5ab995cb7271569cbec107a368dbd768"
+    "sha256": "beb3e22c3b3287c28de451373b79c04529a6247b7d695152fc7a534a0451ad54"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "K10 Pro ANSI RGB",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

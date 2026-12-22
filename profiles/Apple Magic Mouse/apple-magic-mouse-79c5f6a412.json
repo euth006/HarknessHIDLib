@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "bluetooth"
+  ],
   "id": "apple-magic-mouse-79c5f6a412",
-  "imagem": null,
+  "imagem": {
+    "autor": "Johannes Blau",
+    "licenca": "Domínio público",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AApple%20Magic%20Mouse.jpg",
+    "sha256": "cb226214c2f94edd6c76961aeefe11e2446601678eb120de12c2775ebd0e51be"
+  },
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Magic Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

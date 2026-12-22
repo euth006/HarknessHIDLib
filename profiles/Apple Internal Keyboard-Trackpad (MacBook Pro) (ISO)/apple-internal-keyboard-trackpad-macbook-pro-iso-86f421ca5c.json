@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "apple-internal-keyboard-trackpad-macbook-pro-iso-86f421ca5c",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Internal Keyboard/Trackpad (MacBook Pro) (ISO)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

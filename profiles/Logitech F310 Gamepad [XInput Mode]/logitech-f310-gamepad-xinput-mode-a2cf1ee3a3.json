@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-f310-gamepad-xinput-mode-a2cf1ee3a3",
-  "imagem": null,
+  "imagem": {
+    "autor": "Wstomsk",
+    "licenca": "CC-BY-SA-3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20F310.jpg",
+    "sha256": "c40be6fad1025419e3de229043a5e89bc37b804b9f80fb8c946e0377497a8ffd"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "F310 Gamepad [XInput Mode]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

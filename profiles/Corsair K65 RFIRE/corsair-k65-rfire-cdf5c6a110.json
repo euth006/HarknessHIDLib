@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "corsair-k65-rfire-cdf5c6a110",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp",
+    "sha256": "fa9ca3ad8a5727cf36a528dc7dec240e852b8d66cce382ca96be1b0fd67c7427"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "K65 RFIRE",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

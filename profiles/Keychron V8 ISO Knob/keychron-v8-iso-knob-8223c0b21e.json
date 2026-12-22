@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-v8-iso-knob-8223c0b21e",
   "imagem": null,
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "V8 ISO Knob",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

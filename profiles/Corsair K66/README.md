@@ -1,0 +1,9 @@
+# Corsair K66
+
+<img src="../../images/6b0dc0250eed258fac7ff2cac329128cd77932170a3c8c38138ffeeb3ccd6ab8.png" alt="Corsair K66" width="360">
+
+**Categoria:** Teclado  
+**Conexão:** USB  
+**VID:PID:** `1B1C:1B41`
+
+Imagem: GPL-2.0 · [origem](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp)

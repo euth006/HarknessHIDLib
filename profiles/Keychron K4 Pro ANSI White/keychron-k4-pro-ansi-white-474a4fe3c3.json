@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "bluetooth"
+  ],
   "id": "keychron-k4-pro-ansi-white-474a4fe3c3",
   "imagem": null,
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "K4 Pro ANSI White",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

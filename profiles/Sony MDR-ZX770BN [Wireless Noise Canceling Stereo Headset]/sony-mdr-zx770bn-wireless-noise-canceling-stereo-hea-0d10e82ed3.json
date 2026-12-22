@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "bluetooth"
+  ],
   "id": "sony-mdr-zx770bn-wireless-noise-canceling-stereo-hea-0d10e82ed3",
   "imagem": null,
   "marca": "Sony",
   "minimo": "0.0.0",
   "modelo": "MDR-ZX770BN [Wireless Noise Canceling Stereo Headset]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

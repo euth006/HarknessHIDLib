@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-naga-trinity-75f9c79d48",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Naga Trinity",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

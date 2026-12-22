@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-smart-card-keyboard-kr-a61bdfc23c",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "Smart Card Keyboard - KR",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

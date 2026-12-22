@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-cobra-cd6f17f4d2",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Cobra",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

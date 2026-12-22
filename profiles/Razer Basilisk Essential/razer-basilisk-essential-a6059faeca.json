@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-basilisk-essential-a6059faeca",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Basilisk Essential",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

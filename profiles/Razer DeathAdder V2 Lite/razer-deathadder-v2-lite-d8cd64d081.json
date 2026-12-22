@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-deathadder-v2-lite-d8cd64d081",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder V2 Lite",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

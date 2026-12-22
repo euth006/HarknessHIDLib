@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-sidewinder-pnp-gamepad-6ab773e270",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "SideWinder PnP GamePad",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

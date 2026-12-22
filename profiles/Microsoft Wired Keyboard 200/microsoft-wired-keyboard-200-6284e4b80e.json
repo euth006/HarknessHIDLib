@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-wired-keyboard-200-6284e4b80e",
-  "imagem": null,
+  "imagem": {
+    "autor": "Raimond Spekking",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Wired%20Keyboard%20200-5454.jpg",
+    "sha256": "579833b13e34cf147042d9bf019cb6ec0a9ac11ab7c45187cf468b1d8e5df0f6"
+  },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Wired Keyboard 200",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

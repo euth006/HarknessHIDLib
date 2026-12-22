@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "lenovo-optical-mouse-39d0f8adf8",
   "imagem": null,
   "marca": "Lenovo",
   "minimo": "0.0.0",
   "modelo": "Optical Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

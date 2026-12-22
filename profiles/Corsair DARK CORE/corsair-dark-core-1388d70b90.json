@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "corsair-dark-core-1388d70b90",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_darkcore.png",
+    "sha256": "aa428d981b61681c61279b3bf6b5d803623a7fa02b7e0ea7252f78fa98f8b8b5"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "DARK CORE",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

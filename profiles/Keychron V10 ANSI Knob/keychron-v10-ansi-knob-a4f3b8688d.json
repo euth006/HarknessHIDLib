@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-v10-ansi-knob-a4f3b8688d",
   "imagem": null,
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "V10 ANSI Knob",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

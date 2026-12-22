@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-keyboard-hid-support-c82886af5c",
   "imagem": null,
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "Keyboard HID Support",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

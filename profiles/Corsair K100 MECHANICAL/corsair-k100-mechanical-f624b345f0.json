@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "corsair-k100-mechanical-f624b345f0",
   "imagem": null,
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "K100 MECHANICAL",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

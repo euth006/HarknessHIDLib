@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g-pro-keyboard-085141c53a",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g-pro-keyboard.svg",
-    "sha256": "52b3aa478f220fb2de82a38c3f74265526b4af0b175913abe3fb68c9d275d069"
+    "sha256": "762a9c472f03712ef82b55861f9d13095680daf75322587fc9a15526b97ddca7"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G PRO Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

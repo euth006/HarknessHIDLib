@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "bluetooth"
+  ],
   "id": "8bitdo-sf30-pro-gamepad-f04687ae4d",
   "imagem": null,
   "marca": "8BitDo",
   "minimo": "0.0.0",
   "modelo": "SF30 Pro gamepad",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

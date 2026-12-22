@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-natural-ergonomic-keyboard-4000-v1-0-926d6cb0ce",
-  "imagem": null,
+  "imagem": {
+    "autor": "Mliu92",
+    "licenca": "CC-BY-SA-3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Natural%20Ergonomic%20Keyboard%204000.jpg",
+    "sha256": "2b26d54d1b0ece6910f5a1177528c8bfb0074e15bc376ac3806b14fa5a328d67"
+  },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Natural Ergonomic Keyboard 4000 V1.0",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

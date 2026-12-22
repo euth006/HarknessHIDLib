@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-mx-master-4-324f530e6b",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX Master 4",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

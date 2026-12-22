@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "logitech-g903-hero-7d4babad23",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g900.svg",
+    "sha256": "1663740d67ae459eeaa5a27010ef355f953e90f298aa516fbd21b2dfc0e30174"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G903 Hero",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

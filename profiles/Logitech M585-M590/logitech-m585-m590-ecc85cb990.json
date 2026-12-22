@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-m585-m590-ecc85cb990",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "M585/M590",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

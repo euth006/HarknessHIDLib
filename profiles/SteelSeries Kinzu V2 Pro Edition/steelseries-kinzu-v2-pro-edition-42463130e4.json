@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "steelseries-kinzu-v2-pro-edition-42463130e4",
   "imagem": null,
   "marca": "SteelSeries",
   "minimo": "0.0.0",
   "modelo": "Kinzu V2 Pro Edition",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

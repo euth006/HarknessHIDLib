@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-laser-mouse-d8a947f3ee",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "Laser Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-kb216-wired-keyboard-04a746ed93",
   "imagem": null,
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "KB216 Wired Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

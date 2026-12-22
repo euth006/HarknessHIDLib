@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "steelseries-rival-de0a4629b8",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-rival.svg",
+    "sha256": "dce2421aea3c88274e52c417e4e70ad889dfaed2ef12286821c3d742d8c0dd5c"
+  },
   "marca": "SteelSeries",
   "minimo": "0.0.0",
   "modelo": "Rival",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

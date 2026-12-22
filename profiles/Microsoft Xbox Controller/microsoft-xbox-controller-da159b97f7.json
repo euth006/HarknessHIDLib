@@ -4,7 +4,7 @@
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox Controller",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {
@@ -18,7 +18,12 @@
         "pid": "045e:0202",
         "uso": null
       },
-      "imagem": null,
+      "imagem": {
+        "autor": "Evan-Amos",
+        "licenca": "CC0-1.0",
+        "origem": "https://commons.wikimedia.org/wiki/File%3AXbox-Duke-Controller.jpg",
+        "sha256": "a2795d59964ac1bf5842c8897663d0c441a1df3ccbea565eeb81a7d692eb9761"
+      },
       "recursos": {
         "bateria": "desconhecida",
         "firmware": "desconhecida"
@@ -35,7 +40,12 @@
         "pid": "045e:0b12",
         "uso": null
       },
-      "imagem": null,
+      "imagem": {
+        "autor": "Der. Bellemer",
+        "licenca": "CC-BY-SA-4.0",
+        "origem": "https://commons.wikimedia.org/wiki/File%3AXbox%20Wireless%20Controller%20Carbon%20Black.jpg",
+        "sha256": "02409e2d4577597fd213ae79c78d166b51b7235905baf60694d1f3d1607b7389"
+      },
       "recursos": {
         "bateria": "desconhecida",
         "firmware": "desconhecida"

@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "bluetooth"
+  ],
   "id": "sony-dualsense-edge-wireless-controller-ps5-c6b76f1dd0",
-  "imagem": null,
+  "imagem": {
+    "autor": "Sonson2",
+    "licenca": "CC0-1.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ADualSense%20Edge%20Controller.jpg",
+    "sha256": "9a7be5ff05a2970bc535ed599866027cf3c2ad7cec12abcbb5da77dafc88d09c"
+  },
   "marca": "Sony",
   "minimo": "0.0.0",
   "modelo": "DualSense Edge wireless controller (PS5)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

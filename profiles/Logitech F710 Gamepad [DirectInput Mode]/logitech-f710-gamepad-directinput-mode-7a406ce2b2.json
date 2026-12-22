@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-f710-gamepad-directinput-mode-7a406ce2b2",
-  "imagem": null,
+  "imagem": {
+    "autor": "Wstomsk",
+    "licenca": "CC-BY-SA-3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20F710.jpg",
+    "sha256": "afbf48fd1fd440deb296c9b78394344df071ccc5cd03c4d595c0f5f0f8e366ec"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "F710 Gamepad [DirectInput Mode]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

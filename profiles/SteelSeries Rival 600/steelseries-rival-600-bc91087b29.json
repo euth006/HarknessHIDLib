@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "steelseries-rival-600-bc91087b29",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-rival600.svg",
+    "sha256": "e7fce3db0554af851f72b1ed1002838612b74e2832b1cd65339d6058df71c559"
+  },
   "marca": "SteelSeries",
   "minimo": "0.0.0",
   "modelo": "Rival 600",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

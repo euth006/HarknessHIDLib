@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "apple-internal-keyboard-trackpad-macbook-pro-4-1-jis-2153e60a2f",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Internal Keyboard/Trackpad (MacBook Pro 4,1) (JIS)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

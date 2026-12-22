@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-mx-ergo-e07b766306",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-ergo.svg",
+    "sha256": "79d73f626f96711f369b20f5754bf4eb5939caa38e3e857c34bbb406bf76e96e"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX Ergo",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

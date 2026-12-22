@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "asus-rog-gladius-ii-54d6fd6a78",
   "imagem": null,
   "marca": "ASUS",
   "minimo": "0.0.0",
   "modelo": "ROG Gladius II",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

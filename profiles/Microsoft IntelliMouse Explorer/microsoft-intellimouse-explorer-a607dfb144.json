@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-intellimouse-explorer-a607dfb144",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "IntelliMouse Explorer",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

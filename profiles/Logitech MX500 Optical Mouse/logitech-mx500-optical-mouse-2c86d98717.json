@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-mx500-optical-mouse-2c86d98717",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX500 Optical Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-blackwidow-chroma-v2-aee1612c6e",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow Chroma V2",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

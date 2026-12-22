@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "apple-pro-keyboard-mitsumi-a1048-us-layout-981af56606",
-  "imagem": null,
+  "imagem": {
+    "autor": "Santeri Viinamäki",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AApple%20Keyboard%20A1048.jpg",
+    "sha256": "84fdbd20b95ff5a44000c911fa1d1ec60b3d9812585820f0c82a6d81b054139f"
+  },
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Pro Keyboard [Mitsumi, A1048/US layout]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

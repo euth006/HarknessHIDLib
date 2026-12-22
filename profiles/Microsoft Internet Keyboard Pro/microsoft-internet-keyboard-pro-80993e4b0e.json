@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-internet-keyboard-pro-80993e4b0e",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Internet Keyboard Pro",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

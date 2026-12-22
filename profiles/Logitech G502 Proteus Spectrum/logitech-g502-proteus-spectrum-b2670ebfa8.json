@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g502-proteus-spectrum-b2670ebfa8",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g502.svg",
+    "sha256": "8ba57d5817d3234414c02c308afccde6b20db546dcd169268844e48b06b21bdb"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G502 Proteus Spectrum",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "steelseries-sensei-310-9fe061cf4b",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-sensei310.svg",
+    "sha256": "4b30b9920ca7181ea044b83ec226044ed28e7db0e5a9386c3bdbe0ce6904f396"
+  },
   "marca": "SteelSeries",
   "minimo": "0.0.0",
   "modelo": "Sensei 310",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "corsair-harpoon-wl-u-ccbbb2f542",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_harpoon.png",
+    "sha256": "c4c0413122525b6b2c8642834988b4b75d38277e8fb4eb068395c927fab20199"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "HARPOON WL U",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

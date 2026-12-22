@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "razer-book-13-2020-fbb389d465",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Book 13 (2020)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "razer-viper-v2-pro-wired-df5d9be1f3",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Viper V2 Pro (Wired)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

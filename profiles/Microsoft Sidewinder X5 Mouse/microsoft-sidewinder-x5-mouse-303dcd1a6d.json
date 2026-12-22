@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-sidewinder-x5-mouse-303dcd1a6d",
-  "imagem": null,
+  "imagem": {
+    "autor": "Hanno Böck",
+    "licenca": "CC0-1.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AMicrosoft%20Sidewinder%20X5%20%28adjusted%29.jpg",
+    "sha256": "099a37d5798f9d0c34778378c5618e77074d8c2804e0dd52ff7a92bb5c00b684"
+  },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Sidewinder X5 Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

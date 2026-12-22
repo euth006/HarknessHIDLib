@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "roccat-kone-pure-c2e7bb6582",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/roccat-kone-pure.svg",
-    "sha256": "605a2963344583a1a9a9a7b4f63a63a363fd75c4d700dae02ff4ccf72b9e91fe"
+    "sha256": "a8a0cdad5f024b005a6483114e28784fbbe8f07ca1564fc750063b50e669ca0a"
   },
   "marca": "Roccat",
   "minimo": "0.0.0",
   "modelo": "Kone Pure",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

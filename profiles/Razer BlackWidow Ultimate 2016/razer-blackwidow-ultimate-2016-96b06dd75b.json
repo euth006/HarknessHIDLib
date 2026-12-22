@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-blackwidow-ultimate-2016-96b06dd75b",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow Ultimate 2016",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-deathadder-chroma-56d9e783b7",
-  "imagem": null,
+  "imagem": {
+    "autor": "FASTILY",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20Deathadder%20Chroma%201%202017-01-01.jpg",
+    "sha256": "d4fe7eff806d76ab289d83438ac631719196710e26ad1d539c25247bcc1136cd"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder Chroma",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

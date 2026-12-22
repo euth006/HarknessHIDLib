@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-comfort-mouse-4500-51f9353098",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Comfort Mouse 4500",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

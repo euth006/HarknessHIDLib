@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "corsair-k60-pro-tkl-0535473fee",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp",
+    "sha256": "f2901b8b32aa1e6579d637e80d9fb008e99674c251bc69320aeab21a40b454fb"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "K60 PRO TKL",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

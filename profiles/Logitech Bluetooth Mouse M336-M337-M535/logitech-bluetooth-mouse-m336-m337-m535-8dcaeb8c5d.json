@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "bluetooth"
+  ],
   "id": "logitech-bluetooth-mouse-m336-m337-m535-8dcaeb8c5d",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "Bluetooth Mouse M336/M337/M535",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

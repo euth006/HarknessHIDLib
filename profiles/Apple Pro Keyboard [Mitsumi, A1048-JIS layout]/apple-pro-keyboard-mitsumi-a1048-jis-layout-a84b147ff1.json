@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "apple-pro-keyboard-mitsumi-a1048-jis-layout-a84b147ff1",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Pro Keyboard [Mitsumi, A1048/JIS layout]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

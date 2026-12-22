@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-ms116-optical-mouse-a291bca676",
   "imagem": null,
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "MS116 Optical Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

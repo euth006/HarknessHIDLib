@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "meletrix-zoom75-9997a6a5ec",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom75/zoom75.json",
-    "sha256": "cb82d4cd1d1c2a254568df63b565434e8aff93344d0fe787afbccac49e63cf6c"
+    "sha256": "27d9c2e71a1c4e2f3f6072b5ed82f9309e11284450bf08a268c87f9cadea6fd8"
   },
   "marca": "Meletrix",
   "minimo": "0.0.0",
   "modelo": "zoom75",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

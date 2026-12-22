@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-q5-iso-knob-7bf2749721",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/iso_encoder.json",
-    "sha256": "b7ccbb34badcaf8d9626bca4996aa8c78bf3dfecdd59c9ce52137583385186c5"
+    "sha256": "7a339f9dc36786bc1f52b6cae20e94ddd116cdb153ba59e5b957b09c833fe42f"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "Q5 ISO Knob",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

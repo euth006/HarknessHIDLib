@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "corsair-k95-legacy-ad27d7e0c9",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp",
+    "sha256": "be558da9de6fa762d779368b950d04a75939b462b3e78ae3880652ac661b9d23"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "K95 LEGACY",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

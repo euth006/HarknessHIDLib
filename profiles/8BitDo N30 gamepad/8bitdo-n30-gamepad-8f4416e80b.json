@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "bluetooth"
+  ],
   "id": "8bitdo-n30-gamepad-8f4416e80b",
   "imagem": null,
   "marca": "8BitDo",
   "minimo": "0.0.0",
   "modelo": "N30 gamepad",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

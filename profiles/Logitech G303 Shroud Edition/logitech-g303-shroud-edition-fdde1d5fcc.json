@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g303-shroud-edition-fdde1d5fcc",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g303-se.svg",
+    "sha256": "fa33e4361d6cd6129687d5bf13c337873ebd8881d8ed1d667a51bdbf4b4b3643"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G303 Shroud Edition",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

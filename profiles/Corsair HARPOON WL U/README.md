@@ -1,0 +1,9 @@
+# Corsair HARPOON WL U
+
+<img src="../../images/c4c0413122525b6b2c8642834988b4b75d38277e8fb4eb068395c927fab20199.png" alt="Corsair HARPOON WL U" width="360">
+
+**Categoria:** Mouse  
+**Conexão:** Híbrido: USB, sem fio e Bluetooth  
+**VID:PID:** `1B1C:1B5E`
+
+Imagem: GPL-2.0 · [origem](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_harpoon.png)

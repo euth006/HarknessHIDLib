@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "bluetooth"
+  ],
   "id": "8bitdo-f30-gamepad-fe240c6f65",
   "imagem": null,
   "marca": "8BitDo",
   "minimo": "0.0.0",
   "modelo": "F30 gamepad",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

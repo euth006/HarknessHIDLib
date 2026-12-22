@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "apple-aluminum-mini-keyboard-jis-9293e46ded",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Aluminum Mini Keyboard (JIS)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

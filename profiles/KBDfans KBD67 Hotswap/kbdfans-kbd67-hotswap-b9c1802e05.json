@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "kbdfans-kbd67-hotswap-b9c1802e05",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67hotswap/kbd67hotswap.json",
-    "sha256": "43dc864ecb7f5b9e1f0f7231cd3e948d52c05c315530729b91a5f8ebabc2c59f"
+    "sha256": "0f672778659e52c51131b8d1c84be04be3e8e08575dc17e811491cf7c29132eb"
   },
   "marca": "KBDfans",
   "minimo": "0.0.0",
   "modelo": "KBD67 Hotswap",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

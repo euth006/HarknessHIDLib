@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "razer-naga-pro-wired-da18283106",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Naga Pro (Wired)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

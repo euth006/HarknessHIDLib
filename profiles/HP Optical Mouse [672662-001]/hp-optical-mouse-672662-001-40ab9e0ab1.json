@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-optical-mouse-672662-001-40ab9e0ab1",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "Optical Mouse [672662-001]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

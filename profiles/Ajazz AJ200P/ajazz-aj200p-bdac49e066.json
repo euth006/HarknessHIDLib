@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "ajazz-aj200p-bdac49e066",
   "imagem": null,
   "marca": "Ajazz",
   "minimo": "0.0.0",
   "modelo": "AJ200P",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

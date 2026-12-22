@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-mx-master-07cf67c0c6",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-master-2s.svg",
+    "sha256": "b854130f0e066390f46d9f58dc73627aa84046eac4e85f00986d795b6fb946ca"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX Master",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

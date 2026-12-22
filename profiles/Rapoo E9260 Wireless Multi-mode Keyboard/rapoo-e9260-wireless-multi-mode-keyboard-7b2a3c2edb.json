@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "rapoo-e9260-wireless-multi-mode-keyboard-7b2a3c2edb",
   "imagem": null,
   "marca": "Rapoo",
   "minimo": "0.0.0",
   "modelo": "E9260 Wireless Multi-mode Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

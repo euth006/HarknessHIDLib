@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-rt7d50-keyboard-9a0013802f",
-  "imagem": null,
+  "imagem": {
+    "autor": "Daniel beardsmore",
+    "licenca": "Domínio público",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ADell%20RT7D50%20--%20top.jpg",
+    "sha256": "807dcdaf84eb294b6e0deb50ecc6d9a05a215b6aa91a8cfc5a9761ff77114bc3"
+  },
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "RT7D50 Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

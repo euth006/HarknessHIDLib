@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-kb212-b-quiet-key-keyboard-e2457e516c",
   "imagem": null,
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "KB212-B Quiet Key Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

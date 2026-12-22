@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "lenovo-thinkpad-compact-keyboard-with-trackpoint-49542bcc82",
   "imagem": null,
   "marca": "Lenovo",
   "minimo": "0.0.0",
   "modelo": "ThinkPad Compact Keyboard with TrackPoint",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

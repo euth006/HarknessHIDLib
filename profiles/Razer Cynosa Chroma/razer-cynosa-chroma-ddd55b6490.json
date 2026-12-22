@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-cynosa-chroma-ddd55b6490",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Cynosa Chroma",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

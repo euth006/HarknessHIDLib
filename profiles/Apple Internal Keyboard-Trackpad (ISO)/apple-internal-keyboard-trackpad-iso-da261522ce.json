@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "apple-internal-keyboard-trackpad-iso-da261522ce",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Internal Keyboard/Trackpad (ISO)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

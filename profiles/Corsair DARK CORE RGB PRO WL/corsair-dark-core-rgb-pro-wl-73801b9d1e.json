@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "corsair-dark-core-rgb-pro-wl-73801b9d1e",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_darkcore_rgb_pro.png",
+    "sha256": "7b1439589b020b941953c6c70e9fe611151449a8425df16b49df2cff548aa6d9"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "DARK CORE RGB PRO WL",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

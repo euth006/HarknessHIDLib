@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "logitech-mx-revolution-cordless-mouse-28e761c501",
-  "imagem": null,
+  "imagem": {
+    "autor": "ColinHelvensteijn",
+    "licenca": "CC-BY-SA-2.5",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20MX%20Revolution.jpg",
+    "sha256": "97745c9bb3a1bd3b2f0c8557ffdac66e15371f6eddcd7d4b6b309a3c3046e3da"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX Revolution Cordless Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

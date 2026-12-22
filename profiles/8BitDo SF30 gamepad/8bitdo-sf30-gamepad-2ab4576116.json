@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "bluetooth"
+  ],
   "id": "8bitdo-sf30-gamepad-2ab4576116",
-  "imagem": null,
+  "imagem": {
+    "autor": "StroggPicker",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3A8BitDo%20SF30%20Bluetooth%20Gamepad.jpg",
+    "sha256": "a86a7386b7005434c48deda3d45316398fc3099fe7a92c855f3a74ad2cca78d9"
+  },
   "marca": "8BitDo",
   "minimo": "0.0.0",
   "modelo": "SF30 gamepad",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

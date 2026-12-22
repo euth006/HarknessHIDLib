@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "logitech-h600-wireless-headset-bcc98700e3",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "H600 [Wireless Headset]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

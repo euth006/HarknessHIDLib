@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "razer-cobra-pro-wireless-83a8014d61",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Cobra Pro (Wireless)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-xbox-controller-s-264ddfe864",
-  "imagem": null,
+  "imagem": {
+    "autor": "Evan-Amos",
+    "licenca": "Domínio público",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AXbox-s-controller.jpg",
+    "sha256": "3430b3eec665971b065280c5bbd5dd681115df6864c38890b7ff751390ce9385"
+  },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox Controller S",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

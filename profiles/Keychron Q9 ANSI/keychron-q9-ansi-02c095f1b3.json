@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-q9-ansi-02c095f1b3",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/ansi.json",
-    "sha256": "1f5ecd98aa2c0c3daa205f0dc4cbb64ed19330b754ed553944470303f2a09d44"
+    "sha256": "7841ed692ef4889731e5f2b6748bbdb8bf70aa48120d31df468f440ef6af4c80"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "Q9 ANSI",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "razer-viper-v3-hyperspeed-f88e9700cc",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Viper V3 HyperSpeed",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

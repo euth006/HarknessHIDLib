@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-blackwidow-x-tournament-edition-chroma-11ae29f800",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow X Tournament Edition Chroma",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-q8-ansi-0dc78590a5",
   "imagem": null,
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "Q8 ANSI",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

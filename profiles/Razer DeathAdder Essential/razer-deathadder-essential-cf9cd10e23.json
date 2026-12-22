@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-deathadder-essential-cf9cd10e23",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder Essential",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-mx-master-3s-for-business-a4563fe9b9",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX Master 3S for Business",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

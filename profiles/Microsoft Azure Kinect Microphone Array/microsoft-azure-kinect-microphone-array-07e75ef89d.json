@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-azure-kinect-microphone-array-07e75ef89d",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Azure Kinect Microphone Array",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

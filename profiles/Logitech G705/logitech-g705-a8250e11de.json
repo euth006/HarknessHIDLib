@@ -1,14 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-g705-a8250e11de",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g705.svg",
-    "sha256": "0d0822ea8c44721d7faec586519668a2a43f5e269add0b272cf5b2c5e9319cf6"
+    "sha256": "29908eed877a189f263ab19b71103ece22ec8201440d2a3ce45a4591b44df3f8"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G705",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

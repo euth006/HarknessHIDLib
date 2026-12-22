@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "sennheiser-gsp-370-912f5f0e4f",
   "imagem": null,
   "marca": "Sennheiser",
   "minimo": "0.0.0",
   "modelo": "GSP 370",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

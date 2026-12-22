@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-g915-tkl-f4edc184d5",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G915 TKL",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

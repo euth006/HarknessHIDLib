@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "apple-aluminum-keyboard-jis-ca08043979",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Aluminum Keyboard (JIS)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

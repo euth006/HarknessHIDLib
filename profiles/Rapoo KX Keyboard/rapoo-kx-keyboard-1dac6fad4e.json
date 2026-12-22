@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "rapoo-kx-keyboard-1dac6fad4e",
   "imagem": null,
   "marca": "Rapoo",
   "minimo": "0.0.0",
   "modelo": "KX Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

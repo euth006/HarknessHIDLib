@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "dell-integrated-keyboard-31293491cc",
   "imagem": null,
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "Integrated Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

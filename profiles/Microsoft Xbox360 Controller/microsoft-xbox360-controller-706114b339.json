@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-xbox360-controller-706114b339",
-  "imagem": null,
+  "imagem": {
+    "autor": "Evan-amos",
+    "licenca": "Domínio público",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AXbox-360-Wired-Controller.jpg",
+    "sha256": "c08bcf78abe1fab5b2103f5dbbb4bc1d74598a36b1412832dac94d05a0d7dbf0"
+  },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox360 Controller",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

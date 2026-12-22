@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "bluetooth"
+  ],
   "id": "sony-headset-mdr-1000x-e2d6664f24",
   "imagem": null,
   "marca": "Sony",
   "minimo": "0.0.0",
   "modelo": "Headset MDR-1000X",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

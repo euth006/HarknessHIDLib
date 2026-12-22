@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "asus-rog-keris-wireless-aimpoint-d6fda0083e",
   "imagem": null,
   "marca": "ASUS",
   "minimo": "0.0.0",
   "modelo": "ROG Keris Wireless AimPoint",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

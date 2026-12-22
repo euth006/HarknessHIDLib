@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-q1v2-jis-knob-8f7d3cee33",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/jis_stm32l432_encoder.json",
-    "sha256": "cc7173029075e4af3825c75884839fecd06c18a439fa03bad5c4a66c614f8811"
+    "sha256": "8e8b84bf505782985fd68b99190ecf4d12ed4bb6a11d15c7976a542d35704176"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "Q1V2 JIS Knob",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

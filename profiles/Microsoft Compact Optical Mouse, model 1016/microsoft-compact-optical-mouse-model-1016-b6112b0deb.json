@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-compact-optical-mouse-model-1016-b6112b0deb",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Compact Optical Mouse, model 1016",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

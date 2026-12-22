@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-v8-ansi-knob-8d3b6814f4",
   "imagem": null,
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "V8 ANSI Knob",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

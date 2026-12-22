@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "razer-deathadder-v2-x-hyperspeed-fe73148e10",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder V2 X HyperSpeed",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-m2452-keyboard-eeb6282e06",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "M2452 Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

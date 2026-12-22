@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-business-slim-keyboard-1481e17a8d",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "Business Slim Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

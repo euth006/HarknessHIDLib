@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "razer-naga-v2-pro-wireless-a0a712fce5",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Naga V2 Pro (Wireless)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

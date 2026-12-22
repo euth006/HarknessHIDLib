@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "razer-viper-v4-pro-wired-44b5855fd4",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Viper V4 Pro (Wired)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

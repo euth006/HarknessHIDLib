@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-abyssus-1800-7418cbb9f5",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Abyssus 1800",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

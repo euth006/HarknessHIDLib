@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "aula-sc580-sc580x-d81fb48c4a",
   "imagem": null,
   "marca": "AULA",
   "minimo": "0.0.0",
   "modelo": "SC580 / SC580X",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

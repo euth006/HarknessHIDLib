@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-sidewinder-gamepad-pro-9925e1c1d2",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "SideWinder GamePad Pro",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

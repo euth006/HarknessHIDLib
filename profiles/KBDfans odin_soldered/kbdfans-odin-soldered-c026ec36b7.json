@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "kbdfans-odin-soldered-c026ec36b7",
   "imagem": null,
   "marca": "KBDfans",
   "minimo": "0.0.0",
   "modelo": "odin_soldered",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

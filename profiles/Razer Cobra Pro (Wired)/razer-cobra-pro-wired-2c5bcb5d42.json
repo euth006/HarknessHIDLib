@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "razer-cobra-pro-wired-2c5bcb5d42",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Cobra Pro (Wired)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

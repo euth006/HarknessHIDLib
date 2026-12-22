@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-reclusa-x-mini-65-21a58ba398",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Reclusa X Mini 65%",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

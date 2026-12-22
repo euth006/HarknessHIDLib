@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "sony-inzone-h5-8da948a430",
   "imagem": null,
   "marca": "Sony",
   "minimo": "0.0.0",
   "modelo": "INZONE H5",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

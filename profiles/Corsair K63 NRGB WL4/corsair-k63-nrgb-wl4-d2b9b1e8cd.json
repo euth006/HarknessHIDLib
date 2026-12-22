@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "corsair-k63-nrgb-wl4-d2b9b1e8cd",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp",
+    "sha256": "8b2ae3ae5b410c0aaab05fa2e66f3eee925b3bf148d7d10b37b452ef6b90e74a"
+  },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "K63 NRGB WL4",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

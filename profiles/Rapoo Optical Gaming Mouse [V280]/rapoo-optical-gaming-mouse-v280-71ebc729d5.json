@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "rapoo-optical-gaming-mouse-v280-71ebc729d5",
   "imagem": null,
   "marca": "Rapoo",
   "minimo": "0.0.0",
   "modelo": "Optical Gaming Mouse [V280]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

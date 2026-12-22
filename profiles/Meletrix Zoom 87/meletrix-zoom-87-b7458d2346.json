@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "meletrix-zoom-87-b7458d2346",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom87/zoom87.json",
-    "sha256": "837926f0dccd30fa52c20da987a30302e3c7ab205c45ca0d8653189e669b6920"
+    "sha256": "ac293d288fd92ebe0964ad49e2633c2d28416a6657a79d38206325f94db1668c"
   },
   "marca": "Meletrix",
   "minimo": "0.0.0",
   "modelo": "Zoom 87",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "apple-aluminium-keyboard-ansi-06c95c6653",
   "imagem": null,
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Aluminium Keyboard (ANSI)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

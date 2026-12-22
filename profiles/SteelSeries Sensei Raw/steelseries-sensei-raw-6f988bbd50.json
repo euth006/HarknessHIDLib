@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "steelseries-sensei-raw-6f988bbd50",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-senseiraw.svg",
+    "sha256": "e4a94230483ef3851ff376c36d86097694bd03074f57fafdf7e932a863035ef3"
+  },
   "marca": "SteelSeries",
   "minimo": "0.0.0",
   "modelo": "Sensei Raw",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

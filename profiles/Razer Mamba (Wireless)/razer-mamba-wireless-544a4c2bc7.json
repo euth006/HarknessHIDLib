@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "razer-mamba-wireless-544a4c2bc7",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/mamba.svg",
+    "sha256": "16e49b693f6f6db281fcc7b49bd3e21d459938d59d2e32543d655bdedaa5d13f"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Mamba (Wireless)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-laser-mouse-m-ual120-797bda9ff8",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "Laser Mouse M-UAL120",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

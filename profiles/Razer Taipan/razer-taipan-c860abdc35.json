@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-taipan-c860abdc35",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Taipan",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

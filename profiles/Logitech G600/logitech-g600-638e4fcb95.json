@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g600-638e4fcb95",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g600.svg",
-    "sha256": "1ad56f3478192467d05fecd285ed90e398349e550e762782a7bf47024476f410"
+    "sha256": "61335d3d8a1538514b47a35aa6d3f541eff72b9c0580ee53a2343f4fc07b6c10"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G600",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

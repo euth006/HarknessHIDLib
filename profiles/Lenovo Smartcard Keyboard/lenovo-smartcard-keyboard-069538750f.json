@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "lenovo-smartcard-keyboard-069538750f",
   "imagem": null,
   "marca": "Lenovo",
   "minimo": "0.0.0",
   "modelo": "Smartcard Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

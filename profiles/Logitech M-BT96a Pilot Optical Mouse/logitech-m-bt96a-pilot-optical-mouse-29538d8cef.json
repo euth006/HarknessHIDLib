@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-m-bt96a-pilot-optical-mouse-29538d8cef",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "M-BT96a Pilot Optical Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

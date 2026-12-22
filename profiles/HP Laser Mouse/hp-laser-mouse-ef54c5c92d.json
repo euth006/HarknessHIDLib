@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-laser-mouse-ef54c5c92d",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "Laser Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-smart-card-keyboard-jp-794dcb39ba",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "Smart Card Keyboard - JP",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

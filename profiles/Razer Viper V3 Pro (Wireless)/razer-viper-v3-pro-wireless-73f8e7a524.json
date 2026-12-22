@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "razer-viper-v3-pro-wireless-73f8e7a524",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Viper V3 Pro (Wireless)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

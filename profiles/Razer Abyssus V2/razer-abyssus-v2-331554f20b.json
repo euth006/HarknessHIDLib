@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-abyssus-v2-331554f20b",
-  "imagem": null,
+  "imagem": {
+    "autor": "FASTILY",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ARazer%20Abyssus%20v2%201%202017-03-13.jpg",
+    "sha256": "22f47bdc2a7638d3073d8b1834f6864955c7bd7fa5423c6ae2d5210854316185"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Abyssus V2",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

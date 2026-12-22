@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "wuque-studio-tata80-9db8206a07",
   "imagem": null,
   "marca": "Wuque Studio",
   "minimo": "0.0.0",
   "modelo": "Tata80",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {
@@ -21,7 +24,7 @@
       "imagem": {
         "licenca": "GPL-3.0",
         "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/tata80/wk/tata80_wk.json",
-        "sha256": "708d6172056d067848700e40885e29b1fc2077a2fbb2abdd8759d5e5a5a1efb0"
+        "sha256": "05e99840bc3c729a40184da001b57709ff5d669d4fe0acd9e562abdbeb7871e4"
       },
       "recursos": {
         "bateria": "desconhecida",
@@ -45,7 +48,7 @@
       "imagem": {
         "licenca": "GPL-3.0",
         "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/tata80/wkl/tata80_wkl.json",
-        "sha256": "708d6172056d067848700e40885e29b1fc2077a2fbb2abdd8759d5e5a5a1efb0"
+        "sha256": "05e99840bc3c729a40184da001b57709ff5d669d4fe0acd9e562abdbeb7871e4"
       },
       "recursos": {
         "bateria": "desconhecida",

@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "bluetooth"
+  ],
   "id": "sony-dualshock-4-cuh-zct2x-50c46991c1",
-  "imagem": null,
+  "imagem": {
+    "autor": "Kamekonas",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ADualshock%204.1.jpg",
+    "sha256": "7d81b7bce099ecb18585d92fc075ddec82e4184800c843e8cffb96f05a8f2035"
+  },
   "marca": "Sony",
   "minimo": "0.0.0",
   "modelo": "DualShock 4 [CUH-ZCT2x]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

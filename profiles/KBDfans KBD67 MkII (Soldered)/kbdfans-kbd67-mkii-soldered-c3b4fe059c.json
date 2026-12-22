@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "kbdfans-kbd67-mkii-soldered-c3b4fe059c",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiisoldered.json",
-    "sha256": "0f0844f015c5d401d1ec5e94de5f77a3db9c23a23cb750fa330beec10fca9002"
+    "sha256": "ab311bbadcba08bca4ca8473bbdbc934ea4b94cb00dd073b18518426885938ab"
   },
   "marca": "KBDfans",
   "minimo": "0.0.0",
   "modelo": "KBD67 MkII (Soldered)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

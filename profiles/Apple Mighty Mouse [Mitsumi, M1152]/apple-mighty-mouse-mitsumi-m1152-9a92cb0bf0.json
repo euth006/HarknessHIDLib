@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "apple-mighty-mouse-mitsumi-m1152-9a92cb0bf0",
-  "imagem": null,
+  "imagem": {
+    "autor": "Feureau",
+    "licenca": "CC-BY-SA-3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AApple%20Mighty%20Mouse%20top%20viewo.jpg",
+    "sha256": "6eef07d9ec8d135c5c046e5c7519f890ec9ea339e280316ff526d78a7b4a0fbc"
+  },
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Mighty Mouse [Mitsumi, M1152]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

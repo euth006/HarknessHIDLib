@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-x1200-optical-mouse-b7b7b1dc12",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "X1200 Optical Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

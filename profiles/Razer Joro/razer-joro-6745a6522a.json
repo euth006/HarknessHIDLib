@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "bluetooth"
+  ],
   "id": "razer-joro-6745a6522a",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Joro",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

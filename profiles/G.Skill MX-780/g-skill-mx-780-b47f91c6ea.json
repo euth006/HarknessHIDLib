@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "g-skill-mx-780-b47f91c6ea",
   "imagem": null,
   "marca": "G.Skill",
   "minimo": "0.0.0",
   "modelo": "MX-780",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

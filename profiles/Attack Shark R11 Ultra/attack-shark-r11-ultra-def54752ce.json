@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "attack-shark-r11-ultra-def54752ce",
   "imagem": null,
   "marca": "Attack Shark",
   "minimo": "0.0.0",
   "modelo": "R11 Ultra",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

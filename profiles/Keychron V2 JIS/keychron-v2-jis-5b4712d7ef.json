@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-v2-jis-5b4712d7ef",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/jis.json",
-    "sha256": "746f4cb16c013f30ae31a68da0048ed89fd0de7daa9fc5a868cc6d6e758352f4"
+    "sha256": "6183ef7594498a8b928a0d7317a032a032f43d7d7d6c8199883ca7a62df05f15"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "V2 JIS",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

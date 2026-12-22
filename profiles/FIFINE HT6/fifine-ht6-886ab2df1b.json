@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "fifine-ht6-886ab2df1b",
   "imagem": null,
   "marca": "FIFINE",
   "minimo": "0.0.0",
   "modelo": "HT6",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

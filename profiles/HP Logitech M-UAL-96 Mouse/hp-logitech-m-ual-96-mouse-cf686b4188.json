@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-logitech-m-ual-96-mouse-cf686b4188",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "Logitech M-UAL-96 Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

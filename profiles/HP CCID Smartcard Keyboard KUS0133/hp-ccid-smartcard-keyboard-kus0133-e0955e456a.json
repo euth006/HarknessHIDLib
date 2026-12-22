@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-ccid-smartcard-keyboard-kus0133-e0955e456a",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "CCID Smartcard Keyboard KUS0133",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

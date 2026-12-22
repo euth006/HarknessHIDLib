@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-mouseman-wheel-e352ce924c",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MouseMan Wheel+",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

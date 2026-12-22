@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-anansi-2845b98e28",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Anansi",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

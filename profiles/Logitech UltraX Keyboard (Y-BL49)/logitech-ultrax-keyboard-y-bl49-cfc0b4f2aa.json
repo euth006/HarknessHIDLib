@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-ultrax-keyboard-y-bl49-cfc0b4f2aa",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "UltraX Keyboard (Y-BL49)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

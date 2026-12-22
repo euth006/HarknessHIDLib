@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "logitech-mx-master-3s-9d51319498",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-master-3s.svg",
+    "sha256": "972bc067ae59b59606d7fae4653a8f61461974b925f1d14f372e5205193a2777"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX Master 3S",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "razer-blade-qhd-40258ec060",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Blade QHD",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

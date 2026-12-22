@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-comfort-optical-mouse-1000-61f649fdcb",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Comfort Optical Mouse 1000",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

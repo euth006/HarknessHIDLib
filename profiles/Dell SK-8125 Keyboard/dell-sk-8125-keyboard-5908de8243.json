@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "dell-sk-8125-keyboard-5908de8243",
   "imagem": null,
   "marca": "Dell",
   "minimo": "0.0.0",
   "modelo": "SK-8125 Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

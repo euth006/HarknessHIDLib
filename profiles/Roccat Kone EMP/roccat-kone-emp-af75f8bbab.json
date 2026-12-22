@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "roccat-kone-emp-af75f8bbab",
   "imagem": null,
   "marca": "Roccat",
   "minimo": "0.0.0",
   "modelo": "Kone EMP",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

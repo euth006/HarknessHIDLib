@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "microsoft-xbox360-wireless-controller-via-plug-charg-c6d9d683c4",
-  "imagem": null,
+  "imagem": {
+    "autor": "Evan-amos",
+    "licenca": "Domínio público",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AXbox-360-Wireless-Controller-White.png",
+    "sha256": "715ee54abe788e220ec09a9a356595d75e42e03aeee3320b39bb547195cc7fac"
+  },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox360 Wireless Controller via Plug & Charge Cable",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

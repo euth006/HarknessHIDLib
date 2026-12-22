@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "microsoft-digital-media-keyboard-3000-1c14b5230f",
   "imagem": null,
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Digital Media Keyboard 3000",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-dell-laser-mouse-16df0bc51b",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "DELL Laser Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,19 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "microsoft-xbox-one-elite-controller-78142b5b3a",
-  "imagem": null,
+  "imagem": {
+    "autor": "Mliu92",
+    "licenca": "CC-BY-SA-3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AXbox%20One%20Elite%20Controller%20%28front%29.jpg",
+    "sha256": "159ab4a4a948b369f9f73a5a50ee3767cd40d637f7c8642c0cade045bf5ec02f"
+  },
   "marca": "Microsoft",
   "minimo": "0.0.0",
   "modelo": "Xbox One Elite Controller",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

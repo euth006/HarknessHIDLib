@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-ornata-daa4d9719c",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Ornata",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-blackwidow-stealth-11cd9762e7",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow Stealth",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

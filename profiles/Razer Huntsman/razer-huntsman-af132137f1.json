@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-huntsman-af132137f1",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Huntsman",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

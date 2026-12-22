@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "hp-fha-3510-2-4ghz-wireless-optical-mobile-mouse-a5039c6001",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "FHA-3510 2.4GHz Wireless Optical Mobile Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

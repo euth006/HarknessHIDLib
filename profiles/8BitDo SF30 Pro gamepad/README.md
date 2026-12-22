@@ -1,0 +1,7 @@
+# 8BitDo SF30 Pro gamepad
+
+**Categoria:** Controle  
+**Conexão:** Híbrido: USB e Bluetooth  
+**VID:PID:** `2DC8:6000`
+
+Este modelo ainda não tem imagem com licença que permita publicar.

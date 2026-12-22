@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-blackwidow-x-chroma-d28799d7ff",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow X Chroma",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

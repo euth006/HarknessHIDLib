@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "corsair-k100-optical-variant-9c73c760b8",
   "imagem": null,
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "K100 OPTICAL VARIANT",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

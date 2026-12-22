@@ -9,8 +9,8 @@ aplicativo.
 - `index.json`: índice e hashes dos perfis (schema 2).
 - `profiles/`: 950 perfis com 1.094 identificadores USB de 39 fabricantes, em
   uma pasta com o nome de cada modelo.
-- `images/`: 94 imagens PNG.
-- `third_party/image_sources/`: SVGs correspondentes às imagens distribuídas.
+- `images/`: 229 imagens PNG, usadas por 399 modelos.
+- `third_party/image_sources/`: desenhos e fotos que deram origem às imagens.
 - `ATTRIBUTION.json`: origem de cada identificador e mapeamento imagem/fonte.
 - `CREDITS.md` e `LICENSES/upstream/`: créditos e textos de licença das fontes.
 
@@ -27,11 +27,48 @@ usado pelo Harkness:
 ```text
 profiles/
   Redragon M719RGB-PRO/
+    README.md
     redragon-m719rgb-pro-56f9298256.json
 ```
 
+Ao abrir a pasta, o GitHub mostra a imagem do modelo, a categoria, a conexão, os
+identificadores USB e o crédito da imagem.
+
 A barra de nomes como `M585/M590` vira hífen na pasta. Modelos com o mesmo nome
 ficam na mesma pasta. O campo `pasta` do `index.json` indica onde está cada perfil.
+
+## Conexão
+
+O campo `conexoes` da ficha diz como o modelo se liga ao computador: `usb`, `p2`,
+`sem_fio` (receptor de 2,4 GHz), `bluetooth` ou `interno` (teclado de notebook).
+Mais de um valor indica um modelo híbrido. Sem o campo, a conexão não é conhecida.
+
+| Conexão | Fichas |
+| --- | ---: |
+| USB | 626 |
+| Híbrido: USB, sem fio e Bluetooth | 62 |
+| Híbrido: USB e sem fio | 62 |
+| Interno do notebook | 61 |
+| Sem fio | 58 |
+| Híbrido: USB e Bluetooth | 41 |
+| Híbrido: sem fio e Bluetooth | 23 |
+| Bluetooth | 15 |
+| Híbrido: P2, sem fio e Bluetooth | 1 |
+| Não informada | 1 |
+
+A classificação vem das fontes, do nome do modelo e de uma lista revisada à mão.
+Ela descreve o produto e não foi conferida em cada aparelho.
+
+## Imagens
+
+As imagens servem para reconhecer o modelo. Só entram desenhos e fotos com licença
+que permite publicar, por isso 551 modelos ainda não têm imagem. Modelos da mesma
+linha podem usar o mesmo desenho, como na fonte original. Os desenhos de teclado
+mostram a disposição das teclas, não a cor do produto.
+
+Para sugerir uma foto, use uma que você mesmo tirou ou uma com licença livre, e
+informe o autor, a licença e a página de origem. Fotos do site do fabricante não
+podem ser aceitas.
 
 ## Compatibilidade
 
@@ -92,7 +129,7 @@ depois de conferi-la no aparelho.
 
 As entradas e imagens derivadas mantêm as licenças das respectivas fontes.
 Os avisos completos estão em `LICENSES/upstream/`; a atribuição por registro e
-por imagem está em `ATTRIBUTION.json`. Os SVGs-fonte das imagens também estão
+por imagem está em `ATTRIBUTION.json`. Os arquivos de origem das imagens também estão
 incluídos. **Não há uma licença geral que substitua as licenças por origem nem
 uma licença adicional para o material original da Harkness.** Consulte
 [`CREDITS.md`](CREDITS.md) antes de reutilizar qualquer conteúdo.

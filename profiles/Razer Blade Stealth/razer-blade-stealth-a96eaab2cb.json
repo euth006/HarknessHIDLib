@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "interno"
+  ],
   "id": "razer-blade-stealth-a96eaab2cb",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Blade Stealth",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

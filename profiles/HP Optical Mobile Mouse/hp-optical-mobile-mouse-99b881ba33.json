@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-optical-mobile-mouse-99b881ba33",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "Optical Mobile Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

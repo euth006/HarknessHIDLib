@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "logitech-g502-x-wireless-16f5544d78",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g502-x.svg",
+    "sha256": "267064454149d40b7888cda90662f9271a4b33b24c1bb58c75d79100dda46e33"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G502 X Wireless",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

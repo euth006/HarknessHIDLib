@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-q1v1-iso-d2ce288bb3",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_atmega32u4.json",
-    "sha256": "e7839fe8793f5bfef0ca8b9da4ca5b24ce6b041c8df6f931a4249f99ebe9063e"
+    "sha256": "d4b1be94edd2c4fad2b41d9bc9866bb1cf2803273f540feb1620c229f2dbd546"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "Q1V1 ISO",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

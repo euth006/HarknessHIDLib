@@ -1,10 +1,15 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio",
+    "bluetooth"
+  ],
   "id": "razer-pro-click-v2-vertical-edition-wireless-4d4d8c7217",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Pro Click V2 Vertical Edition (Wireless)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

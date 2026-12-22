@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-q2-iso-knob-f98ba177f4",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/iso_encoder.json",
-    "sha256": "f670a126eed21cb91de8a1fdd64abddaa24aaf7308a00780809a17284b05e508"
+    "sha256": "de7c3e0994e136297a2e64bc18c9f1201fffe68d260bc69947a7c58a159095bf"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "Q2 ISO Knob",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

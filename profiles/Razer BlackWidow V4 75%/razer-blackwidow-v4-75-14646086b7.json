@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-blackwidow-v4-75-14646086b7",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "BlackWidow V4 75%",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-v5-ansi-knob-e759e5fb8c",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/ansi_encoder.json",
-    "sha256": "6240c75e07058e42257b722fe28ffb111570c63f3b213c86e02e21f7af8532f6"
+    "sha256": "f9085987f88d6959b9c1cf091d2bd0c72eedd51e1084e7f3051efa48fbef7bd5"
   },
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "V5 ANSI Knob",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

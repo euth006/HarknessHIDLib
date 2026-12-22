@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "sem_fio"
+  ],
   "id": "logitech-g602-3e1edb4d5d",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g602.svg",
-    "sha256": "d113456403a23f982c1bc7eaf0c2aa54f0bb1fc158b8dc0dd5e327ec849397e3"
+    "sha256": "abbfe660c8b9a9ebae3d3815b94409b8df4749bf541ba00d7db2ef80e5258067"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G602",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

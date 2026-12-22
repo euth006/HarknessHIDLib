@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-orochi-2011-3f4e789e6b",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Orochi 2011",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

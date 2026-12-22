@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "kbdfans-baguette66-rgb-139a76b102",
   "imagem": {
     "licenca": "GPL-3.0",
     "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/baguette66/baguette66rgb.json",
-    "sha256": "d98693c1b88785e4c37c23d7aa2061c1cb81b8c0808c252dfc3b2f81003ada10"
+    "sha256": "4dbf11e420cf5c368ae98b91536355a1ac723bd9fe19c11de1339bccba85c392"
   },
   "marca": "KBDfans",
   "minimo": "0.0.0",
   "modelo": "BAGUETTE66_RGB",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

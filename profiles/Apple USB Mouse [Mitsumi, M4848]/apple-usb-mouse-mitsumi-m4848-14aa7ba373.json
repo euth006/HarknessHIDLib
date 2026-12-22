@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "apple-usb-mouse-mitsumi-m4848-14aa7ba373",
-  "imagem": null,
+  "imagem": {
+    "autor": "Factory",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AApple%20USB%20Mouse.JPG",
+    "sha256": "6d73eaa50e868872a8f135dc036d4b2893933076160dcb1f49641a18ebff5c55"
+  },
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "USB Mouse [Mitsumi, M4848]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

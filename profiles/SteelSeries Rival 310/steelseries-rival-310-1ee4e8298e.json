@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "steelseries-rival-310-1ee4e8298e",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-rival310.svg",
+    "sha256": "669a933e863e51eedcfea290ca197b7a096da2c887406edcfef7446c1b43c525"
+  },
   "marca": "SteelSeries",
   "minimo": "0.0.0",
   "modelo": "Rival 310",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

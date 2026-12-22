@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-ornata-v2-8d38425747",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/ornata_v2_us.svg",
+    "sha256": "bec75862fdbe54f74a0cccd4e6f484e0ffd6310068286048f2c9919f4d73b364"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Ornata V2",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

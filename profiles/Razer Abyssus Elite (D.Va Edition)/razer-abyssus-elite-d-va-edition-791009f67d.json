@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-abyssus-elite-d-va-edition-791009f67d",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Abyssus Elite (D.Va Edition)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

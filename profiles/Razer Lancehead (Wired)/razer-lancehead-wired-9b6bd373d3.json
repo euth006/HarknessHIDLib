@@ -1,10 +1,14 @@
 {
+  "conexoes": [
+    "usb",
+    "sem_fio"
+  ],
   "id": "razer-lancehead-wired-9b6bd373d3",
   "imagem": null,
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Lancehead (Wired)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

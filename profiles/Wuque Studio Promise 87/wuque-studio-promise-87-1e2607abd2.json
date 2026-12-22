@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "wuque-studio-promise-87-1e2607abd2",
   "imagem": null,
   "marca": "Wuque Studio",
   "minimo": "0.0.0",
   "modelo": "Promise 87",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {
@@ -21,7 +24,7 @@
       "imagem": {
         "licenca": "GPL-3.0",
         "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/promise87/promise87_ansi.json",
-        "sha256": "d0eed913d923fbe265a08b7b8cba0ac0ef963701a1bd804df826677ac52403fe"
+        "sha256": "2e06a0855bf42fcaa487dbe173044dd328f0f4dd86d97d56d496c7b40e36baeb"
       },
       "recursos": {
         "bateria": "desconhecida",
@@ -45,7 +48,7 @@
       "imagem": {
         "licenca": "GPL-3.0",
         "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/promise87/promise87_wkl.json",
-        "sha256": "751b89da13dad04f562054b06c9ea4cb5484f4e62b15c043ba65a97117152bee"
+        "sha256": "c347317ea11171907ef4aedc0cde6117e4ad8d6548ccfc2583b6b11b7a9514b8"
       },
       "recursos": {
         "bateria": "desconhecida",

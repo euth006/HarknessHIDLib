@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g9x-original-4912b5d703",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g9.svg",
+    "sha256": "c85ef5aee16c7388d158cff078cdc46d287cc833771b42a0edc0dfb7c294db83"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G9x [Original]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "hp-elite-keyboard-550486965b",
   "imagem": null,
   "marca": "HP",
   "minimo": "0.0.0",
   "modelo": "Elite Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

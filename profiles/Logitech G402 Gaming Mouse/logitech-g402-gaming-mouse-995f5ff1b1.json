@@ -1,14 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g402-gaming-mouse-995f5ff1b1",
   "imagem": {
     "licenca": "GPL-2.0",
     "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g402.svg",
-    "sha256": "e052b71b42bdd5d81ba6f535310d735e004ed3d47686aee3dc091523cd67e657"
+    "sha256": "58a06855d7bf260788e97c693eff8ec7c8652e76e9d384576cded407d99eb42e"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G402 Gaming Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

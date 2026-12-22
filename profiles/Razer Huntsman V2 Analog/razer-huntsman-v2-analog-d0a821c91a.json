@@ -1,10 +1,17 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "razer-huntsman-v2-analog-d0a821c91a",
-  "imagem": null,
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/huntsman_v2_analog_en_GB.svg",
+    "sha256": "21e6936f47d816a72cfe75f85050274f70aef445a36964c731a33a907f9322d2"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Huntsman V2 Analog",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

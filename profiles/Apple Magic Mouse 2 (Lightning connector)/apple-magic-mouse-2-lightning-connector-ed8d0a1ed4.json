@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "bluetooth"
+  ],
   "id": "apple-magic-mouse-2-lightning-connector-ed8d0a1ed4",
-  "imagem": null,
+  "imagem": {
+    "autor": "FASTILY",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3AMagic%20Mouse%202%202018-05-06.jpg",
+    "sha256": "7013f498085146ac91af6f56a76e8c026c70ab59cbbfc398e6f953b28b6b2b03"
+  },
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Magic Mouse 2 (Lightning connector)",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

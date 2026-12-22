@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "keychron-q8-ansi-knob-84d298106a",
   "imagem": null,
   "marca": "Keychron",
   "minimo": "0.0.0",
   "modelo": "Q8 ANSI Knob",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-itouch-pro-keyboard-1fc0b34b16",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "iTouch Pro Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

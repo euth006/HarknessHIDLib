@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "asus-rog-gx860-buzzard-mouse-6be2de9064",
   "imagem": null,
   "marca": "ASUS",
   "minimo": "0.0.0",
   "modelo": "ROG GX860 Buzzard Mouse",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

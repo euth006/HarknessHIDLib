@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "bluetooth"
+  ],
   "id": "sony-wh-ch700n-wireless-noise-canceling-headphones-036aedb7e9",
   "imagem": null,
   "marca": "Sony",
   "minimo": "0.0.0",
   "modelo": "WH-CH700N [Wireless Noise-Canceling Headphones]",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

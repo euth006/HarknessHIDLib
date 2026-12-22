@@ -1,10 +1,13 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-comfort-keyboard-k290-2286638c80",
   "imagem": null,
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "Comfort Keyboard K290",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {

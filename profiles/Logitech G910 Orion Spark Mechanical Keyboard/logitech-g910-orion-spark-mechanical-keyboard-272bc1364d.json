@@ -1,10 +1,18 @@
 {
+  "conexoes": [
+    "usb"
+  ],
   "id": "logitech-g910-orion-spark-mechanical-keyboard-272bc1364d",
-  "imagem": null,
+  "imagem": {
+    "autor": "FASTILY",
+    "licenca": "CC-BY-SA-4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File%3ALogitech%20G910%201%202017-01-01.jpg",
+    "sha256": "736e0ec5cc6137b05a892beac5ef9e2f1ddaafbf44defa490cf0b8e0d67532aa"
+  },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G910 Orion Spark Mechanical Keyboard",
-  "revisao": 4,
+  "revisao": 5,
   "schema": 2,
   "variantes": [
     {
