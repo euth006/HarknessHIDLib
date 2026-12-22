@@ -1,0 +1,57 @@
+{
+  "id": "wuque-studio-promise-87-1e2607abd2",
+  "imagem": null,
+  "marca": "Wuque Studio",
+  "minimo": "0.0.0",
+  "modelo": "Promise 87",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "906d:0005",
+        "uso": null
+      },
+      "imagem": {
+        "licenca": "GPL-3.0",
+        "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/promise87/promise87_ansi.json",
+        "sha256": "d0eed913d923fbe265a08b7b8cba0ac0ef963701a1bd804df826677ac52403fe"
+      },
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    },
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "906d:0006",
+        "uso": null
+      },
+      "imagem": {
+        "licenca": "GPL-3.0",
+        "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/promise87/promise87_wkl.json",
+        "sha256": "751b89da13dad04f562054b06c9ea4cb5484f4e62b15c043ba65a97117152bee"
+      },
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

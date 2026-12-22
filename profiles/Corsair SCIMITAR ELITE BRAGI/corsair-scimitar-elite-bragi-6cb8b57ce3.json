@@ -1,0 +1,32 @@
+{
+  "id": "corsair-scimitar-elite-bragi-6cb8b57ce3",
+  "imagem": null,
+  "marca": "Corsair",
+  "minimo": "0.0.0",
+  "modelo": "SCIMITAR ELITE BRAGI",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "1b1c:1be3",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

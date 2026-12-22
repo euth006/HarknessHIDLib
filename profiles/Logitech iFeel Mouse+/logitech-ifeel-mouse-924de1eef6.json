@@ -1,0 +1,32 @@
+{
+  "id": "logitech-ifeel-mouse-924de1eef6",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "iFeel Mouse+",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "iFeel Mouse+",
+        "pagina": 1,
+        "pid": "046d:c031",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

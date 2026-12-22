@@ -1,0 +1,32 @@
+{
+  "id": "g-skill-mx-780-b47f91c6ea",
+  "imagem": null,
+  "marca": "G.Skill",
+  "minimo": "0.0.0",
+  "modelo": "MX-780",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "G.Skill MX-780",
+        "pagina": 1,
+        "pid": "28da:3101",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

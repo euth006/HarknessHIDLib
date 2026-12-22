@@ -1,0 +1,30 @@
+{
+  "id": "logitech-keyboard-k120-f10e27d030",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "Keyboard K120",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Keyboard K120",
+        "pagina": 1,
+        "pid": "046d:c31c",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

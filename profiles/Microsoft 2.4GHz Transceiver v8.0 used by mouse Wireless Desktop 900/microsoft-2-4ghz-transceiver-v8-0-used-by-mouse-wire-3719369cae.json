@@ -1,0 +1,27 @@
+{
+  "id": "microsoft-2-4ghz-transceiver-v8-0-used-by-mouse-wire-3719369cae",
+  "imagem": null,
+  "marca": "Microsoft",
+  "minimo": "0.0.0",
+  "modelo": "2.4GHz Transceiver v8.0 used by mouse Wireless Desktop 900",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "045e:07b2",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

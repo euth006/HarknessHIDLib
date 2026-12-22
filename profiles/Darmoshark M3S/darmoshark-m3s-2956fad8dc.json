@@ -1,0 +1,32 @@
+{
+  "id": "darmoshark-m3s-2956fad8dc",
+  "imagem": null,
+  "marca": "Darmoshark",
+  "minimo": "0.0.0",
+  "modelo": "M3S",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": "familias",
+      "identificacao": {
+        "conexao": "sem_fio",
+        "nivel": "experimental",
+        "nome": "M3S",
+        "pagina": 1,
+        "pid": "248a:ff31",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

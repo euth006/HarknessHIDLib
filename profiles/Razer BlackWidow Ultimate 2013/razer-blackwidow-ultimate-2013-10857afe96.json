@@ -1,0 +1,30 @@
+{
+  "id": "razer-blackwidow-ultimate-2013-10857afe96",
+  "imagem": null,
+  "marca": "Razer",
+  "minimo": "0.0.0",
+  "modelo": "BlackWidow Ultimate 2013",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "1532:011a",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

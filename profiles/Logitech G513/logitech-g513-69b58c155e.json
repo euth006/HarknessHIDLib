@@ -1,0 +1,34 @@
+{
+  "id": "logitech-g513-69b58c155e",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g513.svg",
+    "sha256": "92542899d8142b4e4e1fda045a59c239e1ffb5cfc810f182451846383316560c"
+  },
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G513",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logitech G513",
+        "pagina": 1,
+        "pid": "046d:c33c",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

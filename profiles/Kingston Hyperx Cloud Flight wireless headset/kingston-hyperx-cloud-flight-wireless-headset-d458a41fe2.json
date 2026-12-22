@@ -1,0 +1,27 @@
+{
+  "id": "kingston-hyperx-cloud-flight-wireless-headset-d458a41fe2",
+  "imagem": null,
+  "marca": "Kingston",
+  "minimo": "0.0.0",
+  "modelo": "Hyperx Cloud Flight wireless headset",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "0951:16c4",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

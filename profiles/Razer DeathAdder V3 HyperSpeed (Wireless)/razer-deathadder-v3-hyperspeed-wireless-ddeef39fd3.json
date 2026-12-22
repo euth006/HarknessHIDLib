@@ -1,0 +1,32 @@
+{
+  "id": "razer-deathadder-v3-hyperspeed-wireless-ddeef39fd3",
+  "imagem": null,
+  "marca": "Razer",
+  "minimo": "0.0.0",
+  "modelo": "DeathAdder V3 HyperSpeed (Wireless)",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "1532:00c5",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

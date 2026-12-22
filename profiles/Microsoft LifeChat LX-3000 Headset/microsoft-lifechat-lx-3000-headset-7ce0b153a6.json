@@ -1,0 +1,27 @@
+{
+  "id": "microsoft-lifechat-lx-3000-headset-7ce0b153a6",
+  "imagem": null,
+  "marca": "Microsoft",
+  "minimo": "0.0.0",
+  "modelo": "LifeChat LX-3000 Headset",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "045e:070f",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "kbdfans-odinmini-12550d7358",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/odinmini/odinmini.json",
+    "sha256": "6c3a6079fd5710aa4220ebcd188af410ad1e4e418894464bd5be343cbe1458b4"
+  },
+  "marca": "KBDfans",
+  "minimo": "0.0.0",
+  "modelo": "odinmini",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "4b42:6073",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

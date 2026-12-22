@@ -1,0 +1,32 @@
+{
+  "id": "redragon-mouse-compx-usb-compartilhado-11f2a37f1a",
+  "imagem": null,
+  "marca": "Redragon",
+  "minimo": "0.0.0",
+  "modelo": "Mouse Compx (USB compartilhado)",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "experimental",
+        "nome": null,
+        "pagina": null,
+        "pid": "3554:f55e",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

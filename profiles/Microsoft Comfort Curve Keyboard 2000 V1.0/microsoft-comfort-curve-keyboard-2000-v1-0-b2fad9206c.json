@@ -1,0 +1,30 @@
+{
+  "id": "microsoft-comfort-curve-keyboard-2000-v1-0-b2fad9206c",
+  "imagem": null,
+  "marca": "Microsoft",
+  "minimo": "0.0.0",
+  "modelo": "Comfort Curve Keyboard 2000 V1.0",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Comfort Curve Keyboard 2000 V1.0",
+        "pagina": 1,
+        "pid": "045e:00dd",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

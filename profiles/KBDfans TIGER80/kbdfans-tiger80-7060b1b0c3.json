@@ -1,0 +1,34 @@
+{
+  "id": "kbdfans-tiger80-7060b1b0c3",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/tiger80/tiger80.json",
+    "sha256": "53e366d5d24a129e017ef2ae12356cbb38f8e0ccc028c4aabf716f4f8c6474ad"
+  },
+  "marca": "KBDfans",
+  "minimo": "0.0.0",
+  "modelo": "TIGER80",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "4b42:0011",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "keychron-v8-iso-d45b70a457",
+  "imagem": null,
+  "marca": "Keychron",
+  "minimo": "0.0.0",
+  "modelo": "V8 ISO",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3434:0382",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

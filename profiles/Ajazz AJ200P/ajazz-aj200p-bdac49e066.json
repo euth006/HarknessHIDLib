@@ -1,0 +1,32 @@
+{
+  "id": "ajazz-aj200p-bdac49e066",
+  "imagem": null,
+  "marca": "Ajazz",
+  "minimo": "0.0.0",
+  "modelo": "AJ200P",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": "familias",
+      "identificacao": {
+        "conexao": "sem_fio",
+        "nivel": "experimental",
+        "nome": "AJ200P",
+        "pagina": 1,
+        "pid": "363c:ed1c",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "logitech-g9-6f6a910e9c",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g9.svg",
+    "sha256": "acd9ff6876ab08c7d94ba944410a845dc32ad692a4ddae62f64c029b7732d915"
+  },
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G9",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logitech G9",
+        "pagina": 1,
+        "pid": "046d:c048",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "asus-rog-gladius-ii-origin-pnk-ltd-b711690dc6",
+  "imagem": null,
+  "marca": "ASUS",
+  "minimo": "0.0.0",
+  "modelo": "ROG Gladius II Origin PNK LTD",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "ASUS ROG Gladius II Origin PNK LTD",
+        "pagina": 1,
+        "pid": "0b05:18cd",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

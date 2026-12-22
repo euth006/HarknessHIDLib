@@ -1,0 +1,34 @@
+{
+  "id": "drop-sense75-4ecb63c636",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/drop/sense75/sense75.json",
+    "sha256": "54b1b18e83c4a19e852138b5c60245288cd27dc3faac02e69239627633e009a0"
+  },
+  "marca": "Drop",
+  "minimo": "0.0.0",
+  "modelo": "SENSE75",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "359b:0001",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

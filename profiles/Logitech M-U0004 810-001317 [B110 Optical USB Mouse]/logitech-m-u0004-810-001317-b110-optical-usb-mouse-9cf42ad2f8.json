@@ -1,0 +1,32 @@
+{
+  "id": "logitech-m-u0004-810-001317-b110-optical-usb-mouse-9cf42ad2f8",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "M-U0004 810-001317 [B110 Optical USB Mouse]",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "M-U0004 810-001317 [B110 Optical USB Mouse]",
+        "pagina": 1,
+        "pid": "046d:c05b",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

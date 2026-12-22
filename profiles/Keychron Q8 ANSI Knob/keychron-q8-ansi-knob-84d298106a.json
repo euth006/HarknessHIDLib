@@ -1,0 +1,30 @@
+{
+  "id": "keychron-q8-ansi-knob-84d298106a",
+  "imagem": null,
+  "marca": "Keychron",
+  "minimo": "0.0.0",
+  "modelo": "Q8 ANSI Knob",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3434:0181",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

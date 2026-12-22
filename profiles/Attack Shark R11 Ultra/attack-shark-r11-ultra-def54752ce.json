@@ -1,0 +1,53 @@
+{
+  "id": "attack-shark-r11-ultra-def54752ce",
+  "imagem": null,
+  "marca": "Attack Shark",
+  "minimo": "0.0.0",
+  "modelo": "R11 Ultra",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": "familias",
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "experimental",
+        "nome": "R11 Ultra",
+        "pagina": 1,
+        "pid": "3554:fb43",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    },
+    {
+      "adaptador": "familias",
+      "identificacao": {
+        "conexao": "sem_fio",
+        "nivel": "experimental",
+        "nome": "R11 Ultra",
+        "pagina": 1,
+        "pid": "3554:fb44",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

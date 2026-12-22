@@ -1,0 +1,32 @@
+{
+  "id": "apple-bluetooth-hid-mouse-7a6a722c82",
+  "imagem": null,
+  "marca": "Apple",
+  "minimo": "0.0.0",
+  "modelo": "Bluetooth HID Mouse",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Bluetooth HID Mouse",
+        "pagina": 1,
+        "pid": "05ac:820b",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

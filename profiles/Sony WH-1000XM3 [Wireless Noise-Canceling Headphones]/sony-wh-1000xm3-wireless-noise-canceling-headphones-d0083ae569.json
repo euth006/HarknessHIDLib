@@ -1,0 +1,27 @@
+{
+  "id": "sony-wh-1000xm3-wireless-noise-canceling-headphones-d0083ae569",
+  "imagem": null,
+  "marca": "Sony",
+  "minimo": "0.0.0",
+  "modelo": "WH-1000XM3 [Wireless Noise-Canceling Headphones]",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "054c:0cd3",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

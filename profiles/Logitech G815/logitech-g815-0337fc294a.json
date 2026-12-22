@@ -1,0 +1,34 @@
+{
+  "id": "logitech-g815-0337fc294a",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g815.svg",
+    "sha256": "67f413d04c4115e3017bbfd73933dbb4825186ca4d4c86aeba848ee823058a32"
+  },
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G815",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logitech G815",
+        "pagina": 1,
+        "pid": "046d:c33f",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

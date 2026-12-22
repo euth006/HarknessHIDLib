@@ -1,0 +1,34 @@
+{
+  "id": "keychron-k3-pro-ansi-rgb-c6656e1d9f",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k3_pro/ansi_rgb.json",
+    "sha256": "2c668ec12c9de94bcb1c7420331818be2e32f356ef678d06fb74562d57d015a8"
+  },
+  "marca": "Keychron",
+  "minimo": "0.0.0",
+  "modelo": "K3 Pro ANSI RGB",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3434:0230",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

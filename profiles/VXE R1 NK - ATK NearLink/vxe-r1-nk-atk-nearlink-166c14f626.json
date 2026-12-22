@@ -1,0 +1,32 @@
+{
+  "id": "vxe-r1-nk-atk-nearlink-166c14f626",
+  "imagem": null,
+  "marca": "VXE",
+  "minimo": "0.0.0",
+  "modelo": "R1 NK / ATK NearLink",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "sem_fio",
+        "nivel": "experimental",
+        "nome": null,
+        "pagina": null,
+        "pid": "373b:1216",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

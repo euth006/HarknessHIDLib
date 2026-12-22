@@ -1,0 +1,27 @@
+{
+  "id": "sony-dualshock-4-cuh-zct2x-50c46991c1",
+  "imagem": null,
+  "marca": "Sony",
+  "minimo": "0.0.0",
+  "modelo": "DualShock 4 [CUH-ZCT2x]",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "054c:09cc",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "dell-kb216-wired-keyboard-04a746ed93",
+  "imagem": null,
+  "marca": "Dell",
+  "minimo": "0.0.0",
+  "modelo": "KB216 Wired Keyboard",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "KB216 Wired Keyboard",
+        "pagina": 1,
+        "pid": "413c:2113",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

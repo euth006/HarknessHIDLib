@@ -1,0 +1,32 @@
+{
+  "id": "asus-rog-keris-b0665447f5",
+  "imagem": null,
+  "marca": "ASUS",
+  "minimo": "0.0.0",
+  "modelo": "ROG Keris",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "ASUS ROG Keris",
+        "pagina": 1,
+        "pid": "0b05:195c",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

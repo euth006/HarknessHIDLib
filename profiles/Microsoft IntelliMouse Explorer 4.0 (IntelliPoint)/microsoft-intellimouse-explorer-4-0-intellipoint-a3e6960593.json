@@ -1,0 +1,32 @@
+{
+  "id": "microsoft-intellimouse-explorer-4-0-intellipoint-a3e6960593",
+  "imagem": null,
+  "marca": "Microsoft",
+  "minimo": "0.0.0",
+  "modelo": "IntelliMouse Explorer 4.0 (IntelliPoint)",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "IntelliMouse Explorer 4.0 (IntelliPoint)",
+        "pagina": 1,
+        "pid": "045e:0095",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

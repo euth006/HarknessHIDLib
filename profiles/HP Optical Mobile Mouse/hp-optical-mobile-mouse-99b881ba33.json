@@ -1,0 +1,32 @@
+{
+  "id": "hp-optical-mobile-mouse-99b881ba33",
+  "imagem": null,
+  "marca": "HP",
+  "minimo": "0.0.0",
+  "modelo": "Optical Mobile Mouse",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Optical Mobile Mouse",
+        "pagina": 1,
+        "pid": "03f0:8607",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

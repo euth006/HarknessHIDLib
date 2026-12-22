@@ -1,0 +1,30 @@
+{
+  "id": "logitech-logicool-hid-compliant-keyboard-106-key-cd7c5fdb01",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "Logicool HID-Compliant Keyboard (106 key)",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logicool HID-Compliant Keyboard (106 key)",
+        "pagina": 1,
+        "pid": "046d:c30f",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "keychron-q1v2-iso-knob-ebf17d099b",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_stm32l432_encoder.json",
+    "sha256": "e7839fe8793f5bfef0ca8b9da4ca5b24ce6b041c8df6f931a4249f99ebe9063e"
+  },
+  "marca": "Keychron",
+  "minimo": "0.0.0",
+  "modelo": "Q1V2 ISO Knob",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3434:0109",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -7,7 +7,8 @@ aplicativo.
 ## Conteúdo
 
 - `index.json`: índice e hashes dos perfis (schema 2).
-- `profiles/`: 950 perfis com 1.094 identificadores USB de 39 fabricantes.
+- `profiles/`: 950 perfis com 1.094 identificadores USB de 39 fabricantes, em
+  uma pasta com o nome de cada modelo.
 - `images/`: 94 imagens PNG.
 - `third_party/image_sources/`: SVGs correspondentes às imagens distribuídas.
 - `ATTRIBUTION.json`: origem de cada identificador e mapeamento imagem/fonte.
@@ -16,6 +17,21 @@ aplicativo.
 Dos 1.094 identificadores, 450 têm seletores de correspondência automática;
 os outros 644 são apenas para consulta. Registros sem nome de produto não
 participam da seleção automática.
+
+## Como encontrar um modelo
+
+Abra `profiles/` e procure pela marca e pelo modelo, ou aperte `T` na página do
+repositório e digite o nome. O arquivo dentro da pasta mantém o identificador
+usado pelo Harkness:
+
+```text
+profiles/
+  Redragon M719RGB-PRO/
+    redragon-m719rgb-pro-56f9298256.json
+```
+
+A barra de nomes como `M585/M590` vira hífen na pasta. Modelos com o mesmo nome
+ficam na mesma pasta. O campo `pasta` do `index.json` indica onde está cada perfil.
 
 ## Compatibilidade
 

@@ -1,0 +1,27 @@
+{
+  "id": "atk-neptune-n9-v2-ultra-c86aed30b5",
+  "imagem": null,
+  "marca": "ATK",
+  "minimo": "0.0.0",
+  "modelo": "Neptune N9 V2 Ultra",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "373b:12d6",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

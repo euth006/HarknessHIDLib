@@ -1,0 +1,32 @@
+{
+  "id": "lenovo-precision-wireless-mouse-0b64955d82",
+  "imagem": null,
+  "marca": "Lenovo",
+  "minimo": "0.0.0",
+  "modelo": "Precision Wireless Mouse",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Precision Wireless Mouse",
+        "pagina": 1,
+        "pid": "17ef:604b",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

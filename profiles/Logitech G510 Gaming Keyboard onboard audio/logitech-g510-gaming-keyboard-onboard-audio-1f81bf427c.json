@@ -1,0 +1,30 @@
+{
+  "id": "logitech-g510-gaming-keyboard-onboard-audio-1f81bf427c",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G510 Gaming Keyboard onboard audio",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "G510 Gaming Keyboard onboard audio",
+        "pagina": 1,
+        "pid": "046d:c22e",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

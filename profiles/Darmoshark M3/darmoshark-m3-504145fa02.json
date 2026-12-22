@@ -1,0 +1,32 @@
+{
+  "id": "darmoshark-m3-504145fa02",
+  "imagem": null,
+  "marca": "Darmoshark",
+  "minimo": "0.0.0",
+  "modelo": "M3",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": "familias",
+      "identificacao": {
+        "conexao": "sem_fio",
+        "nivel": "experimental",
+        "nome": "M3",
+        "pagina": 1,
+        "pid": "248a:ff30",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

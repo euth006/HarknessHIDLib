@@ -1,0 +1,53 @@
+{
+  "id": "asus-tuf-gaming-mini-wl-mouse-miku-f210112186",
+  "imagem": null,
+  "marca": "ASUS",
+  "minimo": "0.0.0",
+  "modelo": "TUF GAMING MINI WL MOUSE MIKU",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "ASUS TUF GAMING MINI WL MOUSE MIKU",
+        "pagina": 1,
+        "pid": "0b05:1c56",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    },
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "ASUS TUF GAMING MINI WL MOUSE MIKU",
+        "pagina": 1,
+        "pid": "0b05:1c57",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "hp-hid-compliant-mouse-1968528bbf",
+  "imagem": null,
+  "marca": "HP",
+  "minimo": "0.0.0",
+  "modelo": "HID-compliant mouse",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "HID-compliant mouse",
+        "pagina": 1,
+        "pid": "03f0:1198",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

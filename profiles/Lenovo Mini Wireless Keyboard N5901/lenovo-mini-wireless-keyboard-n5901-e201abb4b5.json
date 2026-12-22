@@ -1,0 +1,30 @@
+{
+  "id": "lenovo-mini-wireless-keyboard-n5901-e201abb4b5",
+  "imagem": null,
+  "marca": "Lenovo",
+  "minimo": "0.0.0",
+  "modelo": "Mini Wireless Keyboard N5901",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Mini Wireless Keyboard N5901",
+        "pagina": 1,
+        "pid": "17ef:6014",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "keychron-q5-iso-knob-7bf2749721",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/iso_encoder.json",
+    "sha256": "b7ccbb34badcaf8d9626bca4996aa8c78bf3dfecdd59c9ce52137583385186c5"
+  },
+  "marca": "Keychron",
+  "minimo": "0.0.0",
+  "modelo": "Q5 ISO Knob",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3434:0153",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

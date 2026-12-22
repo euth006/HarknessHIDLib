@@ -1,0 +1,32 @@
+{
+  "id": "logitech-g502-hero-f81584e2bf",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G502 Hero",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": "logitech_hidpp",
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "G502 HERO",
+        "pagina": 65280,
+        "pid": "046d:c08b",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

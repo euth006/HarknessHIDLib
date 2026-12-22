@@ -1,0 +1,34 @@
+{
+  "id": "meletrix-zoom-87-b7458d2346",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom87/zoom87.json",
+    "sha256": "837926f0dccd30fa52c20da987a30302e3c7ab205c45ca0d8653189e669b6920"
+  },
+  "marca": "Meletrix",
+  "minimo": "0.0.0",
+  "modelo": "Zoom 87",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "906f:0007",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

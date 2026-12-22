@@ -1,0 +1,34 @@
+{
+  "id": "kbdfans-baguette66-rgb-139a76b102",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/baguette66/baguette66rgb.json",
+    "sha256": "d98693c1b88785e4c37c23d7aa2061c1cb81b8c0808c252dfc3b2f81003ada10"
+  },
+  "marca": "KBDfans",
+  "minimo": "0.0.0",
+  "modelo": "BAGUETTE66_RGB",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "4b42:0106",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "vxe-dragonfly-r1-6658505f46",
+  "imagem": null,
+  "marca": "VXE",
+  "minimo": "0.0.0",
+  "modelo": "Dragonfly R1",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": "familias",
+      "identificacao": {
+        "conexao": "sem_fio",
+        "nivel": "experimental",
+        "nome": "Dragonfly R1",
+        "pagina": 1,
+        "pid": "3554:f58a",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    },
+    {
+      "adaptador": "familias",
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "experimental",
+        "nome": "Dragonfly R1",
+        "pagina": 1,
+        "pid": "3554:f58c",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

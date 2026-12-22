@@ -1,0 +1,34 @@
+{
+  "id": "keychron-q6-iso-c7e17da84e",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/iso.json",
+    "sha256": "6e26606610035e0e7bb496c902808d1c64fe96c24d948fdf2fa962b9600c1f66"
+  },
+  "marca": "Keychron",
+  "minimo": "0.0.0",
+  "modelo": "Q6 ISO",
+  "revisao": 2,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3434:0162",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}
