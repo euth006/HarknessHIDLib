@@ -45,6 +45,34 @@ Os perfis descrevem capacidades como desconhecidas até confirmação no hardwar
 A validação simulada verifica o formato e os seletores; não comprova
 compatibilidade física com os dispositivos.
 
+## Leituras
+
+Uma variante pode ter `leituras`, que ensina o Harkness a ler um recurso. Hoje
+só existe a bateria, e só no receptor do Redragon M719RGB-PRO (`25a7:fa7e`):
+
+```json
+"bateria": {
+  "protocolo": "compx-receptor",
+  "ligado": { "consulta": 3, "posicao": 0 },
+  "consulta": 4,
+  "nivel": { "posicao": 0, "mascara": 127, "fator": 10 },
+  "carregando": [
+    { "posicao": 0, "mascara": 128 },
+    { "posicao": 1, "mascara": 255 }
+  ]
+}
+```
+
+- `ligado`: consulta que diz se o dispositivo está acordado. Zero é desligado.
+- `nivel`: o byte da resposta, a máscara e o fator que resultam em 0 a 100%.
+- `carregando`: qualquer valor diferente de zero indica carga.
+- `posicao`: conta a partir do primeiro byte de dados da resposta.
+
+A ficha não contém pacotes prontos nem comandos de gravação. O Harkness aceita
+somente protocolos e consultas de uma lista fechada, monta cada pacote e recusa
+a ficha inteira se algo estiver fora do formato. Inclua uma leitura apenas
+depois de conferi-la no aparelho.
+
 ## Licenças e atribuição
 
 As entradas e imagens derivadas mantêm as licenças das respectivas fontes.

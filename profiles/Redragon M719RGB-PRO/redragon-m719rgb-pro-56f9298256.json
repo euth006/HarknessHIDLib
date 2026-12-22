@@ -4,7 +4,7 @@
   "marca": "Redragon",
   "minimo": "0.0.0",
   "modelo": "M719RGB-PRO",
-  "revisao": 3,
+  "revisao": 4,
   "schema": 2,
   "variantes": [
     {
@@ -18,8 +18,33 @@
         "uso": 2
       },
       "imagem": null,
+      "leituras": {
+        "bateria": {
+          "carregando": [
+            {
+              "mascara": 128,
+              "posicao": 0
+            },
+            {
+              "mascara": 255,
+              "posicao": 1
+            }
+          ],
+          "consulta": 4,
+          "ligado": {
+            "consulta": 3,
+            "posicao": 0
+          },
+          "nivel": {
+            "fator": 10,
+            "mascara": 127,
+            "posicao": 0
+          },
+          "protocolo": "compx-receptor"
+        }
+      },
       "recursos": {
-        "bateria": "desconhecida",
+        "bateria": "suportada",
         "botoes": "desconhecida",
         "dpi": "desconhecida",
         "firmware": "desconhecida",
