@@ -4,11 +4,16 @@
     "sem_fio"
   ],
   "id": "redragon-m719rgb-pro-56f9298256",
-  "imagem": null,
+  "imagem": {
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-redragon-m719rgb-pro.svg",
+    "sha256": "2a3ffbaafc82bbcb4d55155a217b2c72ac2e36872a353f21077a6d55087e6d3c"
+  },
   "marca": "Redragon",
   "minimo": "0.0.0",
   "modelo": "M719RGB-PRO",
-  "revisao": 6,
+  "revisao": 7,
   "schema": 2,
   "variantes": [
     {

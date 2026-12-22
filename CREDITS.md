@@ -31,7 +31,7 @@ Cada PNG é uma versão reduzida de um arquivo mantido em `third_party/image_sou
 - **ckb-next** (GPL versão 2): contornos de mouses Corsair e desenhos de teclados
   gerados a partir da posição das teclas em `src/gui/keymap.cpp`.
 - **VIA keyboards** (GPL versão 3): desenhos gerados a partir do layout de cada teclado.
-- **Harkness** (CC BY 4.0): 73 desenhos 2D feitos do zero para 83 modelos, em
+- **Harkness** (CC BY 4.0): 75 desenhos 2D feitos do zero para 85 modelos, em
   `third_party/image_sources/harkness/`. Não contêm fotos nem logotipos.
 
 Este inventário é atribuição por origem, não uma licença abrangente para o

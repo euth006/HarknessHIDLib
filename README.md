@@ -9,7 +9,7 @@ aplicativo.
 - `index.json`: índice e hashes dos perfis (schema 2).
 - `profiles/`: 950 perfis com 1.094 identificadores USB de 39 fabricantes, em
   uma pasta com o nome de cada modelo.
-- `images/`: 229 imagens PNG, usadas por 399 modelos.
+- `images/`: 231 imagens PNG, usadas por 401 modelos.
 - `third_party/image_sources/`: desenhos que deram origem às imagens.
 - `ATTRIBUTION.json`: origem de cada identificador e mapeamento imagem/fonte.
 - `CREDITS.md` e `LICENSES/upstream/`: créditos e textos de licença das fontes.
@@ -62,7 +62,7 @@ Ela descreve o produto e não foi conferida em cada aparelho.
 ## Imagens
 
 As imagens servem para reconhecer o modelo. São desenhos 2D, nunca fotos, e só entram
-com licença que permite publicar, por isso 551 modelos ainda não têm imagem. Modelos da mesma
+com licença que permite publicar, por isso 549 modelos ainda não têm imagem. Modelos da mesma
 linha podem usar o mesmo desenho, como na fonte original. Os desenhos de teclado
 mostram a disposição das teclas, não a cor do produto.
 

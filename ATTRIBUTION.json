@@ -459,6 +459,19 @@
     },
     {
       "derived_pngs": [
+        "images/ea19b5ab5a467d2781f63b9585cc79a6276d73b889233337763cacbef1e0c5cd.png"
+      ],
+      "file": "harkness-atk-n9-pro.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "766348c79cf39b718799dbf0c0ab9439409736c027efb9f890361760d5ad4e51",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-atk-n9-pro.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
         "images/2e85028736f9dd51bf2c5d727a34fb80786f4b15cef3fca4c107656d03361b49.png"
       ],
       "file": "harkness-dell-l100.svg",
@@ -1195,6 +1208,19 @@
       "source_sha256": "bcad25ba01c77f3ba0839ee423cd7e66dd18d7d8873c68ad2757216037b44c13",
       "upstream": [
         "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-ornata-chroma.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/2a3ffbaafc82bbcb4d55155a217b2c72ac2e36872a353f21077a6d55087e6d3c.png"
+      ],
+      "file": "harkness-redragon-m719rgb-pro.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "b91278636ade78bb5796bd36bb32e3fad9b1fce4a1b81d61f25eea3d939688a9",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-redragon-m719rgb-pro.svg"
       ],
       "author": "Harkness"
     },

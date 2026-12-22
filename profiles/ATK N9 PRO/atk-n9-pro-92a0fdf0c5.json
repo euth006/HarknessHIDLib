@@ -5,11 +5,16 @@
     "bluetooth"
   ],
   "id": "atk-n9-pro-92a0fdf0c5",
-  "imagem": null,
+  "imagem": {
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-atk-n9-pro.svg",
+    "sha256": "ea19b5ab5a467d2781f63b9585cc79a6276d73b889233337763cacbef1e0c5cd"
+  },
   "marca": "ATK",
   "minimo": "0.0.0",
   "modelo": "N9 PRO",
-  "revisao": 6,
+  "revisao": 7,
   "schema": 2,
   "variantes": [
     {
