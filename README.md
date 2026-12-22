@@ -14,8 +14,8 @@ aplicativo.
 - `ATTRIBUTION.json`: origem de cada identificador e mapeamento imagem/fonte.
 - `CREDITS.md` e `LICENSES/upstream/`: créditos e textos de licença das fontes.
 
-Dos 1.094 identificadores, 450 têm seletores de correspondência automática;
-os outros 644 são apenas para consulta. Registros sem nome de produto não
+Dos 1.094 identificadores, 451 têm seletores de correspondência automática;
+os outros 643 são apenas para consulta. Registros sem nome de produto não
 participam da seleção automática.
 
 ## Como encontrar um modelo

@@ -4,7 +4,7 @@
   "marca": "Redragon",
   "minimo": "0.0.0",
   "modelo": "M719RGB-PRO",
-  "revisao": 2,
+  "revisao": 3,
   "schema": 2,
   "variantes": [
     {
@@ -12,8 +12,8 @@
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",
-        "nome": "M719RGB-PRO",
-        "pagina": 1,
+        "nome": "2.4G Wireless Receiver",
+        "pagina": 65284,
         "pid": "25a7:fa7e",
         "uso": 2
       },

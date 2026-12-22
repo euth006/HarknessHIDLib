@@ -4,18 +4,18 @@
   "marca": "ATK",
   "minimo": "0.0.0",
   "modelo": "N9 PRO",
-  "revisao": 2,
+  "revisao": 3,
   "schema": 2,
   "variantes": [
     {
-      "adaptador": null,
+      "adaptador": "atk",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "experimental",
-        "nome": null,
-        "pagina": null,
+        "nome": "ATK N9 PRO",
+        "pagina": 12,
         "pid": "373b:11ca",
-        "uso": null
+        "uso": 1
       },
       "imagem": null,
       "recursos": {
