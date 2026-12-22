@@ -1,0 +1,30 @@
+{
+  "id": "razer-huntsman-v3-pro-tkl-4e8a6d8386",
+  "imagem": null,
+  "marca": "Razer",
+  "minimo": "0.0.0",
+  "modelo": "Huntsman V3 Pro TKL",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "1532:02a7",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

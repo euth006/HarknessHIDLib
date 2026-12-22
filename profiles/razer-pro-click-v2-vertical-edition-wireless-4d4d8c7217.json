@@ -1,0 +1,32 @@
+{
+  "id": "razer-pro-click-v2-vertical-edition-wireless-4d4d8c7217",
+  "imagem": null,
+  "marca": "Razer",
+  "minimo": "0.0.0",
+  "modelo": "Pro Click V2 Vertical Edition (Wireless)",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "1532:00c8",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "logitech-f710-gamepad-directinput-mode-7a406ce2b2",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "F710 Gamepad [DirectInput Mode]",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "046d:c219",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

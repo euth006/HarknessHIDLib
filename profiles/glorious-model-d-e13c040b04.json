@@ -1,0 +1,36 @@
+{
+  "id": "glorious-model-d-e13c040b04",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/glorious-model-d.svg",
+    "sha256": "b0fb292f9bea801dca71fe415e7076b542a3c52f3ebebf1863a90dc7402a3f62"
+  },
+  "marca": "Glorious",
+  "minimo": "0.0.0",
+  "modelo": "Model D",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Glorious Model D",
+        "pagina": 1,
+        "pid": "258a:0033",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

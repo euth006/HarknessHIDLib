@@ -1,0 +1,34 @@
+{
+  "id": "mode-sixtyfive-m65s-5872675120",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m65s/m65s.json",
+    "sha256": "82e478bb9ac2176f87085f9821b8208094a768ca8c6834c2883cfb96bf457f61"
+  },
+  "marca": "Mode",
+  "minimo": "0.0.0",
+  "modelo": "SixtyFive M65S",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "00de:6583",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

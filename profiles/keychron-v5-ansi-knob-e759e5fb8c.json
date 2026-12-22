@@ -1,0 +1,34 @@
+{
+  "id": "keychron-v5-ansi-knob-e759e5fb8c",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/ansi_encoder.json",
+    "sha256": "6240c75e07058e42257b722fe28ffb111570c63f3b213c86e02e21f7af8532f6"
+  },
+  "marca": "Keychron",
+  "minimo": "0.0.0",
+  "modelo": "V5 ANSI Knob",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3434:0351",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

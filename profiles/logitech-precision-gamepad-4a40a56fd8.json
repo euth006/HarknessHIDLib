@@ -1,0 +1,27 @@
+{
+  "id": "logitech-precision-gamepad-4a40a56fd8",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "Precision Gamepad",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "046d:c21a",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "steelseries-kinzu-v2-8917c5319e",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-kinzu-v2.svg",
+    "sha256": "4a247e45ee8058cc128b92ddcbb2285f55eeb6e07a9ea5f156c4dd5864f7669f"
+  },
+  "marca": "SteelSeries",
+  "minimo": "0.0.0",
+  "modelo": "Kinzu V2",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "SteelSeries Kinzu V2",
+        "pagina": 1,
+        "pid": "1038:1378",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

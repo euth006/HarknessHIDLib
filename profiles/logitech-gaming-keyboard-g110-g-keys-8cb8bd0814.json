@@ -1,0 +1,30 @@
+{
+  "id": "logitech-gaming-keyboard-g110-g-keys-8cb8bd0814",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "Gaming Keyboard G110 G-keys",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Gaming Keyboard G110 G-keys",
+        "pagina": 1,
+        "pid": "046d:c22b",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

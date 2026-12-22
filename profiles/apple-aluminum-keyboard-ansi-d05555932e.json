@@ -1,0 +1,30 @@
+{
+  "id": "apple-aluminum-keyboard-ansi-d05555932e",
+  "imagem": null,
+  "marca": "Apple",
+  "minimo": "0.0.0",
+  "modelo": "Aluminum Keyboard (ANSI)",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Aluminum Keyboard (ANSI)",
+        "pagina": 1,
+        "pid": "05ac:0220",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

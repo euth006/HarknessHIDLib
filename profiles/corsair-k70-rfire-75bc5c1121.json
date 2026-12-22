@@ -1,0 +1,30 @@
+{
+  "id": "corsair-k70-rfire-75bc5c1121",
+  "imagem": null,
+  "marca": "Corsair",
+  "minimo": "0.0.0",
+  "modelo": "K70 RFIRE",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "1b1c:1b38",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

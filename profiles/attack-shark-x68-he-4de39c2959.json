@@ -1,0 +1,30 @@
+{
+  "id": "attack-shark-x68-he-4de39c2959",
+  "imagem": null,
+  "marca": "Attack Shark",
+  "minimo": "0.0.0",
+  "modelo": "X68 HE",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": "x68",
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "experimental",
+        "nome": "ATTACK SHARK X68 HE",
+        "pagina": 1,
+        "pid": "3151:502d",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

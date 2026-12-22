@@ -1,0 +1,32 @@
+{
+  "id": "hp-x1200-optical-mouse-b7b7b1dc12",
+  "imagem": null,
+  "marca": "HP",
+  "minimo": "0.0.0",
+  "modelo": "X1200 Optical Mouse",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "X1200 Optical Mouse",
+        "pagina": 1,
+        "pid": "03f0:0641",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

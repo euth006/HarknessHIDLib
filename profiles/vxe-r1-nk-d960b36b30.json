@@ -1,0 +1,32 @@
+{
+  "id": "vxe-r1-nk-d960b36b30",
+  "imagem": null,
+  "marca": "VXE",
+  "minimo": "0.0.0",
+  "modelo": "R1 NK",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": "familias",
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "experimental",
+        "nome": "R1 NK",
+        "pagina": 1,
+        "pid": "373b:124c",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

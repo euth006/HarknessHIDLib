@@ -1,0 +1,36 @@
+{
+  "id": "logitech-g700-f6f9b28576",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g700.svg",
+    "sha256": "8f812e7850c6edb600a3bc75feda908f6bc7f3937ae0459f0344b4694718b768"
+  },
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G700",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logitech G700",
+        "pagina": 1,
+        "pid": "046d:c06b",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

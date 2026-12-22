@@ -1,0 +1,57 @@
+{
+  "id": "logitech-g-pro-x-wireless-superlight-3e356a4226",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g-pro-x-wireless-superlight.svg",
+    "sha256": "52215a19225667aef3a0c0b0764c0b8e820ef31d62e94087dcc9d793264da03a"
+  },
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G Pro X Wireless Superlight",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logitech G Pro X Wireless Superlight",
+        "pagina": 1,
+        "pid": "046d:4093",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    },
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logitech G Pro X Wireless Superlight",
+        "pagina": 1,
+        "pid": "046d:c094",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

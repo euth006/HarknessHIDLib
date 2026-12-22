@@ -1,0 +1,32 @@
+{
+  "id": "steelseries-kinzu-v2-pro-edition-42463130e4",
+  "imagem": null,
+  "marca": "SteelSeries",
+  "minimo": "0.0.0",
+  "modelo": "Kinzu V2 Pro Edition",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "SteelSeries Kinzu V2 Pro Edition",
+        "pagina": 1,
+        "pid": "1038:1366",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

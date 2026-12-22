@@ -1,0 +1,30 @@
+{
+  "id": "apple-internal-keyboard-trackpad-macbook-pro-iso-86f421ca5c",
+  "imagem": null,
+  "marca": "Apple",
+  "minimo": "0.0.0",
+  "modelo": "Internal Keyboard/Trackpad (MacBook Pro) (ISO)",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "05ac:022a",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

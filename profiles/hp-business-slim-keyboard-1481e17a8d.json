@@ -1,0 +1,30 @@
+{
+  "id": "hp-business-slim-keyboard-1481e17a8d",
+  "imagem": null,
+  "marca": "HP",
+  "minimo": "0.0.0",
+  "modelo": "Business Slim Keyboard",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Business Slim Keyboard",
+        "pagina": 1,
+        "pid": "03f0:2b4a",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

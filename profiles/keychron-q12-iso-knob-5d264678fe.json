@@ -1,0 +1,34 @@
+{
+  "id": "keychron-q12-iso-knob-5d264678fe",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q12/iso_encoder.json",
+    "sha256": "3e5fc0e040d9663a6af4f86b64a7926d9f25d8417ded2ef8976c9b64faae0409"
+  },
+  "marca": "Keychron",
+  "minimo": "0.0.0",
+  "modelo": "Q12 ISO Knob",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3434:01d3",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

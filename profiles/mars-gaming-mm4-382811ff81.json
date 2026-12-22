@@ -1,0 +1,36 @@
+{
+  "id": "mars-gaming-mm4-382811ff81",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/marsgaming-mm4.svg",
+    "sha256": "3b66789f4dd45935dd791a397fd745dbe7b61b20db4907413a5a55e6115b59aa"
+  },
+  "marca": "Mars Gaming",
+  "minimo": "0.0.0",
+  "modelo": "MM4",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Mars Gaming MM4",
+        "pagina": 1,
+        "pid": "04d9:fa58",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

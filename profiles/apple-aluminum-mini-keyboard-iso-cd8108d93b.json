@@ -1,0 +1,30 @@
+{
+  "id": "apple-aluminum-mini-keyboard-iso-cd8108d93b",
+  "imagem": null,
+  "marca": "Apple",
+  "minimo": "0.0.0",
+  "modelo": "Aluminum Mini Keyboard (ISO)",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Aluminum Mini Keyboard (ISO)",
+        "pagina": 1,
+        "pid": "05ac:021e",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

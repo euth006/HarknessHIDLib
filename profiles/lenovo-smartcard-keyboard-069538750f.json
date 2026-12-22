@@ -1,0 +1,30 @@
+{
+  "id": "lenovo-smartcard-keyboard-069538750f",
+  "imagem": null,
+  "marca": "Lenovo",
+  "minimo": "0.0.0",
+  "modelo": "Smartcard Keyboard",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Smartcard Keyboard",
+        "pagina": 1,
+        "pid": "17ef:6007",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

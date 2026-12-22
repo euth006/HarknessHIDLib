@@ -1,0 +1,36 @@
+{
+  "id": "logitech-g602-3e1edb4d5d",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g602.svg",
+    "sha256": "d113456403a23f982c1bc7eaf0c2aa54f0bb1fc158b8dc0dd5e327ec849397e3"
+  },
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G602",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logitech G602",
+        "pagina": 1,
+        "pid": "046d:402c",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

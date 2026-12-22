@@ -1,0 +1,27 @@
+{
+  "id": "8bitdo-f30-gamepad-fe240c6f65",
+  "imagem": null,
+  "marca": "8BitDo",
+  "minimo": "0.0.0",
+  "modelo": "F30 gamepad",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "2dc8:ab11",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

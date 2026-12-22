@@ -1,0 +1,30 @@
+{
+  "id": "logitech-y-bf37-internet-navigator-keyboard-4afbf3f598",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "Y-BF37 [Internet Navigator Keyboard]",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Y-BF37 [Internet Navigator Keyboard]",
+        "pagina": 1,
+        "pid": "046d:c309",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "dell-sk-8125-keyboard-5908de8243",
+  "imagem": null,
+  "marca": "Dell",
+  "minimo": "0.0.0",
+  "modelo": "SK-8125 Keyboard",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "SK-8125 Keyboard",
+        "pagina": 1,
+        "pid": "413c:2002",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

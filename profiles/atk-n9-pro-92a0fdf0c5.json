@@ -1,0 +1,43 @@
+{
+  "id": "atk-n9-pro-92a0fdf0c5",
+  "imagem": null,
+  "marca": "ATK",
+  "minimo": "0.0.0",
+  "modelo": "N9 PRO",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "experimental",
+        "nome": null,
+        "pagina": null,
+        "pid": "373b:11ca",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    },
+    {
+      "adaptador": "atk",
+      "identificacao": {
+        "conexao": "sem_fio",
+        "nivel": "experimental",
+        "nome": "ATK N9 PRO Dongle",
+        "pagina": 65282,
+        "pid": "373b:11cb",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

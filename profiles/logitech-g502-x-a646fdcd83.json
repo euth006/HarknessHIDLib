@@ -1,0 +1,36 @@
+{
+  "id": "logitech-g502-x-a646fdcd83",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g502-x.svg",
+    "sha256": "78817a912e4f349ffaf83a2ebbfd39eeb3a524edc4290570c5066a51e77f64e8"
+  },
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G502 X",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logitech G502 X",
+        "pagina": 1,
+        "pid": "046d:c099",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

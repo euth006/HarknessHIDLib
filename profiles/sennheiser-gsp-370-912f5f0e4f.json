@@ -1,0 +1,27 @@
+{
+  "id": "sennheiser-gsp-370-912f5f0e4f",
+  "imagem": null,
+  "marca": "Sennheiser",
+  "minimo": "0.0.0",
+  "modelo": "GSP 370",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "1395:009a",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}
