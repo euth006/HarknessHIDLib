@@ -1,0 +1,30 @@
+{
+  "id": "microsoft-ehome-remote-control-keyboard-keys-f147c513af",
+  "imagem": null,
+  "marca": "Microsoft",
+  "minimo": "0.0.0",
+  "modelo": "eHome Remote Control Keyboard keys",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "eHome Remote Control Keyboard keys",
+        "pagina": 1,
+        "pid": "045e:006d",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

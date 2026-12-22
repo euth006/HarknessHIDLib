@@ -1,0 +1,30 @@
+{
+  "id": "logitech-g631-keyboard-835a124a1e",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G631 Keyboard",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "G631 Keyboard",
+        "pagina": 1,
+        "pid": "046d:c53d",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

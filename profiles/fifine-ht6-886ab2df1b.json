@@ -1,0 +1,27 @@
+{
+  "id": "fifine-ht6-886ab2df1b",
+  "imagem": null,
+  "marca": "FIFINE",
+  "minimo": "0.0.0",
+  "modelo": "HT6",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": "headsets",
+      "identificacao": {
+        "conexao": "sem_fio",
+        "nivel": "experimental",
+        "nome": "HT6",
+        "pagina": 65424,
+        "pid": "3142:00c3",
+        "uso": 1
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

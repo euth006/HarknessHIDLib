@@ -1,0 +1,30 @@
+{
+  "id": "corsair-k70-core-rgb-3-19595d1886",
+  "imagem": null,
+  "marca": "Corsair",
+  "minimo": "0.0.0",
+  "modelo": "K70 CORE RGB 3",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "1b1c:1bfd",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

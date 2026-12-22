@@ -1,0 +1,30 @@
+{
+  "id": "razer-blade-16-2025-42e7ce4b1b",
+  "imagem": null,
+  "marca": "Razer",
+  "minimo": "0.0.0",
+  "modelo": "Blade 16 (2025)",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "1532:02c6",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

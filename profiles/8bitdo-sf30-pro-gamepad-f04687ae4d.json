@@ -1,0 +1,27 @@
+{
+  "id": "8bitdo-sf30-pro-gamepad-f04687ae4d",
+  "imagem": null,
+  "marca": "8BitDo",
+  "minimo": "0.0.0",
+  "modelo": "SF30 Pro gamepad",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "2dc8:6000",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

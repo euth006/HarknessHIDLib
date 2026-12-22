@@ -1,0 +1,32 @@
+{
+  "id": "microsoft-wheel-mouse-optical-845e05b075",
+  "imagem": null,
+  "marca": "Microsoft",
+  "minimo": "0.0.0",
+  "modelo": "Wheel Mouse Optical",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Wheel Mouse Optical",
+        "pagina": 1,
+        "pid": "045e:0040",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

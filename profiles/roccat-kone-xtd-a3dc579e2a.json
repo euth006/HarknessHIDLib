@@ -1,0 +1,36 @@
+{
+  "id": "roccat-kone-xtd-a3dc579e2a",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/roccat-kone-xtd.svg",
+    "sha256": "0c7500e280dcffbcea78ed83fe614ae87d53dede2669128e8963235ce2eef380"
+  },
+  "marca": "Roccat",
+  "minimo": "0.0.0",
+  "modelo": "Kone XTD",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Roccat Kone XTD",
+        "pagina": 1,
+        "pid": "1e7d:2e22",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

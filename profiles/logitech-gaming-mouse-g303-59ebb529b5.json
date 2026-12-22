@@ -1,0 +1,36 @@
+{
+  "id": "logitech-gaming-mouse-g303-59ebb529b5",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g303.svg",
+    "sha256": "a50a07ad46377329796638c6a2f0f931d40cd1e4d2e4833d02d38474c155415d"
+  },
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "Gaming Mouse G303",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logitech Gaming Mouse G303",
+        "pagina": 1,
+        "pid": "046d:c080",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

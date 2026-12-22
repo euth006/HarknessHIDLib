@@ -1,0 +1,32 @@
+{
+  "id": "glorious-model-o-eternal-b792f2cc07",
+  "imagem": null,
+  "marca": "Glorious",
+  "minimo": "0.0.0",
+  "modelo": "Model O Eternal",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Glorious Model O Eternal",
+        "pagina": 1,
+        "pid": "3794:a000",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

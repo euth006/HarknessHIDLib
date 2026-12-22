@@ -1,0 +1,30 @@
+{
+  "id": "keychron-v10-ansi-knob-a4f3b8688d",
+  "imagem": null,
+  "marca": "Keychron",
+  "minimo": "0.0.0",
+  "modelo": "V10 ANSI Knob",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3434:03a1",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

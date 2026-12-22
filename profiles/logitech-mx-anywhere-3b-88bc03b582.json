@@ -1,0 +1,32 @@
+{
+  "id": "logitech-mx-anywhere-3b-88bc03b582",
+  "imagem": null,
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "MX Anywhere 3B",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "bluetooth",
+        "nivel": "generica",
+        "nome": "Logitech MX Anywhere 3B",
+        "pagina": 1,
+        "pid": "046d:b02d",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "logitech-g500-cdeef3292a",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g500.svg",
+    "sha256": "02041867259ec068aa2ef77b59f90a1533ed9c02617cc5220bb5bdf29b705a99"
+  },
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G500",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logitech G500",
+        "pagina": 1,
+        "pid": "046d:c068",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "keychron-k4-pro-ansi-white-474a4fe3c3",
+  "imagem": null,
+  "marca": "Keychron",
+  "minimo": "0.0.0",
+  "modelo": "K4 Pro ANSI White",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3434:0243",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

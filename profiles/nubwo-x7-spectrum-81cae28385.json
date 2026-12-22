@@ -1,0 +1,32 @@
+{
+  "id": "nubwo-x7-spectrum-81cae28385",
+  "imagem": null,
+  "marca": "Nubwo",
+  "minimo": "0.0.0",
+  "modelo": "x7 spectrum",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Nubwo x7 spectrum",
+        "pagina": 1,
+        "pid": "258a:0012",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

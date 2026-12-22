@@ -1,0 +1,30 @@
+{
+  "id": "kbdfans-maja-530d58f1c1",
+  "imagem": null,
+  "marca": "KBDfans",
+  "minimo": "0.0.0",
+  "modelo": "MAJA",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "4b42:6068",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

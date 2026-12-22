@@ -1,0 +1,32 @@
+{
+  "id": "roccat-kone-emp-af75f8bbab",
+  "imagem": null,
+  "marca": "Roccat",
+  "minimo": "0.0.0",
+  "modelo": "Kone EMP",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Roccat Kone EMP",
+        "pagina": 1,
+        "pid": "1e7d:2e24",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

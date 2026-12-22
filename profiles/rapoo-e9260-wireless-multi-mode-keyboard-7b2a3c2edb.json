@@ -1,0 +1,30 @@
+{
+  "id": "rapoo-e9260-wireless-multi-mode-keyboard-7b2a3c2edb",
+  "imagem": null,
+  "marca": "Rapoo",
+  "minimo": "0.0.0",
+  "modelo": "E9260 Wireless Multi-mode Keyboard",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "E9260 Wireless Multi-mode Keyboard",
+        "pagina": 1,
+        "pid": "24ae:1813",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "8bitdo-sn30-sf30-pro-gamepad-8ca6602544",
+  "imagem": null,
+  "marca": "8BitDo",
+  "minimo": "0.0.0",
+  "modelo": "SN30/SF30 Pro gamepad",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "2dc8:6001",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

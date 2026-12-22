@@ -1,0 +1,34 @@
+{
+  "id": "keychron-k3-pro-iso-rgb-cdb37a640b",
+  "imagem": {
+    "licenca": "GPL-3.0",
+    "origem": "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k3_pro/iso_rgb.json",
+    "sha256": "50aa930cd63ed1b2028468cd4d7f45abf058abc0d9162534c5cb5943341c36a9"
+  },
+  "marca": "Keychron",
+  "minimo": "0.0.0",
+  "modelo": "K3 Pro ISO RGB",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": null,
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3434:0231",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

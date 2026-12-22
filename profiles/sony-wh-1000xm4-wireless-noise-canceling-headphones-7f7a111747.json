@@ -1,0 +1,27 @@
+{
+  "id": "sony-wh-1000xm4-wireless-noise-canceling-headphones-7f7a111747",
+  "imagem": null,
+  "marca": "Sony",
+  "minimo": "0.0.0",
+  "modelo": "WH-1000XM4 [Wireless Noise-Canceling Headphones]",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "054c:0d58",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

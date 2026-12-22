@@ -1,0 +1,32 @@
+{
+  "id": "dell-optical-5-button-wheel-mouse-03caa265fa",
+  "imagem": null,
+  "marca": "Dell",
+  "minimo": "0.0.0",
+  "modelo": "Optical 5-Button Wheel Mouse",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Optical 5-Button Wheel Mouse",
+        "pagina": 1,
+        "pid": "413c:3016",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "logitech-g402-gaming-mouse-995f5ff1b1",
+  "imagem": {
+    "licenca": "GPL-2.0",
+    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g402.svg",
+    "sha256": "e052b71b42bdd5d81ba6f535310d735e004ed3d47686aee3dc091523cd67e657"
+  },
+  "marca": "Logitech",
+  "minimo": "0.0.0",
+  "modelo": "G402 Gaming Mouse",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "Logitech G402 Gaming Mouse",
+        "pagina": 1,
+        "pid": "046d:c07e",
+        "uso": 2
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "botoes": "desconhecida",
+        "dpi": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}

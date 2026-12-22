@@ -1,0 +1,6764 @@
+{
+  "description": "Per-record sources and image-source forms for this library; no application source code is included.",
+  "image_sources": [
+    {
+      "derived_pngs": [
+        "images/2c668ec12c9de94bcb1c7420331818be2e32f356ef678d06fb74562d57d015a8.png"
+      ],
+      "file": "via-017ff983233ef804.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "017ff983233ef804f7a572c3757533d248ba118a69a1b2234d1847e1c6edbab5",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd75/kbd75hs.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd75/kbd75rev1.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd75/kbd75rev2.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd75/kbd75rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k2_pro/ansi_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k2_pro/ansi_white.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k3_pro/ansi_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k3_pro/ansi_white.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/s1/ansi_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/s1/ansi_white.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/95ae64fe30b563db03b8e681c4bccf56f6d4e21fccf979a9ff5a785af8a1ef39.png"
+      ],
+      "file": "via-11655e2442aeda82.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "11655e2442aeda8262e88b6c2130357a9f76f2f2eef0522043e8216331d929ae",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/iso_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/iso_white.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/iso.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/f309c878d25150e4537ea7af73f5362907e81365b236f4d041ab3132b022757f.png"
+      ],
+      "file": "via-11b6186efd4788c5.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "11b6186efd4788c560692e39286923502d319e34b3d8de35aafa41fa557b055b",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/creek70/creek70.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/0fd4278fe4f29bd4365d8cb0cfc1a0fc63358631b151e5c6e02dc9127f4f95fb.png"
+      ],
+      "file": "via-18e20ba7245fa909.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "18e20ba7245fa9098822ccc81c45c720dac3630f5974951430c861fce45c779c",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q4/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v4/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/919e49f0d4ccb2056caa92bc53f59d3c7f05faa0719cb0fe6aac609b0cd4ef22.png"
+      ],
+      "file": "via-19671d066286a414.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "19671d066286a4144d652126afe15aa09d198eea2756784a7a2726cfc975862d",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bella/bella_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bella_soldered/bella_soldered.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/33b77343a79d4105f34de9c27c27473ac26b954af8e6c47c47911b9f17505c1e.png"
+      ],
+      "file": "via-1a810d670e8c00b3.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "1a810d670e8c00b3821ed294619bab0eb86bc618a715d2036bf9dc9287d3b196",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67rev2/kbd67rev2.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/ansi_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/ansi_white.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k7_pro/ansi_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k7_pro/ansi_white.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/5ac08acc576918f2519512d515d0116910dcefcd188184ce0925001fd02334d5.png"
+      ],
+      "file": "via-1af9d24e95ac74ca.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "1af9d24e95ac74ca4d776a572d9fc5da498cfe5092c05e74288e7cf97e69f4a0",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/ikki68_aurora/ikki68_aurora.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/f9b2b9abee82fdeda758812454d3bb5f9604b9a007f9735a19bb673bee0af368.png"
+      ],
+      "file": "via-1ca5acfd4056dcc2.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "1ca5acfd4056dcc233feef7a35c4cfa5e30e47c08ad5d180ae8f2ee6892abae5",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q60/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/d0eed913d923fbe265a08b7b8cba0ac0ef963701a1bd804df826677ac52403fe.png"
+      ],
+      "file": "via-1d2229472dfed891.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "1d2229472dfed891e77a6395ff5ce90a3bc6b4074b9ef8706ec29622ca4aba73",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/promise87/promise87_ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c647bc55de310df74044df4fc52b7185378230849d669959f22f96445ee9045d.png"
+      ],
+      "file": "via-1e6321850323d18e.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "1e6321850323d18ec3fc1e1dc476a228be72e00cdd7e94094b5418fb7bc8653a",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/iso.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7d5efc864c1513637a584c3188bfb7b435a8b236f81955a40c0731d39b6091d9.png"
+      ],
+      "file": "via-20094c8907c30e1a.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "20094c8907c30e1a107b51c7b81d7488b00820324ba596d2441e4c2f3ce5404b",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/odin/odin_rgb.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/25bb4d98187a2343a2d6ef1b7cadc5b6eb11f10aa12e3fecd4d1c2bfd2497542.png"
+      ],
+      "file": "via-2217271140f504b0.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "2217271140f504b00aa7ff5adc77d50ba5a92b89b13ba55afaedbd09aa58c020",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bella/bella_rgb_iso.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c625a0eb59e5618973f435badd5a6ef4a2daa263b6acdca59c2923b73b820a33.png"
+      ],
+      "file": "via-238cf87a53f5064f.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "238cf87a53f5064fae89715d14164eb4779c1be08667c27022a7298a4e5c73f0",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80h/m80v1h.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80h/m80v2h.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80s/m80v1s.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m80s/m80v2s.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/3b98c6747414dcf0e1108e5fda0310a9ecd3259c4ac2ebda5ba1f9d787134e90.png"
+      ],
+      "file": "via-26eecf923376ee87.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "26eecf923376ee873545dbc36479911961e76fa2c2c46c6227739ce0fdeb0eb0",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/53e366d5d24a129e017ef2ae12356cbb38f8e0ccc028c4aabf716f4f8c6474ad.png"
+      ],
+      "file": "via-2fdc092800e746b6.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "2fdc092800e746b6d1a06df1cd7ae96f2a215f8e24fab254dbf090f264a66cd3",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/tiger80/tiger80.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/1f5ecd98aa2c0c3daa205f0dc4cbb64ed19330b754ed553944470303f2a09d44.png"
+      ],
+      "file": "via-3407378215dafaa9.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "3407378215dafaa982ef9272ca2ec834e339d766e506e28c009f1a96352989f7",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q9/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/746f4cb16c013f30ae31a68da0048ed89fd0de7daa9fc5a868cc6d6e758352f4.png"
+      ],
+      "file": "via-35465e935e6777a1.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "35465e935e6777a1b41160b101820cbf5a2252c1094d992ef2fb5576fef6dadd",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/jis.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/jis_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/f670a126eed21cb91de8a1fdd64abddaa24aaf7308a00780809a17284b05e508.png"
+      ],
+      "file": "via-355d77e210e01feb.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "355d77e210e01febbbc48c03267543c3404a51ff9e31cf594013c91b029e81cc",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/43dc864ecb7f5b9e1f0f7231cd3e948d52c05c315530729b91a5f8ebabc2c59f.png"
+      ],
+      "file": "via-3eefac0c2862f08b.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "3eefac0c2862f08b4512f354465d29fd6e52bdb40d58319a8a2b9e5a98d37d76",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67hotswap/kbd67hotswap.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7d1be070c0033e22ca948512d58d7337f9b03d706401388a23e1ce2e46dba4fc.png"
+      ],
+      "file": "via-40da5452442c1097.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "40da5452442c1097448cdf738af4c1da0e1d3a842aab0ea632d54d5191fa5684",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/iso.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/b74843f16835200364f7276a48731b240ebf8cb89f4b35fc8ab3a7817d777d8a.png"
+      ],
+      "file": "via-4a5ea2abe81bef08.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "4a5ea2abe81bef087c0e405d758e92fc87e6a2bbf4b0255e577c15f2496920b0",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q12/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/9a9c4ee8eec4470199d529e3db60811f5ab995cb7271569cbec107a368dbd768.png"
+      ],
+      "file": "via-5583e79e55e9c2fd.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "5583e79e55e9c2fd017deefe38ef453959aa5c31e63a23b61d3a104b102fa3a2",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k10_pro/ansi_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k10_pro/ansi_white.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/df89bc857b092f623b93265f603cb6a0a141219a03943660b403be045f567841.png"
+      ],
+      "file": "via-57cedd7173646bca.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "57cedd7173646bca69f4ff22f00b9689470847a16b01b0e264162d0b076599a4",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/feker/ik75/ik75.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/a1d6ec5a4b4ed2d7e42bdc0b0b3e1ee574553df9045c775094af91cfe5e3f8e3.png"
+      ],
+      "file": "via-5b3ef0b184b9ae7c.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "5b3ef0b184b9ae7cca6792e144fc4736a7d33ca6e89360644562c2da5e13c4e2",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgb_iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m65hi/m65hi_alpha.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/e678188ec1b56b618c144918ac453c1e8de871ed5cf0ff590ba881313d528fe3.png"
+      ],
+      "file": "via-5bfff65be17307be.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "5bfff65be17307be8e045cf4b99ed09bb54a5739493ec9cdf06e873e01bfc1fe",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q7/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v7/iso.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/82e478bb9ac2176f87085f9821b8208094a768ca8c6834c2883cfb96bf457f61.png"
+      ],
+      "file": "via-63b886e7be05c2da.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "63b886e7be05c2dab5d153db25c227635011d4d11db3f2218010d81dc8164984",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/drop/alt/alt.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgbv1.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgbv2.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiirgbv3.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67rev1/kbd67rev1.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/phaseone/phaseone.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m65ha/m65ha_alpha.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m65s/m65s.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/50aa930cd63ed1b2028468cd4d7f45abf058abc0d9162534c5cb5943341c36a9.png"
+      ],
+      "file": "via-688a38adf389f9c4.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "688a38adf389f9c4ae8c7ecfa8ff8baaa970d2c2e0cb41acc604e018d62af99b",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k2_pro/iso_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k2_pro/iso_white.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k3_pro/iso_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k3_pro/iso_white.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/54b1b18e83c4a19e852138b5c60245288cd27dc3faac02e69239627633e009a0.png"
+      ],
+      "file": "via-6a91fd4887089ab6.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "6a91fd4887089ab634a3d01a7dae28581e06e2c1debea48027a13f16967ba675",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/drop/sense75/sense75.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_atmega32u4.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_atmega32u4_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_stm32l432.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/ansi_stm32l432_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1_pro/ansi_rgb_knob.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/e7839fe8793f5bfef0ca8b9da4ca5b24ce6b041c8df6f931a4249f99ebe9063e.png"
+      ],
+      "file": "via-6d74b2368b7a617b.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "6d74b2368b7a617b8e3123bcc70b9df4bf09799b0fdd2a2e14816d3674aaf726",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_atmega32u4.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_atmega32u4_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_stm32l432.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/iso_stm32l432_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1_pro/iso_rgb_knob.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c40049697d103c53eda958f15ddbb08da40b09ce16172f88a4d5a77bed679a0b.png"
+      ],
+      "file": "via-6f5b7a658973ceb0.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "6f5b7a658973ceb0240b0b403bd0034aeabc4805bcdde54959491245bafdf20c",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/6c3a6079fd5710aa4220ebcd188af410ad1e4e418894464bd5be343cbe1458b4.png"
+      ],
+      "file": "via-6fd292d56aa97954.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "6fd292d56aa979541e26d20135b45c4524c6bc5768aea0b61d7717c9241a3f2e",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/odinmini/odinmini.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/0f0844f015c5d401d1ec5e94de5f77a3db9c23a23cb750fa330beec10fca9002.png"
+      ],
+      "file": "via-7165934edbdd58f7.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "7165934edbdd58f7293000cfada1b8dd9d99f76ca556e5e3ca6db078103f7bdc",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd67mkii/kbd67mkiisoldered.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/837926f0dccd30fa52c20da987a30302e3c7ab205c45ca0d8653189e669b6920.png"
+      ],
+      "file": "via-7d38c3172d8315c3.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "7d38c3172d8315c3d1ab06f873244e450402e339b04019f3f585470f9ff83754",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom87/zoom87.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/cb34fce59bc5d09cd6a696581fe0959021d433ad986ecd74262eb7ae566ae97e.png"
+      ],
+      "file": "via-7d6bfb65b72ee634.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "7d6bfb65b72ee634fcb374f6a9c70cbec71e527285ceaea5d2a84e210cbaf21a",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/ansi_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/b7ccbb34badcaf8d9626bca4996aa8c78bf3dfecdd59c9ce52137583385186c5.png"
+      ],
+      "file": "via-7dc83608485da56f.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "7dc83608485da56f876b137db39f0152e64fe76057dd0e47bc71482d07011c27",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/e68a08fc97534c56ed9ca5f4ebe430482b4882d5783b32b87ed4e3a9ce832607.png"
+      ],
+      "file": "via-7f45d704f1731512.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "7f45d704f1731512f808c546eeb94a7042566c688e731e12423870dcb887b7c5",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/jis_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/jis_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/05463323af03b47d01fc4419ca148b4124eabef8e869868d546222d9b4d9a7d4.png"
+      ],
+      "file": "via-8eb68e9786ee2ce5.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "8eb68e9786ee2ce59fe8a7cb396be316f30220656f4a0ce57324a4fc0b6bc3f8",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/jis_rgb.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/cb82d4cd1d1c2a254568df63b565434e8aff93344d0fe787afbccac49e63cf6c.png"
+      ],
+      "file": "via-946684c240bd23d0.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "946684c240bd23d0fdee6fb4cfb2f5bc9f9c249a67d433babebfb0b9bf874010",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom75/zoom75.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/386e41c93b68341c058104e4bbccdebe7cbc5187f1d4595a8c3b101a9a18d080.png"
+      ],
+      "file": "via-965c7400ecab23d1.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "965c7400ecab23d147a93173be91e003a7fe81214bdad2f920d1973e7b730f56",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/iso_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/8b566cd9037c90b6042510d88db39851b814fa0f1df22fb4659c8e2c5d7790e8.png"
+      ],
+      "file": "via-96eabc6a21b691ec.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "96eabc6a21b691ecba7c022e827ae9ae54833ca89a70c57da285bcb6231dfa5c",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/iso_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k6_pro/iso_white.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/483e926e49f27818f5e9f049b907f8049dc9ca19071aa10be24dbcd61b8dd033.png"
+      ],
+      "file": "via-971859cf9c2b4219.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "971859cf9c2b4219fe56dd81e0dfea31289e08756a1dabb2cf99da08dc08764e",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q5/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/df262b1bfa1b940be41b8eac02e5aaf6913594d66ffbe850a3bce635a71f0f1a.png"
+      ],
+      "file": "via-9764010830ca623e.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "9764010830ca623e37179e4a6bf64e8cdc69be7ed5dc360aebc85931ff706166",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/anis.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/d98693c1b88785e4c37c23d7aa2061c1cb81b8c0808c252dfc3b2f81003ada10.png"
+      ],
+      "file": "via-97bfb920131f5a77.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "97bfb920131f5a77b2552c8f1c55c19021cbfa8594c8189058c74a3c8482e1e1",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/baguette66/baguette66rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/baguette66/baguette66soldered.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/455570ee8b3c2cb34a2bf93ddc551dbef7f705427d3c3b10ceac1643dba08e71.png"
+      ],
+      "file": "via-9ef0825773e3efad.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "9ef0825773e3efadf284f56325fa39f97c487fff8042f614ef06c16ffff4b5e6",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/serneity65/serneity65.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/6e26606610035e0e7bb496c902808d1c64fe96c24d948fdf2fa962b9600c1f66.png"
+      ],
+      "file": "via-a1ef3eb9ef705d34.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "a1ef3eb9ef705d34c56b3388c48b9156e35fbca34f517aa2453a78c1455b8ecc",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/iso.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/1ad3e5291f6e2e677361a94fdc8181ab3fa1f5fa07e69bc4352aa3d1738865e3.png"
+      ],
+      "file": "via-a582476b05ca8274.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "a582476b05ca827402263f9f6cf6c8c1342e33e50635702b8f689441cf92e699",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bounce/bonce75_hotswap.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/bounce/bonce75_soldered.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/6240c75e07058e42257b722fe28ffb111570c63f3b213c86e02e21f7af8532f6.png"
+      ],
+      "file": "via-a59169caf9bab1a1.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "a59169caf9bab1a1a4aa8d77dc8060eb5c6bfa0f591598feb8ab4af6aa792977",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/06de8e786a4cc5dca2f453a53b11e28759a98f0f4ec0c08277e85b3c8754581b.png"
+      ],
+      "file": "via-a93012364bae33f6.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "a93012364bae33f645623313a9bfac64d97b8f1366a94a4300d8d14293b3a60a",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v5/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/3e5fc0e040d9663a6af4f86b64a7926d9f25d8417ded2ef8976c9b64faae0409.png"
+      ],
+      "file": "via-abb11ca7db5f61b1.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "abb11ca7db5f61b1300ecd3d803a11fbccac0e925aab23bb8bd2f90f7aad76dd",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q12/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/cc7173029075e4af3825c75884839fecd06c18a439fa03bad5c4a66c614f8811.png"
+      ],
+      "file": "via-af8cbb52e3501b20.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "af8cbb52e3501b2061f4112d0cde88e717ef346d47e7e3a3450e9901b5f1a342",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/jis_stm32l432.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q1/jis_stm32l432_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/jis.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v1/jis_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/99810b16b926054dcd73a5246e9e594b14d82106627772b0cf5462e28397504d.png"
+      ],
+      "file": "via-b0db1e4dc67c7750.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "b0db1e4dc67c7750cf617b0db8acedb0a657b04caf6c60fbf49bb5d7e21ab1fa",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom65/zoom65.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/meletrix/zoom65_lite/zoom65_lite.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/3ea29b3a9f4a58f2f069c3fdefcedce8c5ad44db0f28f975b6476b06252ed216.png"
+      ],
+      "file": "via-b36ebd98622afa57.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "b36ebd98622afa57cb65511e8b1b6e7259df1e31c23140b302465f44f3c54d90",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/ansi_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c4bbc2ccd5a32c1712c833bb25b414a8bfb01fa5a1e821b473c3bf8bf19d5059.png"
+      ],
+      "file": "via-b746d095eaf5ae9f.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "b746d095eaf5ae9fb3d155b27d4ee065e7ec5bada9e97a197c5049242bc6b123",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q65/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/54e26054172408c4cb8853e85c32814586a0d3a317ca52cfdca7832ae3b11f9f.png"
+      ],
+      "file": "via-c1e4ef85e14fbb7f.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "c1e4ef85e14fbb7fa212c3dde4145766cfbe19a4a88fc775efa4c89d1563a17b",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/niu_mini/niu_mini.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/1d7e5e412aa6686c917cb765e202906c6f3b8ac3cde141dcfc042f4da5e8ae7c.png"
+      ],
+      "file": "via-c7f85b25b3ebed20.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "c7f85b25b3ebed209fdffd31dc25e6469e5d70775c1568eef87ef766dbfd55b8",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/jis_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/jis_white.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/751b89da13dad04f562054b06c9ea4cb5484f4e62b15c043ba65a97117152bee.png"
+      ],
+      "file": "via-c95be1782047004f.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "c95be1782047004fa62bac7381987e11816ede47934bdee5cabdc2272166d55a",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/promise87/promise87_wkl.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/708d6172056d067848700e40885e29b1fc2077a2fbb2abdd8759d5e5a5a1efb0.png"
+      ],
+      "file": "via-ca16fa4e2835716a.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "ca16fa4e2835716a64781c5e82483fb89614ff5b50d5f2e0253537da461f7fd5",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/tata80/wk/tata80_wk.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/tata80/wkl/tata80_wkl.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7124e7a6096d16d7a0c28383c36db0be7fbe6bce633a5c856e64fb6e11ad9f8b.png"
+      ],
+      "file": "via-cedb97e5cab6acda.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "cedb97e5cab6acda340e7381e5bc0bc9f6f8b8cf32d3ba6a9416dde53dc9c105",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q4/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v4/iso.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/da96877c2945818e8dc223a4295aacb8a372bd40bfabd05a9d1c0ccb3166f17d.png"
+      ],
+      "file": "via-d04123245d70eb2f.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "d04123245d70eb2fc244a037a786c640df15978c2ce51bfa812ee535a44d4efe",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/ikki68/ikki68.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/3dbd31cf4fb20f58074f74c5a5032ae2dc4c1e694a05b3a338e0ac61735888b8.png"
+      ],
+      "file": "via-d0c5ba10d179e62e.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "d0c5ba10d179e62e02746cf4f4ebf1bdfb1c2e2beab8ef6e95819d605291d465",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/jis.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/jis.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/c177cf6d27927644100857d1d779a65d5121c24f4f5bb9f130462af05afb759b.png"
+      ],
+      "file": "via-d9847bace076245e.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "d9847bace076245e2eb233c02b9d5b6b6b5aa37fcc212494aab763060c323ad1",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/kbdfans/kbd19x/kbd19x.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/df262b1bfa1b940be41b8eac02e5aaf6913594d66ffbe850a3bce635a71f0f1a.png"
+      ],
+      "file": "via-db6a0aaec3434eaf.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "db6a0aaec3434eafb4f3aeaa28b9f63c19406d5cb60c9073395b62382bc68c01",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q2/ansi_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/dae300dd4c81a485625d99f3321d2e0316444ea62cc31dc52109e44251998918.png"
+      ],
+      "file": "via-e1600d68540403be.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "e1600d68540403bef1a477cfcd665143fa9c78ed733d561b6771e94c7afcc8ef",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m75/m75h.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/mode/m75/m75s.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/746f4cb16c013f30ae31a68da0048ed89fd0de7daa9fc5a868cc6d6e758352f4.png"
+      ],
+      "file": "via-ea0f90dbd77eeabf.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "ea0f90dbd77eeabfbdc9625c7f88517f2ab96ab61aa967afd92cc02e2d806f9b",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/jis.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/jis_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/31731634703f44cfc27a87c015b5f041ed417cc2df1dd803a8cf039a09f25922.png"
+      ],
+      "file": "via-ea73492788434673.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "ea734927884346730363f7322df6161acdfffca9d0efccc705ca561c1b3adcf5",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/ansi_rgb.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/k8_pro/ansi_white.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q3/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v3/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7d1be070c0033e22ca948512d58d7337f9b03d706401388a23e1ce2e46dba4fc.png"
+      ],
+      "file": "via-f743981ed68e3c0d.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "f743981ed68e3c0dc0272e099e530f491972bd7de2b6ee1a24c98ba0e4f4f6bd",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/iso.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v2/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/614ec2a8043343414358b5a03f8d80814fbe275c130a4153bf00ecd0897aaa35.png"
+      ],
+      "file": "via-fd359c55d399c771.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "fd359c55d399c7716148826c83331c90dff3015dc932584b95397a4164cd85d0",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q6/iso_encoder.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v6/iso_encoder.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/7451c6f7af7b8289fc5deab69df8dce58ebbce7fbf30ad6736d3a6524f8cc873.png"
+      ],
+      "file": "via-fe58d43a0823b377.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "fe58d43a0823b377dd0e07815d37c2cb01a70fffa64acddc68fda4660f749333",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/q7/ansi.json",
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/keychron/v7/ansi.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/91b16b2e7e8e9c43ac2929fb2464cd5a2a262a9a609daee4e7cd4db032caf916.png"
+      ],
+      "file": "via-fed52bfc29113e5e.svg",
+      "license": "GPL-3.0",
+      "source": "keyboards",
+      "source_sha256": "fed52bfc29113e5e6de09a486d194293e37182a3594c44bb57c9c9cd4b60e354",
+      "upstream": [
+        "https://github.com/the-via/keyboards/blob/9a9b0e35ebf2987eea28e195108d9c30ca495a32/src/wuque/mammoth75x/mammoth75x.json"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/08293de1d16451c1ce349cf546e1ede955faa422ae0dfff7b5eac471d3ff40f9.png"
+      ],
+      "file": "asus-rog-chakram-x.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "d57d1a86bf06abf032064b5a7ba76e8fb89f489a6a46f9ddebaa87b8095f6bba",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/asus-rog-chakram-x.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/b0fb292f9bea801dca71fe415e7076b542a3c52f3ebebf1863a90dc7402a3f62.png"
+      ],
+      "file": "glorious-model-d.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "3783bd120efe49ca8abd655c02a38236bbc6a2dfd1da8196c25678f6ddfd8ff4",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/glorious-model-d.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/52b3aa478f220fb2de82a38c3f74265526b4af0b175913abe3fb68c9d275d069.png"
+      ],
+      "file": "logitech-g-pro-keyboard.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "72b418dd1edbc8703fc45685b4da3707e1a39e1423af41e01af77bfad01829aa",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g-pro-keyboard.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/3a29b0f4acc8ee37025e8551aafe396a1d626991e5bdb023e949225b4f128f6c.png"
+      ],
+      "file": "logitech-g-pro-wireless.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "5f02c4148fd27270d3d927c6fc79db7f103999f4a1f56862e8fed0e9840d6cca",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g-pro-wireless.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/52215a19225667aef3a0c0b0764c0b8e820ef31d62e94087dcc9d793264da03a.png"
+      ],
+      "file": "logitech-g-pro-x-wireless-superlight.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "1e6e45ade01ac0c910cef3becc36b772e09287cc8b11870259dd21b4ff2f0c51",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g-pro-x-wireless-superlight.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/77e6e7a631a962e4c198b14c98d4ab9f4b2e6b346381b438d699e3f274f0b309.png"
+      ],
+      "file": "logitech-g-pro.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "7f118e947bda0fc7d16ba61a450d408ae547aee0e430bd1abfab31ca212f8b56",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g-pro.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/e6302e0f692c382ac67b416557e4ed97e32faa3d14c1ec12a3dc5a8590c94f65.png"
+      ],
+      "file": "logitech-g300.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "cd79160577f4dbcf9d539dafd3d9ca1ce4e6c09af0f2d7253798857d2e6b278b",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g300.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/a50a07ad46377329796638c6a2f0f931d40cd1e4d2e4833d02d38474c155415d.png"
+      ],
+      "file": "logitech-g303.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "369aefa2c359af4fe46295591b2472e240f6661446897ed0787f93a66136cec5",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g303.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/e052b71b42bdd5d81ba6f535310d735e004ed3d47686aee3dc091523cd67e657.png"
+      ],
+      "file": "logitech-g402.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "5add5cadc84bf200d4c1495da6b8d554fffe29c8c25871b9b580a9d9634fd315",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g402.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/273576734a77a1685b6ab972413721c0e1fedb0340feb9f6fd9a4ceba2e151ad.png"
+      ],
+      "file": "logitech-g403.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "4bf23452ee77fc3c0f5828c121d1bb341dde3403ada55ffeed7470606f978551",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g403.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/02041867259ec068aa2ef77b59f90a1533ed9c02617cc5220bb5bdf29b705a99.png"
+      ],
+      "file": "logitech-g500.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "890295d186db03ad1ffe24f80c5c5eda4290482df728ce3a99aa29f6415ff79e",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g500.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/adf6fe6cd3ffb8ea9c8c01e43ec36b8c8202033a8946dc44ff48398e0f6c54ab.png"
+      ],
+      "file": "logitech-g502-x-plus.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "b1c5d1e120fe9047fa868fba7820bb114e291aedf2562f9098076489531834e9",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g502-x-plus.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/78817a912e4f349ffaf83a2ebbfd39eeb3a524edc4290570c5066a51e77f64e8.png"
+      ],
+      "file": "logitech-g502-x.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "e50d7ca550b8da59559f67fb74ac8484366f50f61c7a1d72890ba25f24b9f9b7",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g502-x.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/92542899d8142b4e4e1fda045a59c239e1ffb5cfc810f182451846383316560c.png"
+      ],
+      "file": "logitech-g513.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "4789224b3af4c888d7ef94595a5f1090bd058422a7ce2f41edea81114ecedb59",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g513.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/1ad56f3478192467d05fecd285ed90e398349e550e762782a7bf47024476f410.png"
+      ],
+      "file": "logitech-g600.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "5c2e18bfa896ca46d1a1a9ed36d2861b5a4cc001e06491b0ad7b13dd11789802",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g600.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/d113456403a23f982c1bc7eaf0c2aa54f0bb1fc158b8dc0dd5e327ec849397e3.png"
+      ],
+      "file": "logitech-g602.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "8e0fa7b1adfc09bb55fa0911bacc7447c0f045570cd8dddcab1d9fb4595c71ee",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g602.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/b9999bcc81f556d5420e3e22e5494009a82fc98e93d790f5cabbb52c3fd23826.png"
+      ],
+      "file": "logitech-g603.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "2e66cac13520084958b1fc059d8e9ebdf94ddd9e854688754a63d39182cc9853",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g603.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/fcf430f5104535d1ff0574e5ee158f9c245ddf1a8f20169d14d4a40d2c710ceb.png"
+      ],
+      "file": "logitech-g604.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "0173da256e18d2a8d7f9391e6476a881518b0204fded8b86b8a65394bba46345",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g604.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/8f812e7850c6edb600a3bc75feda908f6bc7f3937ae0459f0344b4694718b768.png"
+      ],
+      "file": "logitech-g700.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "f18933d9f74d995ec20bb2417e6f0d4027bd1396e1777bab3543637a293b72d7",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g700.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/0d0822ea8c44721d7faec586519668a2a43f5e269add0b272cf5b2c5e9319cf6.png"
+      ],
+      "file": "logitech-g705.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "f6cc2b05879dc82b67ff5ec4bc1a07403b578fa176bd62ffce599ae0c1857307",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g705.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/67f413d04c4115e3017bbfd73933dbb4825186ca4d4c86aeba848ee823058a32.png"
+      ],
+      "file": "logitech-g815.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "f1a56c71dded9e8e39d791c52157eb4b4563eb114ba9378b141353f1e93fb722",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g815.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/acd9ff6876ab08c7d94ba944410a845dc32ad692a4ddae62f64c029b7732d915.png"
+      ],
+      "file": "logitech-g9.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "a6fc8656941943c13684611980885d9464ac87617ba41e093529ffd1dbb92037",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g9.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/d018984f4ee0cf869be947c7237278a434e795b7f04a9f27308676f74e43c3fe.png"
+      ],
+      "file": "logitech-g900.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "5949a913ec4125dfd75dd05f04577852b0bdc896cbcaa350f7638b5a346c1c78",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g900.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/3b66789f4dd45935dd791a397fd745dbe7b61b20db4907413a5a55e6115b59aa.png"
+      ],
+      "file": "marsgaming-mm4.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "bb0e29a09ff44debfb0cd05d542ad2d2bfbaeec8119b24a422ded20b53a1ba65",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/marsgaming-mm4.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/605a2963344583a1a9a9a7b4f63a63a363fd75c4d700dae02ff4ccf72b9e91fe.png"
+      ],
+      "file": "roccat-kone-pure.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "2ad972b56d62df0a26d3d05055646fbd15e608195cc9a57f3a71a7ea6956671e",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/roccat-kone-pure.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/0c7500e280dcffbcea78ed83fe614ae87d53dede2669128e8963235ce2eef380.png"
+      ],
+      "file": "roccat-kone-xtd.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "5a2ba813954da909209118c10d11927282c6108cb7e073d1e5127a739491a8ba",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/roccat-kone-xtd.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/4a247e45ee8058cc128b92ddcbb2285f55eeb6e07a9ea5f156c4dd5864f7669f.png"
+      ],
+      "file": "steelseries-kinzu-v2.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "60105e4e774cbb690500506331046dc73a39f82efe679e70a2c9c9e470fff792",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-kinzu-v2.svg"
+      ]
+    },
+    {
+      "derived_pngs": [
+        "images/bf047ece7657bbf709c5f4a85cdabbcab2f76d98fff11bb2166e7c65339f6173.png"
+      ],
+      "file": "steelseries-kinzu-v3.svg",
+      "license": "GPL-2.0",
+      "source": "piper",
+      "source_sha256": "08d5457223f383272809d0af91f04b425a994e0a251e23ced176296a7718a40a",
+      "upstream": [
+        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-kinzu-v3.svg"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "path": "src/mode/m80s/m80v1s.json",
+      "pid": "00de:0080",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/mode/m80h/m80v1h.json",
+      "pid": "00de:0081",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/mode/m80s/m80v2s.json",
+      "pid": "00de:0082",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/mode/m80h/m80v2h.json",
+      "pid": "00de:0083",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/mode/m65ha/m65ha_alpha.json",
+      "pid": "00de:6566",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/mode/m65hi/m65hi_alpha.json",
+      "pid": "00de:6574",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/mode/m65s/m65s.json",
+      "pid": "00de:6583",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/mode/m75/m75h.json",
+      "pid": "00de:7572",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/mode/m75/m75s.json",
+      "pid": "00de:7583",
+      "source": "keyboards"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:0024",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:0036",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:0122",
+      "source": "usbids"
+    },
+    {
+      "path": "lib/devices/hyperx_cloud_2_wireless.hpp",
+      "pid": "03f0:018b",
+      "source": "HeadsetControl"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:020c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:0324",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:034a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:050c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:0641",
+      "source": "usbids"
+    },
+    {
+      "path": "lib/devices/hyperx_cloud_2_wireless.hpp",
+      "pid": "03f0:0696",
+      "source": "HeadsetControl"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:0924",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:0941",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:094a",
+      "source": "usbids"
+    },
+    {
+      "path": "lib/devices/hyperx_cloud_alpha_wireless.hpp",
+      "pid": "03f0:098d",
+      "source": "HeadsetControl"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:0d4a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:1024",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:1198",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:134a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:1524",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:154a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:161d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:1624",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:2b4a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:2c24",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:304a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:354a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:8207",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:8607",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:8c07",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "03f0:a407",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:000b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:001b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:001c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:001d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:001e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0023",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0024",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0025",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0026",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0027",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0029",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:002b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:002d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0039",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:003c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0040",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0047",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0048",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0053",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0059",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:005c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:005f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0061",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0063",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0065",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:006a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:006d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0070",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0071",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0072",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0073",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:007d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0080",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0083",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0084",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:008c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0095",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:00a4",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:00b0",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:00b4",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:00b9",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:00cb",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:00d1",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:00d2",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:00db",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:00dd",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:00f6",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0202",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0285",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0289",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:028e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:028f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:02b6",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:02d1",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:02dd",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:02e0",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:02e3",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:02ea",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:02fd",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0707",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:070f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0713",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0724",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0730",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0736",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0737",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0750",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0752",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:076c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:077f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0780",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0797",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0799",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:07b2",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:07b6",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:07b9",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:07cd",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:07f8",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0800",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0823",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:082a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:097e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0b00",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "045e:0b12",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0200",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0203",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0301",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:08bd",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:08f2",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a01",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a02",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a03",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a0c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a14",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a15",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a17",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a29",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a37",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a38",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a44",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a45",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a4d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0a5d",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g635.device",
+      "pid": "046d:0a89",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0aaa",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g733.device",
+      "pid": "046d:0ab5",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:0ac4",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g733.device",
+      "pid": "046d:0afe",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-M705.device",
+      "pid": "046d:101b",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-M570.device",
+      "pid": "046d:1028",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-M325.device",
+      "pid": "046d:400a",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-Wireless-Touchpad.device",
+      "pid": "046d:4011",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g602.device",
+      "pid": "046d:402c",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master.device",
+      "pid": "046d:4041",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere2.device",
+      "pid": "046d:404a",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-M545.device",
+      "pid": "046d:4052",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g900.device",
+      "pid": "046d:4053",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g403-wireless.device",
+      "pid": "046d:405d",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-M720.device",
+      "pid": "046d:405e",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master.device",
+      "pid": "046d:4060",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere2.device",
+      "pid": "046d:4063",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g903.device",
+      "pid": "046d:4067",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master-2S.device",
+      "pid": "046d:4069",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere2S.device",
+      "pid": "046d:406a",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-M585-M590.device",
+      "pid": "046d:406b",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g603.device",
+      "pid": "046d:406c",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-Marathon-M705.device",
+      "pid": "046d:406d",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Ergo.device",
+      "pid": "046d:406f",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g703.device",
+      "pid": "046d:4070",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master.device",
+      "pid": "046d:4071",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere2.device",
+      "pid": "046d:4072",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g305.device",
+      "pid": "046d:4074",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g-pro-wireless.device",
+      "pid": "046d:4079",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Vertical.device",
+      "pid": "046d:407b",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g502-hero-wireless.device",
+      "pid": "046d:407f",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master-3.device",
+      "pid": "046d:4082",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g604.device",
+      "pid": "046d:4085",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g703-hero.device",
+      "pid": "046d:4086",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g903-hero.device",
+      "pid": "046d:4087",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere-3.device",
+      "pid": "046d:4090",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g-pro-x-wireless-superlight.device",
+      "pid": "046d:4093",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g502-x-plus.device",
+      "pid": "046d:4099",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g705.device",
+      "pid": "046d:409d",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g502-x-wireless.device",
+      "pid": "046d:409f",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-T650.device",
+      "pid": "046d:4101",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master.device",
+      "pid": "046d:b012",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere2.device",
+      "pid": "046d:b013",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:b014",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-M720.device",
+      "pid": "046d:b015",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master.device",
+      "pid": "046d:b017",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere2.device",
+      "pid": "046d:b018",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master-2S.device",
+      "pid": "046d:b019",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere2S.device",
+      "pid": "046d:b01a",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-M585-M590.device",
+      "pid": "046d:b01b",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g603.device",
+      "pid": "046d:b01c",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Ergo.device",
+      "pid": "046d:b01d",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master.device",
+      "pid": "046d:b01e",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere2.device",
+      "pid": "046d:b01f",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Vertical.device",
+      "pid": "046d:b020",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master-3.device",
+      "pid": "046d:b023",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g604.device",
+      "pid": "046d:b024",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere-3.device",
+      "pid": "046d:b025",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere3B.device",
+      "pid": "046d:b02d",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g705.device",
+      "pid": "046d:b02e",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master-3S.device",
+      "pid": "046d:b034",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master-3S-for-Business.device",
+      "pid": "046d:b035",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Anywhere-3S.device",
+      "pid": "046d:b037",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Master-4.device",
+      "pid": "046d:b042",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g915-tkl.device",
+      "pid": "046d:b35f",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:bfe4",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c000",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c001",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c002",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c004",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c005",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c00b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c00c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c00d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c00e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c00f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c011",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c012",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c014",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c015",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c016",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c018",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c019",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c01a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c01b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c01c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c01d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c01e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c024",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c025",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c030",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c031",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c032",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c033",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c034",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c03d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c03e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c03f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c040",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g5.device",
+      "pid": "046d:c041",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c042",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c043",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c044",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c045",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c046",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c047",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g9.device",
+      "pid": "046d:c048",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g5-2007.device",
+      "pid": "046d:c049",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c050",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c051",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c053",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c058",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c05a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c05b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c05d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c05f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c061",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c062",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c063",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c064",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g9x-Original.device",
+      "pid": "046d:c066",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g500.device",
+      "pid": "046d:c068",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c069",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c06a",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g700.device",
+      "pid": "046d:c06b",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c06c",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-MX-Vertical.device",
+      "pid": "046d:c077",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g700s.device",
+      "pid": "046d:c07c",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g502-proteus-core.device",
+      "pid": "046d:c07d",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g402.device",
+      "pid": "046d:c07e",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g302.device",
+      "pid": "046d:c07f",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g303.device",
+      "pid": "046d:c080",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g900.device",
+      "pid": "046d:c081",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g403-wireless.device",
+      "pid": "046d:c082",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g403.device",
+      "pid": "046d:c083",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g102-g203.device",
+      "pid": "046d:c084",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g-pro.device",
+      "pid": "046d:c085",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g903.device",
+      "pid": "046d:c086",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g703.device",
+      "pid": "046d:c087",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g-pro-wireless.device",
+      "pid": "046d:c088",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX-Vertical.device",
+      "pid": "046d:c08a",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g502-hero.device",
+      "pid": "046d:c08b",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g-pro.device",
+      "pid": "046d:c08c",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g502-hero-wireless.device",
+      "pid": "046d:c08d",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-MX518.device",
+      "pid": "046d:c08e",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g403-hero.device",
+      "pid": "046d:c08f",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g703-hero.device",
+      "pid": "046d:c090",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g903-hero.device",
+      "pid": "046d:c091",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g102-g203.device",
+      "pid": "046d:c092",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-M500s.device",
+      "pid": "046d:c093",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g-pro-x-wireless-superlight.device",
+      "pid": "046d:c094",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g502-x-plus.device",
+      "pid": "046d:c095",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g705.device",
+      "pid": "046d:c096",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g303-shroud.device",
+      "pid": "046d:c097",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g502-x-wireless.device",
+      "pid": "046d:c098",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g502-x.device",
+      "pid": "046d:c099",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g102-g203.device",
+      "pid": "046d:c09d",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c201",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c208",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c209",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c213",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c214",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c216",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c218",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c219",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c21a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c21d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c21e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c21f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c221",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c222",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c225",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c226",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c227",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c228",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c22a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c22b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c22d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c22e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c231",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c232",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c245",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g300.device",
+      "pid": "046d:c246",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c247",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c248",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g9x-Call-of-Duty-MW3-Edition.device",
+      "pid": "046d:c249",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g600.device",
+      "pid": "046d:c24a",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c24c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c24d",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g500s.device",
+      "pid": "046d:c24e",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c2a0",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c2a1",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c2ab",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c301",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c302",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c303",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c305",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c307",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c308",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c309",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c30b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c30e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c30f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c311",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c312",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c313",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c315",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c316",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c317",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c318",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c31b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c31c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c31d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c31f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c326",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c328",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c32b",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g502-proteus-spectrum.device",
+      "pid": "046d:c332",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g910.device",
+      "pid": "046d:c335",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c336",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/logitech-g-pro-keyboard.device",
+      "pid": "046d:c339",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g413.device",
+      "pid": "046d:c33a",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g513.device",
+      "pid": "046d:c33c",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g915.device",
+      "pid": "046d:c33e",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g815.device",
+      "pid": "046d:c33f",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/logitech-g915-tkl.device",
+      "pid": "046d:c343",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c402",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c408",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c502",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c508",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c50a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c50d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c510",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c514",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c518",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c51a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c51b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c525",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c529",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c53d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c542",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c603",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c606",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c623",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c625",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c626",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c627",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c629",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c62b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c70e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c714",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "046d:c71f",
+      "source": "usbids"
+    },
+    {
+      "path": "src/drop/alt/alt.json",
+      "pid": "04d8:eed3",
+      "source": "keyboards"
+    },
+    {
+      "path": "data/devices/marsgaming-mm4.device",
+      "pid": "04d9:fa58",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:024b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:05c4",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:0884",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:09cc",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:0ba0",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:0bb5",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:0c7f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:0cd3",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:0ce0",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:0ce6",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:0d58",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "054c:0df2",
+      "source": "usbids"
+    },
+    {
+      "path": "lib/devices/sony_inzone_h5.hpp",
+      "pid": "054c:0ebf",
+      "source": "HeadsetControl"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0201",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0202",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0205",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0206",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:020b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:020c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:020d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:020e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:020f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0214",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0215",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0216",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0217",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0218",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0219",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:021a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:021b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:021c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:021d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:021e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:021f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0220",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0221",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0222",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0223",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0224",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0225",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0229",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:022a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:022b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0230",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0231",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0232",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0236",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0237",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0238",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:023f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0240",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0241",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0242",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0243",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0244",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0245",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0246",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0247",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:024a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:024d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:024f",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0250",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0252",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0253",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0254",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0259",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:025a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0263",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0267",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0269",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0273",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0301",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0302",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0304",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:0306",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:030d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:820a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "05ac:820b",
+      "source": "usbids"
+    },
+    {
+      "path": "src/drivers/aula.cpp",
+      "pid": "088d:062e",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/aula.cpp",
+      "pid": "089d:062f",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "0951:16c4",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/asus-rog-buzzard.device",
+      "pid": "0b05:1816",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-gladius2.device",
+      "pid": "0b05:1845",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-pugio.device",
+      "pid": "0b05:1846",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-strix-impact.device",
+      "pid": "0b05:1847",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-gladius2-origin.device",
+      "pid": "0b05:1877",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-strix-carry.device",
+      "pid": "0b05:18b4",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-gladius2-origin-pink.device",
+      "pid": "0b05:18cd",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-strix-impact2.device",
+      "pid": "0b05:18e1",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-chakram.device",
+      "pid": "0b05:18e3",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-chakram.device",
+      "pid": "0b05:18e5",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-strix-impact2-wireless.device",
+      "pid": "0b05:1947",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-strix-impact2-wireless.device",
+      "pid": "0b05:1949",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-chakram-core.device",
+      "pid": "0b05:1958",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-keris.device",
+      "pid": "0b05:195c",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-keris-wireless.device",
+      "pid": "0b05:195e",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-keris-wireless.device",
+      "pid": "0b05:1960",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-spatha-x.device",
+      "pid": "0b05:1977",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-spatha-x.device",
+      "pid": "0b05:1979",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-tuf-gaming-m4-air.device",
+      "pid": "0b05:1a03",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-chakram-x.device",
+      "pid": "0b05:1a18",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-chakram-x.device",
+      "pid": "0b05:1a1a",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-keris-wireless-aimpoint.device",
+      "pid": "0b05:1a66",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-keris-wireless-aimpoint.device",
+      "pid": "0b05:1a68",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-strix-impact3.device",
+      "pid": "0b05:1a88",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-harpe-wireless.device",
+      "pid": "0b05:1a92",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-tuf-gaming-m3-gen-ii.device",
+      "pid": "0b05:1a9b",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-rog-strix-impact3-wireless.device",
+      "pid": "0b05:1ad7",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-tuf-gaming-mini-wl-miku.device",
+      "pid": "0b05:1c56",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/asus-tuf-gaming-mini-wl-miku.device",
+      "pid": "0b05:1c57",
+      "source": "libratbag"
+    },
+    {
+      "path": "lib/devices/steelseries_arctis_7.hpp",
+      "pid": "1038:1260",
+      "source": "HeadsetControl"
+    },
+    {
+      "path": "lib/devices/steelseries_arctis_7.hpp",
+      "pid": "1038:12ad",
+      "source": "HeadsetControl"
+    },
+    {
+      "path": "data/devices/steelseries-kinzu-v2-pro.device",
+      "pid": "1038:1366",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-sensei-raw.device",
+      "pid": "1038:1369",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-kinzu-v2.device",
+      "pid": "1038:1378",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival.device",
+      "pid": "1038:1384",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-kinzu-v3.device",
+      "pid": "1038:1388",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival.device",
+      "pid": "1038:1392",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival.device",
+      "pid": "1038:1394",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival-100.device",
+      "pid": "1038:1702",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival-100.device",
+      "pid": "1038:170a",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival-100.device",
+      "pid": "1038:170b",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival-100.device",
+      "pid": "1038:170c",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival.device",
+      "pid": "1038:1710",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival.device",
+      "pid": "1038:1712",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival.device",
+      "pid": "1038:1714",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival.device",
+      "pid": "1038:1716",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival.device",
+      "pid": "1038:1718",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival.device",
+      "pid": "1038:171a",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival.device",
+      "pid": "1038:171c",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival-310.device",
+      "pid": "1038:1720",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-sensei-310.device",
+      "pid": "1038:1722",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival-600.device",
+      "pid": "1038:1724",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival-650-wireless.device",
+      "pid": "1038:1726",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival-650-wireless.device",
+      "pid": "1038:172b",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/steelseries-rival-100.device",
+      "pid": "1038:1814",
+      "source": "libratbag"
+    },
+    {
+      "path": "lib/devices/sennheiser_gsp370.hpp",
+      "pid": "1395:009a",
+      "source": "HeadsetControl"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0013",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0015",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0016",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:001f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0020",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0024",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0025",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0029",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:002e",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:002f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0032",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0034",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0036",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0037",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0038",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0039",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:003e",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:003f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0040",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0041",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0042",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0043",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0044",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0045",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0046",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0048",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:004c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:004f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0050",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0053",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0054",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0059",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:005a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:005b",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:005c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:005e",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:005f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0060",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0064",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0065",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0067",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:006a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:006b",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:006c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:006e",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0070",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0071",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0073",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0078",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:007a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:007b",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:007c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:007d",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0080",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0083",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0084",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0085",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0086",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:008a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:008c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:008d",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:008f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0090",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0091",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0095",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0096",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0098",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0099",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:009c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:009e",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:009f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00a1",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00a3",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00a5",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00a6",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00a7",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00a8",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00aa",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00ab",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00af",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00b0",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00b2",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00b6",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00b7",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00b8",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00b9",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00be",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00bf",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00c0",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00c1",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00c2",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00c3",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00c4",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00c5",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00c7",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00c8",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00cb",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00cc",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00cd",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00d0",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00d1",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00d3",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00d6",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00d7",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00da",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00db",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00de",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00df",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00e5",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:00e6",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:010d",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:010e",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:010f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0118",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:011a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:011b",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:011c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0202",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0203",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0204",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0205",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0209",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:020f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0210",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0211",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0214",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0216",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0217",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:021a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:021e",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:021f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0220",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0221",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0224",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0225",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0226",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0227",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0228",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:022a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:022c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:022d",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:022f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0232",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0233",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0234",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0235",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0237",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0239",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:023a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:023b",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:023f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0240",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0241",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0243",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0245",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0246",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:024a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:024b",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:024c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:024d",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:024e",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0252",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0253",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0255",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0256",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0257",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0258",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0259",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:025a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:025c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:025d",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:025e",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0266",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0268",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0269",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:026a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:026b",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:026c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:026d",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:026e",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:026f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0270",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0271",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0276",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0279",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0282",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0287",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:028a",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:028b",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:028c",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:028d",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:028f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0290",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0292",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0293",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0294",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0295",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0296",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0298",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:029d",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:029e",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:029f",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02a0",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02a1",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02a2",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02a3",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02a5",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02a6",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02a7",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02b0",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02b6",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02b8",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02b9",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02ba",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02c5",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02c6",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02c7",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02cd",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02cf",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02d2",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02d4",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02d5",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02d7",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02e0",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02e1",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02e3",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:02ea",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0501",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0504",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0506",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0510",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0520",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0527",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0560",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0a24",
+      "source": "openrazer"
+    },
+    {
+      "path": "README.md",
+      "pid": "1532:0f19",
+      "source": "openrazer"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:6007",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:6009",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:600e",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:6014",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:6019",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:6025",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:602d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:6044",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:6047",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:604b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:608d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17ef:609c",
+      "source": "usbids"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b02",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b06",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b07",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b08",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b09",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b11",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b12",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b13",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b14",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b15",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b17",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b19",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b1e",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b20",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b22",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b2d",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b2e",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b2f",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b32",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b33",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b34",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b35",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b36",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b37",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b38",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b39",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b3a",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b3c",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b3d",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b3e",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b3f",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b40",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b41",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b44",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b45",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b48",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b49",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b4b",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b4c",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b4f",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b50",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b51",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b55",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b5a",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b5c",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b5d",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b5e",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b64",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b6b",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b6e",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b70",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b73",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b74",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b75",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b7c",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b7d",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b7e",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b7f",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b80",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b81",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b83",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b89",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b8b",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b8c",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b8d",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b8f",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1b93",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1ba0",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1ba1",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1ba4",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1bac",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1bad",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1baf",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1bb3",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1bb9",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1bc5",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1bc7",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1bd4",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1be3",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1bfd",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:1bff",
+      "source": "ckb-next"
+    },
+    {
+      "path": "src/daemon/usb.h",
+      "pid": "1b1c:2b0a",
+      "source": "ckb-next"
+    },
+    {
+      "path": "data/devices/roccat-kone-pure.device",
+      "pid": "1e7d:2dbe",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/roccat-kone-pure.device",
+      "pid": "1e7d:2dc2",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/roccat-kone-pure.device",
+      "pid": "1e7d:2dcb",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/roccat-kone-xtd.device",
+      "pid": "1e7d:2e22",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/roccat-kone-emp.device",
+      "pid": "1e7d:2e24",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/etekcity-scroll-alpha.device",
+      "pid": "1ea7:4011",
+      "source": "libratbag"
+    },
+    {
+      "path": "src/meletrix/zoom65/zoom65.json",
+      "pid": "1ea7:8888",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/wuque/tata80/wk/tata80_wk.json",
+      "pid": "2365:0168",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/wuque/tata80/wkl/tata80_wkl.json",
+      "pid": "2365:0169",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/drivers/darmoshark.cpp",
+      "pid": "248a:ff30",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/darmoshark.cpp",
+      "pid": "248a:ff31",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "24ae:0001",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "24ae:1813",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "24ae:4110",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2516:0004",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2516:0015",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2516:0020",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2516:002d",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2516:0042",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2516:0044",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2516:9494",
+      "source": "usbids"
+    },
+    {
+      "path": "data/devices/nubwo-x7-spectrum.device",
+      "pid": "258a:0012",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/glorious-model-d.device",
+      "pid": "258a:0033",
+      "source": "libratbag"
+    },
+    {
+      "path": "data/devices/glorious-model-o.device",
+      "pid": "258a:0036",
+      "source": "libratbag"
+    },
+    {
+      "pid": "25a7:fa7e",
+      "source": "Harkness-local"
+    },
+    {
+      "pid": "25a7:fab0",
+      "source": "Harkness-local"
+    },
+    {
+      "path": "data/devices/gskill-MX-780.device",
+      "pid": "28da:3101",
+      "source": "libratbag"
+    },
+    {
+      "path": "lib/devices/mchose_v9_pro.hpp",
+      "pid": "291d:385d",
+      "source": "HeadsetControl"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2dc8:5006",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2dc8:6000",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2dc8:6001",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2dc8:ab11",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2dc8:ab12",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2dc8:ab20",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "2dc8:ab21",
+      "source": "usbids"
+    },
+    {
+      "path": "lib/devices/fifine_ht6.hpp",
+      "pid": "3142:00c3",
+      "source": "HeadsetControl"
+    },
+    {
+      "pid": "3151:502d",
+      "source": "Harkness-local"
+    },
+    {
+      "path": "src/keychron/q1/ansi_atmega32u4.json",
+      "pid": "3434:0100",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q1/ansi_atmega32u4_encoder.json",
+      "pid": "3434:0101",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q1/iso_atmega32u4.json",
+      "pid": "3434:0102",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q1/iso_atmega32u4_encoder.json",
+      "pid": "3434:0103",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q1/ansi_stm32l432.json",
+      "pid": "3434:0106",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q1/ansi_stm32l432_encoder.json",
+      "pid": "3434:0107",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q1/iso_stm32l432.json",
+      "pid": "3434:0108",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q1/iso_stm32l432_encoder.json",
+      "pid": "3434:0109",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q1/jis_stm32l432.json",
+      "pid": "3434:010a",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q1/jis_stm32l432_encoder.json",
+      "pid": "3434:010b",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q2/ansi.json",
+      "pid": "3434:0110",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q2/ansi_encoder.json",
+      "pid": "3434:0111",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q2/iso.json",
+      "pid": "3434:0112",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q2/iso_encoder.json",
+      "pid": "3434:0113",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q2/jis.json",
+      "pid": "3434:0114",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q2/jis_encoder.json",
+      "pid": "3434:0115",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q3/ansi.json",
+      "pid": "3434:0120",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q3/ansi_encoder.json",
+      "pid": "3434:0121",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q3/iso.json",
+      "pid": "3434:0122",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q3/iso_encoder.json",
+      "pid": "3434:0123",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q3/jis.json",
+      "pid": "3434:0124",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q3/jis_encoder.json",
+      "pid": "3434:0125",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q4/ansi.json",
+      "pid": "3434:0140",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q4/iso.json",
+      "pid": "3434:0142",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q5/ansi.json",
+      "pid": "3434:0150",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q5/ansi_encoder.json",
+      "pid": "3434:0151",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q5/iso.json",
+      "pid": "3434:0152",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q5/iso_encoder.json",
+      "pid": "3434:0153",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q6/ansi.json",
+      "pid": "3434:0160",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q6/ansi_encoder.json",
+      "pid": "3434:0161",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q6/iso.json",
+      "pid": "3434:0162",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q6/iso_encoder.json",
+      "pid": "3434:0163",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q7/ansi.json",
+      "pid": "3434:0170",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q7/iso.json",
+      "pid": "3434:0172",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q8/ansi.json",
+      "pid": "3434:0180",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q8/ansi_encoder.json",
+      "pid": "3434:0181",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q8/iso.json",
+      "pid": "3434:0182",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q8/iso_encoder.json",
+      "pid": "3434:0183",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q9/ansi.json",
+      "pid": "3434:0190",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q9/ansi_encoder.json",
+      "pid": "3434:0191",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q9/iso.json",
+      "pid": "3434:0192",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q9/iso_encoder.json",
+      "pid": "3434:0193",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q10/ansi_encoder.json",
+      "pid": "3434:01a1",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q10/iso_encoder.json",
+      "pid": "3434:01a3",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q65/ansi_encoder.json",
+      "pid": "3434:01b1",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q60/ansi.json",
+      "pid": "3434:01c0",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q12/ansi_encoder.json",
+      "pid": "3434:01d1",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q12/iso_encoder.json",
+      "pid": "3434:01d3",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k2_pro/ansi_rgb.json",
+      "pid": "3434:0220",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k2_pro/iso_rgb.json",
+      "pid": "3434:0221",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k2_pro/ansi_white.json",
+      "pid": "3434:0223",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k2_pro/iso_white.json",
+      "pid": "3434:0224",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k3_pro/ansi_rgb.json",
+      "pid": "3434:0230",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k3_pro/iso_rgb.json",
+      "pid": "3434:0231",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k3_pro/ansi_white.json",
+      "pid": "3434:0233",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k3_pro/iso_white.json",
+      "pid": "3434:0234",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k4_pro/ansi_rgb.json",
+      "pid": "3434:0240",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k4_pro/ansi_white.json",
+      "pid": "3434:0243",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k6_pro/ansi_rgb.json",
+      "pid": "3434:0260",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k6_pro/iso_rgb.json",
+      "pid": "3434:0261",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k6_pro/jis_rgb.json",
+      "pid": "3434:0262",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k6_pro/ansi_white.json",
+      "pid": "3434:0263",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k6_pro/iso_white.json",
+      "pid": "3434:0264",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k7_pro/ansi_rgb.json",
+      "pid": "3434:0270",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k7_pro/ansi_white.json",
+      "pid": "3434:0273",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k8_pro/ansi_rgb.json",
+      "pid": "3434:0280",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k8_pro/iso_rgb.json",
+      "pid": "3434:0281",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k8_pro/jis_rgb.json",
+      "pid": "3434:0282",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k8_pro/ansi_white.json",
+      "pid": "3434:0283",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k8_pro/iso_white.json",
+      "pid": "3434:0284",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k8_pro/jis_white.json",
+      "pid": "3434:0285",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k10_pro/ansi_rgb.json",
+      "pid": "3434:02a0",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/k10_pro/ansi_white.json",
+      "pid": "3434:02a3",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v1/ansi.json",
+      "pid": "3434:0310",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v1/ansi_encoder.json",
+      "pid": "3434:0311",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v1/iso.json",
+      "pid": "3434:0312",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v1/iso_encoder.json",
+      "pid": "3434:0313",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v1/jis.json",
+      "pid": "3434:0314",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v1/jis_encoder.json",
+      "pid": "3434:0315",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v2/anis.json",
+      "pid": "3434:0320",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v2/ansi_encoder.json",
+      "pid": "3434:0321",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v2/iso.json",
+      "pid": "3434:0322",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v2/iso_encoder.json",
+      "pid": "3434:0323",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v2/jis.json",
+      "pid": "3434:0324",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v2/jis_encoder.json",
+      "pid": "3434:0325",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v3/ansi.json",
+      "pid": "3434:0330",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v3/ansi_encoder.json",
+      "pid": "3434:0331",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v3/iso.json",
+      "pid": "3434:0332",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v3/iso_encoder.json",
+      "pid": "3434:0333",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v3/jis.json",
+      "pid": "3434:0334",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v3/jis_encoder.json",
+      "pid": "3434:0335",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v4/ansi.json",
+      "pid": "3434:0340",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v4/iso.json",
+      "pid": "3434:0342",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v5/ansi.json",
+      "pid": "3434:0350",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v5/ansi_encoder.json",
+      "pid": "3434:0351",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v5/iso.json",
+      "pid": "3434:0352",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v5/iso_encoder.json",
+      "pid": "3434:0353",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v6/ansi.json",
+      "pid": "3434:0360",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v6/ansi_encoder.json",
+      "pid": "3434:0361",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v6/iso.json",
+      "pid": "3434:0362",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v6/iso_encoder.json",
+      "pid": "3434:0363",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v7/ansi.json",
+      "pid": "3434:0370",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v7/iso.json",
+      "pid": "3434:0372",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v8/ansi.json",
+      "pid": "3434:0380",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v8/ansi_encoder.json",
+      "pid": "3434:0381",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v8/iso.json",
+      "pid": "3434:0382",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v8/iso_encoder.json",
+      "pid": "3434:0383",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v10/ansi_encoder.json",
+      "pid": "3434:03a1",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/v10/iso_encoder.json",
+      "pid": "3434:03a3",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/s1/ansi_rgb.json",
+      "pid": "3434:0410",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/s1/ansi_white.json",
+      "pid": "3434:0411",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q1_pro/ansi_rgb_knob.json",
+      "pid": "3434:0610",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/keychron/q1_pro/iso_rgb_knob.json",
+      "pid": "3434:0611",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "3554:f505",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "3554:f506",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "3554:f55d",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "3554:f55e",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "3554:f58a",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "3554:f58c",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "3554:f58f",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "3554:f5d5",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "3554:fb43",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "3554:fb44",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drop/sense75/sense75.json",
+      "pid": "359b:0001",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/drivers/ajazz_aula_receivers.cpp",
+      "pid": "363c:ed1c",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "373b:1085",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/atk_bitmouse.cpp",
+      "pid": "373b:1154",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/atk_bitmouse.cpp",
+      "pid": "373b:1155",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/atk_serial.cpp",
+      "pid": "373b:11ca",
+      "source": "BatteryHub"
+    },
+    {
+      "pid": "373b:11cb",
+      "source": "Harkness-local"
+    },
+    {
+      "path": "src/drivers/atk_bitmouse.cpp",
+      "pid": "373b:1216",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/atk_bitmouse.cpp",
+      "pid": "373b:124c",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/atk_bitmouse.cpp",
+      "pid": "373b:124f",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "src/drivers/kysona.cpp",
+      "pid": "373b:1272",
+      "source": "BatteryHub"
+    },
+    {
+      "path": "lib/devices/atk_neptune_n9_v2_ultra.hpp",
+      "pid": "373b:12d6",
+      "source": "HeadsetControl"
+    },
+    {
+      "path": "data/devices/glorious-model-o-eternal.device",
+      "pid": "3794:a000",
+      "source": "libratbag"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:2001",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:2002",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:2003",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:2005",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:2011",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:2100",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:2101",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:2105",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:2106",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:2107",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:2113",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:3010",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:3012",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:3016",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:301a",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:8157",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "413c:8161",
+      "source": "usbids"
+    },
+    {
+      "path": "src/kbdfans/bella_soldered/bella_soldered.json",
+      "pid": "4b42:0007",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/bella/bella_rgb.json",
+      "pid": "4b42:0008",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/bella/bella_rgb_iso.json",
+      "pid": "4b42:0009",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/tiger80/tiger80.json",
+      "pid": "4b42:0011",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/odin/odin_soldered.json",
+      "pid": "4b42:0101",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/odin/odin_rgb.json",
+      "pid": "4b42:0102",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/phaseone/phaseone.json",
+      "pid": "4b42:0103",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd67mkii/kbd67mkiirgb_iso.json",
+      "pid": "4b42:0105",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/baguette66/baguette66rgb.json",
+      "pid": "4b42:0106",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/baguette66/baguette66soldered.json",
+      "pid": "4b42:0107",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd19x/kbd19x.json",
+      "pid": "4b42:0191",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd67mkii/kbd67mkiirgbv1.json",
+      "pid": "4b42:1224",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd67mkii/kbd67mkiirgbv2.json",
+      "pid": "4b42:1225",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd67mkii/kbd67mkiirgbv3.json",
+      "pid": "4b42:1226",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd6x/kbd6x.json",
+      "pid": "4b42:3658",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd75/kbd75rev1.json",
+      "pid": "4b42:6060",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd75/kbd75rev2.json",
+      "pid": "4b42:6061",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd75/kbd75hs.json",
+      "pid": "4b42:6062",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd75/kbd75rgb.json",
+      "pid": "4b42:6063",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd67hotswap/kbd67hotswap.json",
+      "pid": "4b42:6065",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd67rev1/kbd67rev1.json",
+      "pid": "4b42:6066",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd67rev2/kbd67rev2.json",
+      "pid": "4b42:6067",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/maja/maja.json",
+      "pid": "4b42:6068",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/maja_soldered/maja_soldered.json",
+      "pid": "4b42:6069",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/odinmini/odinmini.json",
+      "pid": "4b42:6073",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/bounce/bonce75_soldered.json",
+      "pid": "4b42:7000",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/bounce/bonce75_hotswap.json",
+      "pid": "4b42:7001",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/wuque/ikki68/ikki68.json",
+      "pid": "696b:0003",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/niu_mini/niu_mini.json",
+      "pid": "6e6d:0001",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/wuque/ikki68_aurora/ikki68_aurora.json",
+      "pid": "706b:0011",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/meletrix/zoom65_lite/zoom65_lite.json",
+      "pid": "806c:0005",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/meletrix/zoom75/zoom75.json",
+      "pid": "806d:0006",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/wuque/serneity65/serneity65.json",
+      "pid": "906b:0003",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/wuque/promise87/promise87_ansi.json",
+      "pid": "906d:0005",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/wuque/promise87/promise87_wkl.json",
+      "pid": "906d:0006",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/meletrix/zoom87/zoom87.json",
+      "pid": "906f:0007",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/wuque/creek70/creek70.json",
+      "pid": "916d:0001",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/wuque/mammoth75x/mammoth75x.json",
+      "pid": "a06b:0004",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/kbdfans/kbd67mkii/kbd67mkiisoldered.json",
+      "pid": "a103:0013",
+      "source": "keyboards"
+    },
+    {
+      "path": "src/feker/ik75/ik75.json",
+      "pid": "f2e7:1226",
+      "source": "keyboards"
+    }
+  ],
+  "schema": 1,
+  "sources": {
+    "BatteryHub": {
+      "license": "GPL-3.0",
+      "license_text": "LICENSES/upstream/BatteryHub.txt",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/tree/2c90c5c0b35dce82df7c3b0258453d1f63767e13/"
+    },
+    "Harkness-local": {
+      "license": "No blanket license; Harkness-origin records",
+      "license_text": null
+    },
+    "HeadsetControl": {
+      "license": "GPL-3.0",
+      "license_text": "LICENSES/upstream/HeadsetControl.txt",
+      "url": "https://github.com/Sapd/HeadsetControl/tree/daba7f23f2a831d7c12ed0607d55abdec5b1de40/"
+    },
+    "ckb-next": {
+      "license": "GPL-2.0",
+      "license_text": "LICENSES/upstream/ckb-next.txt",
+      "url": "https://github.com/ckb-next/ckb-next/tree/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/"
+    },
+    "keyboards": {
+      "license": "GPL-3.0",
+      "license_text": "LICENSES/upstream/keyboards.txt",
+      "url": "https://github.com/the-via/keyboards/tree/9a9b0e35ebf2987eea28e195108d9c30ca495a32/"
+    },
+    "libratbag": {
+      "license": "MIT",
+      "license_text": "LICENSES/upstream/libratbag.txt",
+      "url": "https://github.com/libratbag/libratbag/tree/f77322f9c8fa3d6ef27685628a5bed8080954ac9/"
+    },
+    "openrazer": {
+      "license": "GPL-2.0",
+      "license_text": "LICENSES/upstream/openrazer.txt",
+      "url": "https://github.com/openrazer/openrazer/tree/d2ef6275b0a4b8accc30df10993dd0c2ed7f26dd/"
+    },
+    "piper": {
+      "license": "GPL-2.0",
+      "license_text": "LICENSES/upstream/piper.txt",
+      "url": "https://github.com/libratbag/piper/tree/dfc32be18ffa392b269ab42d472562c7e3606f2f/"
+    },
+    "usbids": {
+      "license": "GPL-3.0",
+      "license_text": "LICENSES/upstream/usbids.txt",
+      "url": "https://github.com/usbids/usbids/tree/ccc5a57d84913b05486abf86696d36f7574ba483/"
+    }
+  }
+}

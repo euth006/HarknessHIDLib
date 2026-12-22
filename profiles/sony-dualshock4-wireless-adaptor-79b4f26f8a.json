@@ -1,0 +1,27 @@
+{
+  "id": "sony-dualshock4-wireless-adaptor-79b4f26f8a",
+  "imagem": null,
+  "marca": "Sony",
+  "minimo": "0.0.0",
+  "modelo": "Dualshock4 Wireless Adaptor",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "054c:0ba0",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

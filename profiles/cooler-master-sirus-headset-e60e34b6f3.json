@@ -1,0 +1,27 @@
+{
+  "id": "cooler-master-sirus-headset-e60e34b6f3",
+  "imagem": null,
+  "marca": "Cooler Master",
+  "minimo": "0.0.0",
+  "modelo": "Sirus Headset",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "2516:9494",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

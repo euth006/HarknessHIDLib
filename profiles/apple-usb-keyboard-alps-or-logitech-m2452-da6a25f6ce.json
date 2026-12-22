@@ -1,0 +1,30 @@
+{
+  "id": "apple-usb-keyboard-alps-or-logitech-m2452-da6a25f6ce",
+  "imagem": null,
+  "marca": "Apple",
+  "minimo": "0.0.0",
+  "modelo": "USB Keyboard [Alps or Logitech, M2452]",
+  "revisao": 1,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": "USB Keyboard [Alps or Logitech, M2452]",
+        "pagina": 1,
+        "pid": "05ac:0201",
+        "uso": 6
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida",
+        "iluminacao": "desconhecida",
+        "polling": "desconhecida",
+        "remapeamento": "desconhecida"
+      }
+    }
+  ]
+}
