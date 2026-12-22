@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Elite Keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "03f0:034a",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

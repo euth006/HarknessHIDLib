@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "M-U0007 [Corded Mouse M500]",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c069",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

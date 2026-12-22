@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SteelSeries Rival",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:1384",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -30,13 +31,14 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SteelSeries Rival",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:1392",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -51,13 +53,14 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SteelSeries Rival",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:1394",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -72,13 +75,14 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SteelSeries Rival",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:1710",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -93,13 +97,14 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SteelSeries Rival",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:1712",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -114,13 +119,14 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SteelSeries Rival",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:1714",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -135,13 +141,14 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SteelSeries Rival",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:1716",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -156,13 +163,14 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SteelSeries Rival",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:1718",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -177,13 +185,14 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SteelSeries Rival",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:171a",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -198,13 +207,14 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SteelSeries Rival",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:171c",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

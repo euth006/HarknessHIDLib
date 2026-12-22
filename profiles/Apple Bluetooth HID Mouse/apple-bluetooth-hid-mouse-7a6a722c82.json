@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Bluetooth HID Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "05ac:820b",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

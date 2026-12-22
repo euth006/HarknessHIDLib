@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Digital Media Keyboard 1.0A",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "045e:00b4",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

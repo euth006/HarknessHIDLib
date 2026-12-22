@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": "familias",
+      "familia": "compx",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "experimental",
@@ -30,6 +31,7 @@
     },
     {
       "adaptador": "familias",
+      "familia": "compx",
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",

@@ -13,6 +13,7 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "marsgaming",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",

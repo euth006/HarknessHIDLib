@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Wireless Natural MultiMedia Keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "045e:0063",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -28,13 +29,14 @@
     },
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Wireless Natural MultiMedia Keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "045e:0072",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

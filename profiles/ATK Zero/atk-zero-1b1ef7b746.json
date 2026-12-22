@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": "familias",
+      "familia": "bitmouse-zero",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "experimental",
@@ -30,6 +31,7 @@
     },
     {
       "adaptador": "familias",
+      "familia": "bitmouse-zero",
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",
@@ -51,6 +53,7 @@
     },
     {
       "adaptador": "familias",
+      "familia": "bitmouse-zero",
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",

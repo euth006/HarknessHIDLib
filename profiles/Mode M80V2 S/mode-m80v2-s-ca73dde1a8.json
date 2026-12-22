@@ -13,13 +13,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "via",
       "identificacao": {
         "conexao": null,
         "nivel": "generica",
         "nome": null,
-        "pagina": null,
+        "pagina": 65376,
         "pid": "00de:0082",
-        "uso": null
+        "uso": 97
       },
       "imagem": null,
       "recursos": {

@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Logitech G413",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c33a",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

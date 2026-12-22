@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Wired Keyboard 600",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "045e:0750",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

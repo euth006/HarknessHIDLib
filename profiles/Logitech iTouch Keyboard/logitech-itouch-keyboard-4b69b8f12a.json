@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "iTouch Keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c301",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -28,13 +29,14 @@
     },
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "iTouch Keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c303",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

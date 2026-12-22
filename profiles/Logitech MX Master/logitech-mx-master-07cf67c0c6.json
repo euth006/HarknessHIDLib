@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
-        "conexao": "com_fio",
+        "conexao": "sem_fio",
         "nivel": "generica",
-        "nome": "Logitech MX Master",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:4041",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -30,13 +31,14 @@
     },
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
-        "conexao": "com_fio",
+        "conexao": "sem_fio",
         "nivel": "generica",
-        "nome": "Logitech MX Master",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:4060",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -51,13 +53,14 @@
     },
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
-        "conexao": "com_fio",
+        "conexao": "sem_fio",
         "nivel": "generica",
-        "nome": "Logitech MX Master",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:4071",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -72,13 +75,14 @@
     },
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "bluetooth",
         "nivel": "generica",
-        "nome": "Logitech MX Master",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:b012",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -93,13 +97,14 @@
     },
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "bluetooth",
         "nivel": "generica",
-        "nome": "Logitech MX Master",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:b017",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -114,13 +119,14 @@
     },
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "bluetooth",
         "nivel": "generica",
-        "nome": "Logitech MX Master",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:b01e",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Optical Gaming Mouse [V280]",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "24ae:4110",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

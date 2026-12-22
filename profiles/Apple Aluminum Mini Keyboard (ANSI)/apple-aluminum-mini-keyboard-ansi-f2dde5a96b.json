@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Aluminum Mini Keyboard (ANSI)",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "05ac:021d",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

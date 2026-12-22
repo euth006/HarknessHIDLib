@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "hidpp10",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "G5",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c041",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

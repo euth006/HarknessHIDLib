@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
@@ -30,6 +31,7 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
@@ -51,6 +53,7 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
@@ -72,6 +75,7 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
@@ -93,6 +97,7 @@
     },
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",

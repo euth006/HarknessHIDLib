@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Multimedia Pro Keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "413c:2011",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

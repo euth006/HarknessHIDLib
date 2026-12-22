@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "G19 Gaming Keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c228",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

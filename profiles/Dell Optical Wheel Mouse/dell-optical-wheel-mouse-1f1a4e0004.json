@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Optical Wheel Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "413c:3010",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -30,13 +31,14 @@
     },
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Optical Wheel Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "413c:3012",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

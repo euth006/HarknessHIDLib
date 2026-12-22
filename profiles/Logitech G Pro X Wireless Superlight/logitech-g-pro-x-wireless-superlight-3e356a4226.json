@@ -13,13 +13,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
-        "conexao": "com_fio",
+        "conexao": "sem_fio",
         "nivel": "generica",
-        "nome": "Logitech G Pro X Wireless Superlight",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:4093",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -34,13 +35,14 @@
     },
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Logitech G Pro X Wireless Superlight",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c094",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

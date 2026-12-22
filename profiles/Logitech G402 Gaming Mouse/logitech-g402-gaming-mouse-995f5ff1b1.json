@@ -13,13 +13,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Logitech G402 Gaming Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c07e",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

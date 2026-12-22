@@ -13,13 +13,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
-        "conexao": "com_fio",
+        "conexao": "sem_fio",
         "nivel": "generica",
-        "nome": "Logitech G604",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:4085",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -34,13 +35,14 @@
     },
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "bluetooth",
         "nivel": "generica",
-        "nome": "Logitech G604",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:b024",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

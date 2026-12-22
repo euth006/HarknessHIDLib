@@ -9,8 +9,9 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
-        "conexao": "com_fio",
+        "conexao": "sem_fio",
         "nivel": "generica",
         "nome": null,
         "pagina": null,
@@ -30,6 +31,7 @@
     },
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "bluetooth",
         "nivel": "generica",

@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "roccat-kone-emp",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Roccat Kone EMP",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1e7d:2e24",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": "headsets",
+      "familia": "arctis7",
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",
-        "nome": "Arctis 7",
-        "pagina": 65347,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:1260",
-        "uso": 514
+        "uso": null
       },
       "imagem": null,
       "recursos": {

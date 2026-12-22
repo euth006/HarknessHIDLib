@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "M-U0025-O Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "17ef:6019",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

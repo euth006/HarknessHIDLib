@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "X1200 Optical Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "03f0:0641",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

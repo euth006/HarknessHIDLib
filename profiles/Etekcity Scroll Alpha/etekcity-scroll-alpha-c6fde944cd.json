@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "etekcity",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",

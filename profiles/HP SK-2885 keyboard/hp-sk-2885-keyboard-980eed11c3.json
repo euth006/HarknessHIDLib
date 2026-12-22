@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SK-2885 keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "03f0:0324",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

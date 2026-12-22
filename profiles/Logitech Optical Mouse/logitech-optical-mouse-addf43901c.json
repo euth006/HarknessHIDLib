@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Optical Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c01c",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -30,13 +31,14 @@
     },
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Optical Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c045",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -51,13 +53,14 @@
     },
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Optical Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c05d",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -72,13 +75,14 @@
     },
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Optical Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c06c",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

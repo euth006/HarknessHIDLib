@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "MX500 Optical Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c025",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

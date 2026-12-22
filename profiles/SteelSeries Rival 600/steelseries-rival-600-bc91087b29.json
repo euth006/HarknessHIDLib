@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "steelseries",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "SteelSeries Rival 600",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "1038:1724",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

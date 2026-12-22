@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "G213 Prodigy Gaming Keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c336",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

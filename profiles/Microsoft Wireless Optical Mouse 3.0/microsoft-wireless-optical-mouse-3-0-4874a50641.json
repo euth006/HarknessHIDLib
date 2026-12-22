@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Wireless Optical Mouse 3.0",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "045e:00b9",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

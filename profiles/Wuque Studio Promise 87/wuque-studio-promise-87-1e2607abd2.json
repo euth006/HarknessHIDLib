@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "via",
       "identificacao": {
         "conexao": null,
         "nivel": "generica",
         "nome": null,
-        "pagina": null,
+        "pagina": 65376,
         "pid": "906d:0005",
-        "uso": null
+        "uso": 97
       },
       "imagem": {
         "licenca": "GPL-3.0",
@@ -32,13 +33,14 @@
     },
     {
       "adaptador": null,
+      "familia": "via",
       "identificacao": {
         "conexao": null,
         "nivel": "generica",
         "nome": null,
-        "pagina": null,
+        "pagina": 65376,
         "pid": "906d:0006",
-        "uso": null
+        "uso": 97
       },
       "imagem": {
         "licenca": "GPL-3.0",

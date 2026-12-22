@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": "logitech_hidpp",
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "G502 HERO",
-        "pagina": 65280,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c08b",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

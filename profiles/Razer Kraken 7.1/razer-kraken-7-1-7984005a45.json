@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "razer",
       "identificacao": {
         "conexao": null,
         "nivel": "generica",
@@ -25,6 +26,7 @@
     },
     {
       "adaptador": null,
+      "familia": "razer",
       "identificacao": {
         "conexao": null,
         "nivel": "generica",

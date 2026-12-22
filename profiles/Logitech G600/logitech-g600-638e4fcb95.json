@@ -13,13 +13,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "logitech-g600",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Logitech G600",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c24a",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

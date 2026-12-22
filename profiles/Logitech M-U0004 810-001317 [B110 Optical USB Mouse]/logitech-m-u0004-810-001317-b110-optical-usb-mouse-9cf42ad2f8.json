@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "M-U0004 810-001317 [B110 Optical USB Mouse]",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c05b",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

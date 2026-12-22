@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "ThinkPad Travel Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "17ef:6025",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

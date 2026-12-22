@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
-        "conexao": "com_fio",
+        "conexao": "sem_fio",
         "nivel": "generica",
-        "nome": "Logitech MX Ergo",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:406f",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -30,13 +31,14 @@
     },
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "bluetooth",
         "nivel": "generica",
-        "nome": "Logitech MX Ergo",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:b01d",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

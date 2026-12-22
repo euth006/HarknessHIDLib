@@ -8,7 +8,8 @@
   "schema": 2,
   "variantes": [
     {
-      "adaptador": null,
+      "adaptador": "familias",
+      "familia": "cbmouse",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "experimental",
@@ -29,7 +30,8 @@
       }
     },
     {
-      "adaptador": null,
+      "adaptador": "familias",
+      "familia": "cbmouse",
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",

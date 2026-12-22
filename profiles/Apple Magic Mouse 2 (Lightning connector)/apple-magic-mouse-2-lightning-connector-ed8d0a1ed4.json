@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Magic Mouse 2 (Lightning connector)",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "05ac:0269",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

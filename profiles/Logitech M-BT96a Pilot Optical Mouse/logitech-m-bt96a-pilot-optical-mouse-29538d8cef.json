@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "M-BT96a Pilot Optical Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c03d",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

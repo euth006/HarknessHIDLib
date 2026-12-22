@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": "familias",
+      "familia": "telink",
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",

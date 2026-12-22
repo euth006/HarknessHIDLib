@@ -8,7 +8,8 @@
   "schema": 2,
   "variantes": [
     {
-      "adaptador": null,
+      "adaptador": "logitech_g203",
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "experimental",
@@ -29,7 +30,8 @@
       }
     },
     {
-      "adaptador": null,
+      "adaptador": "logitech_g203",
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "experimental",
@@ -50,7 +52,8 @@
       }
     },
     {
-      "adaptador": null,
+      "adaptador": "logitech_g203",
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "experimental",

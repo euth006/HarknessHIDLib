@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Basic Optical Mouse v2.0",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "045e:00cb",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

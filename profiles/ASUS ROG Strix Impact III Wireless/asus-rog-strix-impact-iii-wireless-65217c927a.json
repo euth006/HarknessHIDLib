@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "asus",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "ASUS ROG Strix Impact III Wireless",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "0b05:1ad7",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

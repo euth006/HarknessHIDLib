@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "asus",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "ASUS ROG Spatha X",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "0b05:1977",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -30,13 +31,14 @@
     },
     {
       "adaptador": null,
+      "familia": "asus",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "ASUS ROG Spatha X",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "0b05:1979",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

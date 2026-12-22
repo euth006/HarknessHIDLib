@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": "familias",
+      "familia": "bitmouse-near",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "experimental",

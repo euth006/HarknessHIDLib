@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "diNovo Edge Keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c714",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

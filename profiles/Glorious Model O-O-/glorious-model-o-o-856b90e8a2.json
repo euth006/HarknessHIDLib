@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "sinowealth",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",

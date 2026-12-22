@@ -14,9 +14,9 @@ aplicativo.
 - `ATTRIBUTION.json`: origem de cada identificador e mapeamento imagem/fonte.
 - `CREDITS.md` e `LICENSES/upstream/`: créditos e textos de licença das fontes.
 
-Dos 1.094 identificadores, 451 têm seletores de correspondência automática;
-os outros 643 são apenas para consulta. Registros sem nome de produto não
-participam da seleção automática.
+Dos 1.094 identificadores, 1.003 são reconhecidos pelo VID/PID da própria
+marca, 54 por um canal HID do fabricante e 28 pelo nome exato do produto. Os
+outros 9 são apenas para consulta.
 
 ## Como encontrar um modelo
 
@@ -35,9 +35,24 @@ ficam na mesma pasta. O campo `pasta` do `index.json` indica onde está cada per
 
 ## Compatibilidade
 
-O Harkness compara VID/PID, tipo, conexão, coleção HID (usage page e usage) e
-nome de produto normalizado. A seleção exige uma única correspondência exata;
-um nome ausente ou divergente não é tratado como curinga. O campo `adaptador`
+O Harkness sempre compara o VID/PID e o tipo. O que falta para confirmar o
+modelo depende da variante em `identificacao`:
+
+- Com `nome`: exige também a conexão, a coleção HID (usage page e usage) e o
+  nome de produto normalizado. Vale para chips vendidos a várias marcas.
+- Sem `nome`, com `pagina` e `uso`: exige esse canal do fabricante, como o
+  canal VIA dos teclados.
+- Sem `nome` nem canal: o VID precisa ser da própria marca, segundo a lista do
+  aplicativo. Nos demais VIDs o registro é só para consulta.
+
+A seleção exige uma única correspondência. O campo `familia` indica o protocolo
+do modelo, e o Harkness escolhe por ele o driver. Uma família que o aplicativo
+ainda não conhece é aceita, e o dispositivo continua no HarknessU, o driver
+genérico. `familia` nula indica que a fonte só traz o nome do produto.
+
+Alguns modelos Logitech sem fio têm o número interno do receptor no lugar do
+PID USB. O Windows mostra apenas o PID do receptor, então esses registros ainda
+não são encontrados automaticamente. O campo `adaptador`
 é apenas um identificador declarativo: este repositório não contém nem carrega
 adaptadores ou drivers.
 

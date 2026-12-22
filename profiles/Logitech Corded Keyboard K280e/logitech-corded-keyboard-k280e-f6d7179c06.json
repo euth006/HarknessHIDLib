@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Corded Keyboard K280e",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c328",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

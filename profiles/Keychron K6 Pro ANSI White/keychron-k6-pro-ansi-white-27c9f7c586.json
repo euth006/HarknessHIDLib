@@ -13,6 +13,7 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "via",
       "identificacao": {
         "conexao": null,
         "nivel": "generica",

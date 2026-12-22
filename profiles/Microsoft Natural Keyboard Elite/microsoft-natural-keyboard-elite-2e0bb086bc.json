@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Natural Keyboard Elite",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "045e:000b",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

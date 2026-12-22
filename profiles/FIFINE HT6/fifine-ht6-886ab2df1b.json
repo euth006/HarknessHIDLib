@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": "headsets",
+      "familia": "ht6",
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",

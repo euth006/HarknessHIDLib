@@ -13,13 +13,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "hidpp10",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Logitech G700",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c06b",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

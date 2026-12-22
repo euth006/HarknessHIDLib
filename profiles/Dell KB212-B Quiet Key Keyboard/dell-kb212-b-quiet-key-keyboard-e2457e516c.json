@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "KB212-B Quiet Key Keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "413c:2107",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

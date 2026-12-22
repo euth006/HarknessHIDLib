@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Extended Keyboard [Mitsumi]",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "05ac:0205",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -28,13 +29,14 @@
     },
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Extended Keyboard [Mitsumi]",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "05ac:0206",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -47,13 +49,14 @@
     },
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Extended Keyboard [Mitsumi]",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "05ac:020c",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

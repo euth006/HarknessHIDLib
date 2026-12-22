@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "hidpp20",
       "identificacao": {
         "conexao": "bluetooth",
         "nivel": "generica",
-        "nome": "Logitech MX Anywhere 3B",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:b02d",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

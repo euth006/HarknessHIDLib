@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "asus",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "ASUSTeK TUF GAMING M3 GEN II",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "0b05:1a9b",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

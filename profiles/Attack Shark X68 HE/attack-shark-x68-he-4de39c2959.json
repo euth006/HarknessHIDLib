@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": "x68",
+      "familia": "attack-shark-x68",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "experimental",

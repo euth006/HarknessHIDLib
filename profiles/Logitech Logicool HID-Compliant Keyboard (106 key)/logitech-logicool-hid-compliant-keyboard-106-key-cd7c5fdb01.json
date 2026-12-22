@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Logicool HID-Compliant Keyboard (106 key)",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "046d:c30f",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

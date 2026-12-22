@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "KU-0316 Keyboard",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "03f0:0024",
-        "uso": 6
+        "uso": null
       },
       "imagem": null,
       "recursos": {

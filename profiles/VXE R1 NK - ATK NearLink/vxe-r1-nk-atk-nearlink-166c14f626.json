@@ -8,7 +8,8 @@
   "schema": 2,
   "variantes": [
     {
-      "adaptador": null,
+      "adaptador": "familias",
+      "familia": "bitmouse-near",
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",

@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": "headsets",
+      "familia": "cloud2",
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",
-        "nome": "Cloud II Wireless",
-        "pagina": 65424,
+        "nome": null,
+        "pagina": null,
         "pid": "03f0:018b",
-        "uso": 771
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -25,13 +26,14 @@
     },
     {
       "adaptador": "headsets",
+      "familia": "cloud2",
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",
-        "nome": "Cloud II Wireless",
-        "pagina": 65424,
+        "nome": null,
+        "pagina": null,
         "pid": "03f0:0696",
-        "uso": 771
+        "uso": null
       },
       "imagem": null,
       "recursos": {

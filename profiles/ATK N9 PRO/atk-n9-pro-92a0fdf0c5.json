@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": "atk",
+      "familia": "soundmai",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "experimental",
@@ -25,6 +26,7 @@
     },
     {
       "adaptador": "atk",
+      "familia": "soundmai",
       "identificacao": {
         "conexao": "sem_fio",
         "nivel": "experimental",

@@ -9,6 +9,7 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "gskill",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",

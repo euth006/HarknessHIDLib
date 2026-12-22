@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "Wireless Intellimouse Explorer 2.0",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "045e:008c",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

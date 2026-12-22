@@ -13,13 +13,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": "asus",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "ASUS ROG Chakram X",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "0b05:1a18",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
@@ -34,13 +35,14 @@
     },
     {
       "adaptador": null,
+      "familia": "asus",
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "ASUS ROG Chakram X",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "0b05:1a1a",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {

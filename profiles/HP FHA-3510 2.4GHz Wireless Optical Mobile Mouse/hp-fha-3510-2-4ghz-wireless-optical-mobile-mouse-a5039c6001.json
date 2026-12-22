@@ -9,13 +9,14 @@
   "variantes": [
     {
       "adaptador": null,
+      "familia": null,
       "identificacao": {
         "conexao": "com_fio",
         "nivel": "generica",
-        "nome": "FHA-3510 2.4GHz Wireless Optical Mobile Mouse",
-        "pagina": 1,
+        "nome": null,
+        "pagina": null,
         "pid": "03f0:8207",
-        "uso": 2
+        "uso": null
       },
       "imagem": null,
       "recursos": {
