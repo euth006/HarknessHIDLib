@@ -1,0 +1,18 @@
+# Histórico da HarknessHIDLib
+
+Gerado a partir de `versoes.json`. O primeiro número é a revisão do índice; o segundo sobe quando mudam
+especificações ou modelos 2D e 3D.
+
+| Versão | Data | Mudança | Conteúdo |
+| --- | --- | --- | --- |
+| 8.1 | 23/12/2026, 16:56 | Recursos de Redragon M719RGB-PRO: modelo 3D | modelos 2D e 3D: 1 novo |
+| 8.0 | 23/12/2026, 00:23 | Revisão 8: Logitech G635 e G733 são headsets | fichas: 2 alteradas |
+| 7.1 | 22/12/2026, 23:20 | Adicionar DPI, botões e taxa de resposta dos mouses | especificações: 332 novas |
+| 7.0 | 22/12/2026, 18:42 | Adicionar desenhos 2D do M719RGB-PRO e do N9 PRO (revisão 7) | fichas: 2 alteradas; imagens: 2 novas |
+| 6.0 | 22/12/2026, 18:27 | Trocar as fotos por desenhos 2D próprios (revisão 6) | fichas: 83 alteradas; imagens: 73 novas, 73 removidas |
+| 5.0 | 22/12/2026, 18:03 | Adicionar imagens, conexao e pagina de cada modelo | fichas: 950 alteradas; imagens: 229 novas, 94 removidas |
+| 4.1 | 22/12/2026, 16:56 | Reconhecer os modelos pela marca e indicar a familia do protocolo | fichas: 950 alteradas |
+| 4.0 | 22/12/2026, 16:33 | Descrever a leitura de bateria do M719 na ficha | fichas: 1 alterada |
+| 3.0 | 22/12/2026, 16:26 | Reconhecer o M719 pelo receptor e o N9 PRO com fio | fichas: 2 alteradas |
+| 2.0 | 22/12/2026, 16:15 | Organizar perfis em pastas com o nome do modelo | organização dos arquivos |
+| 1.0 | 21/12/2026, 21:56 | Publish curated Harkness HID library | fichas: 950 novas; imagens: 94 novas |
