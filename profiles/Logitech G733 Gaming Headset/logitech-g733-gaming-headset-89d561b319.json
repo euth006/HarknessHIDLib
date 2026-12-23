@@ -7,7 +7,7 @@
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G733 Gaming Headset",
-  "revisao": 7,
+  "revisao": 8,
   "schema": 2,
   "variantes": [
     {
@@ -24,12 +24,7 @@
       "imagem": null,
       "recursos": {
         "bateria": "desconhecida",
-        "botoes": "desconhecida",
-        "dpi": "desconhecida",
-        "firmware": "desconhecida",
-        "iluminacao": "desconhecida",
-        "polling": "desconhecida",
-        "remapeamento": "desconhecida"
+        "firmware": "desconhecida"
       }
     },
     {
@@ -46,12 +41,7 @@
       "imagem": null,
       "recursos": {
         "bateria": "desconhecida",
-        "botoes": "desconhecida",
-        "dpi": "desconhecida",
-        "firmware": "desconhecida",
-        "iluminacao": "desconhecida",
-        "polling": "desconhecida",
-        "remapeamento": "desconhecida"
+        "firmware": "desconhecida"
       }
     }
   ]

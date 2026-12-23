@@ -1,6 +1,6 @@
 # Logitech G733 Gaming Headset
 
-**Categoria:** Mouse  
+**Categoria:** Headset  
 **Conexão:** Sem fio  
 **VID:PID:** `046D:0AB5`, `046D:0AFE`
 

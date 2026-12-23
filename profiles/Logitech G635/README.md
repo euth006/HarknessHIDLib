@@ -1,6 +1,6 @@
 # Logitech G635
 
-**Categoria:** Mouse  
+**Categoria:** Headset  
 **Conexão:** USB  
 **VID:PID:** `046D:0A89`
 

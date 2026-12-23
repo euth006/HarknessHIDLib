@@ -9,7 +9,7 @@ aplicativo.
 - `index.json`: índice e hashes dos perfis (schema 2).
 - `profiles/`: 950 perfis com 1.094 identificadores USB de 39 fabricantes, em
   uma pasta com o nome de cada modelo.
-- `especificacoes.json`: DPI, botões e taxa de resposta de 268 dos 396 mouses.
+- `especificacoes.json`: DPI, botões e taxa de resposta de 268 dos 394 mouses.
 - `images/`: 231 imagens PNG, usadas por 401 modelos.
 - `third_party/image_sources/`: desenhos que deram origem às imagens.
 - `ATTRIBUTION.json`: origem de cada identificador e mapeamento imagem/fonte.
