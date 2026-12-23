@@ -4,6 +4,10 @@
 
 **Categoria:** Mouse  
 **Conexão:** USB  
+**DPI:** até 400  
+**Botões:** 4  
 **VID:PID:** `046D:C024`
+
+Especificações: [wikipedia](https://en.wikipedia.org/w/index.php?title=List_of_Logitech_products&oldid=1384625181)
 
 Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx300.svg)

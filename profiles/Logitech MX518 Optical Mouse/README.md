@@ -4,6 +4,9 @@
 
 **Categoria:** Mouse  
 **Conexão:** USB  
+**Botões:** 8  
 **VID:PID:** `046D:C01E`
+
+Especificações: [wikipedia](https://en.wikipedia.org/w/index.php?title=List_of_Logitech_products&oldid=1384625181)
 
 Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx518.svg)

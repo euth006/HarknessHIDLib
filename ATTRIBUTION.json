@@ -8500,6 +8500,17 @@
       "license": "CC-BY-4.0",
       "license_text": "LICENSES/upstream/harkness.txt",
       "url": "https://github.com/euth006/HarknessHIDLib/tree/main/third_party/image_sources/harkness/"
+    },
+    "openmouse": {
+      "license": "AGPL-3.0-or-later",
+      "license_text": "LICENSES/upstream/openmouse.txt",
+      "url": "https://unpkg.com/@openmouse/protocol@0.88.0/"
+    },
+    "wikipedia": {
+      "license": "CC-BY-SA-4.0",
+      "license_text": null,
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Logitech_products&oldid=1384625181"
     }
   }
 }

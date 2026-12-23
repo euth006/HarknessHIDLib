@@ -9,6 +9,7 @@ aplicativo.
 - `index.json`: índice e hashes dos perfis (schema 2).
 - `profiles/`: 950 perfis com 1.094 identificadores USB de 39 fabricantes, em
   uma pasta com o nome de cada modelo.
+- `especificacoes.json`: DPI, botões e taxa de resposta de 268 dos 396 mouses.
 - `images/`: 231 imagens PNG, usadas por 401 modelos.
 - `third_party/image_sources/`: desenhos que deram origem às imagens.
 - `ATTRIBUTION.json`: origem de cada identificador e mapeamento imagem/fonte.
@@ -96,6 +97,41 @@ adaptadores ou drivers.
 Os perfis descrevem capacidades como desconhecidas até confirmação no hardware.
 A validação simulada verifica o formato e os seletores; não comprova
 compatibilidade física com os dispositivos.
+
+## Especificações
+
+`especificacoes.json` guarda, por VID:PID, o que as fontes abertas informam sobre cada
+mouse. Cada valor traz a `fonte` e, quando existe, o `arquivo` de onde saiu. O endereço
+completo é a `url` da fonte seguida do `arquivo`.
+
+```json
+"1038:1384": {
+  "dpi": { "minimo": 50, "maximo": 6500, "passo": 50, "fonte": "libratbag", "arquivo": "data/devices/steelseries-rival.device" },
+  "botoes": { "configuraveis": 6, "fonte": "libratbag", "arquivo": "data/devices/steelseries-rival.device" },
+  "taxa_hz": { "valores": [125, 250, 500, 1000], "fonte": "libratbag", "arquivo": "src/driver-steelseries.c" }
+}
+```
+
+| Dado | Mouses com o dado |
+| --- | ---: |
+| DPI | 248 |
+| Botões | 147 |
+| Taxa de resposta | 148 |
+| Os três | 35 |
+
+- `dpi`: faixa (`minimo`, `maximo`, `passo`) ou lista de `valores`. Só `maximo`
+  indica que a fonte não informa o menor valor.
+- `botoes`: `total` é o número de botões do produto. `configuraveis` é quantos a
+  fonte permite configurar, sem contar o giro da roda nos modelos Corsair.
+- `taxa_hz`: taxas que a fonte oferece. No libratbag e em parte do OpenRazer a lista
+  vale para todos os modelos do mesmo protocolo, e o aparelho pode aceitar outras.
+
+O que a fonte não informa, ou informa com mais de um valor, fica de fora. Não há dados para
+Microsoft, HP, Apple, VXE, Lenovo, Dell e outras marcas menores. Os valores não foram
+conferidos em cada aparelho e não autorizam o aplicativo a gravar nada.
+
+O arquivo é separado das fichas porque o Harkness recusa uma ficha com campos que não
+conhece. Assim, as versões já instaladas continuam funcionando.
 
 ## Leituras
 

@@ -4,6 +4,11 @@
 
 **Categoria:** Mouse  
 **Conexão:** Híbrido: USB e sem fio  
+**DPI:** 200 a 10.000  
+**Botões:** 8  
+**Taxa de resposta:** 125, 250, 500 e 1.000 Hz  
 **VID:PID:** `25A7:FA7E`, `25A7:FAB0`
+
+Especificações: [openmouse](https://unpkg.com/@openmouse/protocol@0.88.0/dist/redragon/m719-pro.js)
 
 Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-redragon-m719rgb-pro.svg)

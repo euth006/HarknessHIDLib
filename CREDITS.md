@@ -16,10 +16,19 @@ das licenças estão em `LICENSES/upstream/`.
 | [Polychromatic](https://github.com/polychromatic/polychromatic/tree/9baaec5e5e210955e0cdc332b26b52e04146fe06/) | `9baaec5e5e210955e0cdc332b26b52e04146fe06` | GPL versão 3 | Imagens SVG e PNG derivados |
 | [Piper](https://github.com/libratbag/piper/tree/dfc32be18ffa392b269ab42d472562c7e3606f2f/) | `dfc32be18ffa392b269ab42d472562c7e3606f2f` | GPL versão 2 | Imagens SVG e PNG derivados |
 | [usbids](https://github.com/usbids/usbids/tree/ccc5a57d84913b05486abf86696d36f7574ba483/) | `ccc5a57d84913b05486abf86696d36f7574ba483` | GPL versão 3 | Identificadores USB |
+| [OpenMouse protocol](https://unpkg.com/@openmouse/protocol@0.88.0/) | versão `0.88.0` do pacote npm | AGPL versão 3 ou posterior | Especificações de três identificadores |
+| [Wikipedia, "List of Logitech products"](https://en.wikipedia.org/w/index.php?title=List_of_Logitech_products&oldid=1384625181) | revisão `1384625181` | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Botões e DPI de mouses Logitech |
 
 Quatro registros de origem Harkness foram preparados localmente. A atribuição
 os identifica como `Harkness-local`; não publica caminhos internos nem código
 do aplicativo. Esses registros não recebem uma licença geral neste repositório.
+
+## Especificações
+
+Os valores de `especificacoes.json` vêm do libratbag, do OpenRazer, do ckb-next, do OpenMouse
+e da Wikipedia. Cada valor indica a fonte. Os da Wikipedia foram escritos pelos
+[autores do artigo](https://en.wikipedia.org/w/index.php?title=List_of_Logitech_products&action=history),
+convertidos da tabela para JSON e ligados aos PIDs à mão. Continuam sob a CC BY-SA 4.0.
 
 ## Imagens
 

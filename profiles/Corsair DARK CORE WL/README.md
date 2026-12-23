@@ -4,6 +4,9 @@
 
 **Categoria:** Mouse  
 **Conexão:** Híbrido: USB, sem fio e Bluetooth  
+**Botões configuráveis:** 9  
 **VID:PID:** `1B1C:1B64`
+
+Especificações: [ckb-next](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp)
 
 Imagem: GPL-2.0 · [origem](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_darkcore.png)

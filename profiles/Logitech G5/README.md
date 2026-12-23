@@ -4,7 +4,10 @@
 
 **Categoria:** Mouse  
 **Conexão:** USB  
+**DPI:** 400, 800, 1.600 e 2.000  
 **VID:PID:** `046D:C041`
+
+Especificações: [libratbag](https://github.com/libratbag/libratbag/blob/f77322f9c8fa3d6ef27685628a5bed8080954ac9/data/devices/logitech-g5.device)
 
 Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g5.svg)
 
@@ -14,6 +17,9 @@ Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHID
 
 **Categoria:** Mouse  
 **Conexão:** USB  
+**DPI:** 400, 800, 1.600 e 2.000  
 **VID:PID:** `046D:C049`
+
+Especificações: [libratbag](https://github.com/libratbag/libratbag/blob/f77322f9c8fa3d6ef27685628a5bed8080954ac9/data/devices/logitech-g5-2007.device)
 
 Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g5-2007.svg)
