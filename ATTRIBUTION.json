@@ -2975,6 +2975,19 @@
       "upstream": [
         "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/ornata_v2_us.svg"
       ]
+    },
+    {
+      "derived_pngs": [
+        "images/3d0e6955faa2d2c2987e042590899125513d6aa26df27b092b7b655c8c467ce9.png"
+      ],
+      "file": "harkness-fifine-am8.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "666a742f2c17036983b75766e094debe5e75d3d4d5b886b726b5fde413f78129",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-fifine-am8.svg"
+      ],
+      "author": "Harkness"
     }
   ],
   "records": [
@@ -3059,6 +3072,11 @@
       "source": "usbids"
     },
     {
+      "path": "github.com/lavrovpy/macmic/pull/6",
+      "pid": "03f0:048c",
+      "source": "web"
+    },
+    {
       "path": "usb.ids",
       "pid": "03f0:050c",
       "source": "usbids"
@@ -3089,14 +3107,29 @@
       "source": "usbids"
     },
     {
+      "path": "github.com/lavrovpy/macmic/pull/6",
+      "pid": "03f0:098c",
+      "source": "web"
+    },
+    {
       "path": "lib/devices/hyperx_cloud_alpha_wireless.hpp",
       "pid": "03f0:098d",
       "source": "HeadsetControl"
     },
     {
+      "path": "github.com/alsa-project/alsa-ucm-conf/blob/master/ucm2/USB-Audio/USB-Audio.conf",
+      "pid": "03f0:0b8b",
+      "source": "web"
+    },
+    {
       "path": "usb.ids",
       "pid": "03f0:0d4a",
       "source": "usbids"
+    },
+    {
+      "path": "github.com/lavrovpy/macmic/pull/6",
+      "pid": "03f0:0f8b",
+      "source": "web"
     },
     {
       "path": "usb.ids",
@@ -5365,8 +5398,23 @@
     },
     {
       "path": "usb.ids",
+      "pid": "0909:001c",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
       "pid": "0951:16c4",
       "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "0951:16df",
+      "source": "usbids"
+    },
+    {
+      "path": "github.com/Ors1mer/QuadcastRGB",
+      "pid": "0951:171f",
+      "source": "web"
     },
     {
       "path": "data/devices/asus-rog-buzzard.device",
@@ -5514,6 +5562,16 @@
       "source": "libratbag"
     },
     {
+      "path": "usb.ids",
+      "pid": "0c60:000b",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "0d8c:0005",
+      "source": "usbids"
+    },
+    {
       "path": "lib/devices/steelseries_arctis_7.hpp",
       "pid": "1038:1260",
       "source": "HeadsetControl"
@@ -5647,6 +5705,16 @@
       "path": "lib/devices/sennheiser_gsp370.hpp",
       "pid": "1395:009a",
       "source": "HeadsetControl"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "14ed:1000",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "14ed:1002",
+      "source": "usbids"
     },
     {
       "path": "README.md",
@@ -6804,6 +6872,11 @@
       "source": "openrazer"
     },
     {
+      "path": "usb.ids",
+      "pid": "1532:0511",
+      "source": "usbids"
+    },
+    {
       "path": "README.md",
       "pid": "1532:0520",
       "source": "openrazer"
@@ -6819,6 +6892,11 @@
       "source": "openrazer"
     },
     {
+      "path": "github.com/openrazer/openrazer/issues/2640",
+      "pid": "1532:056f",
+      "source": "web"
+    },
+    {
       "path": "README.md",
       "pid": "1532:0a24",
       "source": "openrazer"
@@ -6827,6 +6905,81 @@
       "path": "README.md",
       "pid": "1532:0f19",
       "source": "openrazer"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0001",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0002",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0100",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0101",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0120",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0130",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0240",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0241",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0301",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0302",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0303",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0304",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0305",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0310",
+      "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "17a0:0311",
+      "source": "usbids"
     },
     {
       "path": "usb.ids",
@@ -6887,6 +7040,16 @@
       "path": "usb.ids",
       "pid": "17ef:609c",
       "source": "usbids"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "19f7:0001",
+      "source": "usbids"
+    },
+    {
+      "path": "lkml.iu.edu/hypermail/linux/kernel/2401.3/00800.html",
+      "pid": "19f7:0035",
+      "source": "web"
     },
     {
       "path": "src/daemon/usb.h",
@@ -7472,9 +7635,24 @@
       "source": "usbids"
     },
     {
+      "path": "linux-hardware.org/?id=usb%3A3142-00a8",
+      "pid": "3142:00a8",
+      "source": "web"
+    },
+    {
       "path": "lib/devices/fifine_ht6.hpp",
       "pid": "3142:00c3",
       "source": "HeadsetControl"
+    },
+    {
+      "path": "goughlui.com/2024/08/12/review-fifine-ampligame-am8-rgb-usb-xlr-dynamic-mic/",
+      "pid": "3142:a008",
+      "source": "web"
+    },
+    {
+      "path": "github.com/Austrum-lab/fifine-am8",
+      "pid": "3142:a010",
+      "source": "web"
     },
     {
       "pid": "3151:502d",
@@ -8430,6 +8608,11 @@
       "source": "keyboards"
     },
     {
+      "path": "usb.ids",
+      "pid": "a014:b014",
+      "source": "usbids"
+    },
+    {
       "path": "src/wuque/mammoth75x/mammoth75x.json",
       "pid": "a06b:0004",
       "source": "keyboards"
@@ -8438,6 +8621,11 @@
       "path": "src/kbdfans/kbd67mkii/kbd67mkiisoldered.json",
       "pid": "a103:0013",
       "source": "keyboards"
+    },
+    {
+      "path": "usb.ids",
+      "pid": "b58e:9e84",
+      "source": "usbids"
     },
     {
       "path": "src/feker/ik75/ik75.json",
@@ -8511,6 +8699,16 @@
       "license_text": null,
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "url": "https://en.wikipedia.org/w/index.php?title=List_of_Logitech_products&oldid=1384625181"
+    },
+    "web": {
+      "license": "Citation only; public pages that list the USB identifier",
+      "license_text": null,
+      "url": "https://"
+    },
+    "openrgb": {
+      "license": "GPL-2.0-or-later",
+      "license_text": "LICENSES/upstream/openrgb.txt",
+      "url": "https://gitlab.com/CalcProgrammer1/OpenRGB/-/tree/a4d6ce27d8c031390cefa133e18d0257e3b898f2/"
     }
   }
 }

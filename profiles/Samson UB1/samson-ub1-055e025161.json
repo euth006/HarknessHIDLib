@@ -1,0 +1,31 @@
+{
+  "conexoes": [
+    "usb"
+  ],
+  "id": "samson-ub1-055e025161",
+  "imagem": null,
+  "marca": "Samson",
+  "minimo": "0.0.0",
+  "modelo": "UB1",
+  "revisao": 9,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "familia": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "17a0:0101",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

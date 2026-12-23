@@ -1,0 +1,48 @@
+{
+  "conexoes": [
+    "usb"
+  ],
+  "id": "samson-go-mic-54dd2ee0aa",
+  "imagem": null,
+  "marca": "Samson",
+  "minimo": "0.0.0",
+  "modelo": "Go Mic",
+  "revisao": 9,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "familia": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "17a0:0302",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    },
+    {
+      "adaptador": null,
+      "familia": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "17a0:0305",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

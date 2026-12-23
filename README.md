@@ -7,17 +7,18 @@ aplicativo.
 ## Conteúdo
 
 - `index.json`: índice e hashes dos perfis (schema 2).
-- `profiles/`: 950 perfis com 1.094 identificadores USB de 39 fabricantes, em
+- `profiles/`: 980 perfis com 1.129 identificadores USB de 46 fabricantes, em
   uma pasta com o nome de cada modelo.
-- `especificacoes.json`: DPI, botões e taxa de resposta de 268 dos 394 mouses.
-- `images/`: 231 imagens PNG, usadas por 401 modelos.
+- `especificacoes.json`: DPI, botões e taxa de resposta de 268 dos 394 mouses, e zonas
+  de luz de 504 modelos de todos os tipos.
+- `images/`: 232 imagens PNG, usadas por 402 modelos.
 - `third_party/image_sources/`: desenhos que deram origem às imagens.
 - `ATTRIBUTION.json`: origem de cada identificador e mapeamento imagem/fonte.
 - `CREDITS.md` e `LICENSES/upstream/`: créditos e textos de licença das fontes.
 
-Dos 1.094 identificadores, 1.003 são reconhecidos pelo VID/PID da própria
-marca, 54 por um canal HID do fabricante e 28 pelo nome exato do produto. Os
-outros 9 são apenas para consulta.
+Dos 1.129 identificadores, 1.036 são reconhecidos pelo VID/PID da própria
+marca, 54 por um canal HID do fabricante e 27 pelo nome exato do produto. Os
+outros 12 são apenas para consulta.
 
 ## Como encontrar um modelo
 
@@ -46,7 +47,7 @@ Mais de um valor indica um modelo híbrido. Sem o campo, a conexão não é conh
 
 | Conexão | Fichas |
 | --- | ---: |
-| USB | 626 |
+| USB | 656 |
 | Híbrido: USB, sem fio e Bluetooth | 62 |
 | Híbrido: USB e sem fio | 62 |
 | Interno do notebook | 61 |
@@ -63,7 +64,7 @@ Ela descreve o produto e não foi conferida em cada aparelho.
 ## Imagens
 
 As imagens servem para reconhecer o modelo. São desenhos 2D, nunca fotos, e só entram
-com licença que permite publicar, por isso 549 modelos ainda não têm imagem. Modelos da mesma
+com licença que permite publicar, por isso 578 modelos ainda não têm imagem. Modelos da mesma
 linha podem usar o mesmo desenho, como na fonte original. Os desenhos de teclado
 mostram a disposição das teclas, não a cor do produto.
 
@@ -132,6 +133,45 @@ conferidos em cada aparelho e não autorizam o aplicativo a gravar nada.
 
 O arquivo é separado das fichas porque o Harkness recusa uma ficha com campos que não
 conhece. Assim, as versões já instaladas continuam funcionando.
+
+## Zonas de luz
+
+`iluminacao` diz quais luzes o aparelho tem em separado, para o aplicativo poder dar uma cor
+a cada uma. `efeitos_luz` diz que efeitos as fontes oferecem em cada zona. Uma versão antiga do
+Harkness ignora os dois campos.
+
+```json
+"25a7:fa7e": {
+  "iluminacao": {
+    "zonas": [{ "zona": "traseira" }, { "zona": "roda" }],
+    "fonte": "openmouse", "arquivo": "dist/drivers/redragon/m719-pro-hid.js"
+  },
+  "efeitos_luz": {
+    "zonas": { "traseira": ["fixo", "respiracao", "espectro"], "roda": ["fixo", "respiracao"] },
+    "fonte": "openmouse", "arquivo": "dist/drivers/redragon/m719-pro-hid.js"
+  }
+}
+```
+
+| Tipo | Modelos com zonas de luz |
+| --- | ---: |
+| Teclados | 319 de 466 |
+| Mouses | 165 de 394 |
+| Headsets | 10 de 41 |
+| Microfones | 5 de 34 |
+| Controles | 5 de 40 |
+
+Dos 504 modelos, 136 têm mais de uma zona e 319 têm a lista de efeitos.
+
+- `zona`: identificador sem acento, como `logo`, `roda`, `teclas`, `faixa`, `traseira` ou `fones`.
+- `leds`: quantos LEDs a zona tem, quando a fonte informa. `linhas` e `colunas` descrevem a matriz
+  do teclado, que inclui posições sem LED.
+- `cor`: `unica` quando a zona não muda de cor.
+- `zonas_do_aparelho`: a fonte confirma o RGB, mas lê as zonas no próprio aparelho.
+
+A falta do campo não quer dizer que o modelo não tenha luz: só que nenhuma das fontes a descreve.
+As zonas não foram conferidas em cada aparelho e, como os outros dados, não autorizam o
+aplicativo a gravar nada.
 
 ## Leituras
 

@@ -4,6 +4,8 @@
 **Conexão:** Híbrido: USB e sem fio  
 **DPI:** até 26.000  
 **Taxa de resposta:** 125, 500 e 1.000 Hz  
+**Zonas de luz:** Logo e Corpo  
+**Efeitos de luz:** fixo, espectro e onda  
 **VID:PID:** `1532:00DA`
 
 Especificações: [openrazer](https://github.com/openrazer/openrazer/blob/d2ef6275b0a4b8accc30df10993dd0c2ed7f26dd/daemon/openrazer_daemon/hardware/mouse.py)

@@ -6,6 +6,7 @@
 **Conexão:** USB  
 **DPI:** até 16.000  
 **Botões configuráveis:** 17  
+**Zonas de luz:** Frente, Roda, Indicador de DPI, Botões laterais e Logo  
 **VID:PID:** `1B1C:1B3E`
 
 Especificações: [ckb-next](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp) · [ckb-next](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/daemon/usb.c)

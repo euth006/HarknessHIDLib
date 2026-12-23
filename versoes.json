@@ -157,6 +157,29 @@
    },
    "titulo": "Recursos de Redragon M719RGB-PRO: modelo 3D",
    "versao": "8.1"
+  },
+  {
+   "arquivos": {
+    "especificacoes.json": "331f75a01d1e00270c48741f62cf79d726852e77ae6ac01eb158afca6d1dc64a",
+    "index.json": "80e7cb118844301290838faec115e2569a051472340acf667db905dd3e1e2807",
+    "recursos.json": "2c413d0ed741a5c514a9eacafda504192712e169b9c0364c90f4f0dd6c847b3f"
+   },
+   "data": "2026-12-23T19:07:21-03:00",
+   "mudancas": {
+    "especificacoes": {
+     "alterados": 197,
+     "novos": 349
+    },
+    "imagens": {
+     "novos": 1
+    },
+    "perfis": {
+     "alterados": 1,
+     "novos": 30
+    }
+   },
+   "titulo": "Zonas de luz RGB por modelo e 30 microfones",
+   "versao": "9.0"
   }
  ]
 }

@@ -1,0 +1,53 @@
+{
+  "conexoes": [
+    "usb"
+  ],
+  "id": "fifine-ampligame-am8-6e4a0a7aa9",
+  "imagem": {
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-fifine-am8.svg",
+    "sha256": "3d0e6955faa2d2c2987e042590899125513d6aa26df27b092b7b655c8c467ce9"
+  },
+  "marca": "FIFINE",
+  "minimo": "0.0.0",
+  "modelo": "AmpliGame AM8",
+  "revisao": 9,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "familia": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3142:a008",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    },
+    {
+      "adaptador": null,
+      "familia": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "3142:a010",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

@@ -7,6 +7,7 @@
 **DPI:** 90 a 5.670  
 **Botões configuráveis:** 8  
 **Taxa de resposta:** 125, 250, 500 e 1.000 Hz  
+**Zonas de luz:** Luz  
 **VID:PID:** `1038:1369`
 
 Especificações: [libratbag](https://github.com/libratbag/libratbag/blob/f77322f9c8fa3d6ef27685628a5bed8080954ac9/data/devices/steelseries-sensei-raw.device) · [libratbag](https://github.com/libratbag/libratbag/blob/f77322f9c8fa3d6ef27685628a5bed8080954ac9/src/driver-steelseries.c)
