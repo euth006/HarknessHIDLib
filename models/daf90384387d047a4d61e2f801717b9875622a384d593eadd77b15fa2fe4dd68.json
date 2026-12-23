@@ -1,0 +1,147 @@
+{
+  "dimensoes_mm": [
+    63.5,
+    117.0,
+    39.0
+  ],
+  "fidelidade": "generica",
+  "id": "redragon-m719rgb-pro-56f9298256",
+  "marca": "Redragon",
+  "modelo": "M719RGB-PRO",
+  "pecas": [
+    {
+      "material": "MAT_core",
+      "node": "body_core"
+    },
+    {
+      "material": "MAT_shell",
+      "node": "shell_body"
+    },
+    {
+      "material": "MAT_seam",
+      "node": "seams"
+    },
+    {
+      "botao": 1,
+      "material": "MAT_shell",
+      "node": "btn_01_left",
+      "pressao_mm": [
+        0.0,
+        0.0,
+        -0.8
+      ]
+    },
+    {
+      "botao": 2,
+      "material": "MAT_shell",
+      "node": "btn_02_right",
+      "pressao_mm": [
+        0.0,
+        0.0,
+        -0.8
+      ]
+    },
+    {
+      "botao": 7,
+      "material": "MAT_shell",
+      "node": "btn_07_dpi_up",
+      "pressao_mm": [
+        0.0,
+        0.0,
+        -0.6
+      ]
+    },
+    {
+      "botao": 8,
+      "material": "MAT_shell",
+      "node": "btn_08_dpi_down",
+      "pressao_mm": [
+        0.0,
+        0.0,
+        -0.6
+      ]
+    },
+    {
+      "botao": 4,
+      "material": "MAT_shell",
+      "node": "btn_04_forward",
+      "pressao_mm": [
+        0.6,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "botao": 5,
+      "material": "MAT_shell",
+      "node": "btn_05_back",
+      "pressao_mm": [
+        0.6,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "botao": 6,
+      "material": "MAT_shell",
+      "node": "btn_06_fire",
+      "pressao_mm": [
+        0.6,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "material": "MAT_rgb_strip",
+      "node": "rgb_strip",
+      "zona_rgb": "strip"
+    },
+    {
+      "material": "MAT_shell",
+      "node": "grip_left"
+    },
+    {
+      "material": "MAT_shell",
+      "node": "grip_right"
+    },
+    {
+      "material": "MAT_rgb_logo",
+      "node": "rgb_logo",
+      "zona_rgb": "logo"
+    },
+    {
+      "material": "MAT_shell",
+      "node": "usb_lip"
+    },
+    {
+      "material": "MAT_port",
+      "node": "usb_port"
+    },
+    {
+      "botao": 3,
+      "giro": [
+        1,
+        0,
+        0
+      ],
+      "material": "MAT_rgb_wheel",
+      "node": "btn_03_wheel",
+      "pressao_mm": [
+        0.0,
+        0.0,
+        -0.6
+      ],
+      "zona_rgb": "wheel"
+    },
+    {
+      "material": "MAT_core",
+      "node": "wheel_hub"
+    }
+  ],
+  "referencias": [],
+  "schema": 1,
+  "tipo": "mouse",
+  "triangulos": 33713,
+  "unidade": "m",
+  "vista": "topo"
+}

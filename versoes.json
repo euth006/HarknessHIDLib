@@ -1,0 +1,162 @@
+{
+ "schema": 1,
+ "versoes": [
+  {
+   "arquivos": {
+    "index.json": "d9ae3daf6e0869da9e68da6522051c629fca6f3e8ca1a041156b5ea1801d03fd"
+   },
+   "data": "2026-12-21T21:56:07-03:00",
+   "mudancas": {
+    "imagens": {
+     "novos": 94
+    },
+    "perfis": {
+     "novos": 950
+    }
+   },
+   "titulo": "Publish curated Harkness HID library",
+   "versao": "1.0"
+  },
+  {
+   "arquivos": {
+    "index.json": "984bec114f1a66cf8665995c184c31a5285d8e8b0bbeff9867cdd64c42a57519"
+   },
+   "data": "2026-12-22T16:15:54-03:00",
+   "mudancas": {},
+   "titulo": "Organizar perfis em pastas com o nome do modelo",
+   "versao": "2.0"
+  },
+  {
+   "arquivos": {
+    "index.json": "f26db720263c0caa24defa6d74c7a0c1368219b9b8d9622836be2c43516afe23"
+   },
+   "data": "2026-12-22T16:26:16-03:00",
+   "mudancas": {
+    "perfis": {
+     "alterados": 2
+    }
+   },
+   "titulo": "Reconhecer o M719 pelo receptor e o N9 PRO com fio",
+   "versao": "3.0"
+  },
+  {
+   "arquivos": {
+    "index.json": "1787b17524b6796d42b951690d3b2d1a321107a745befe38c3b8e753b25c9b5b"
+   },
+   "data": "2026-12-22T16:33:07-03:00",
+   "mudancas": {
+    "perfis": {
+     "alterados": 1
+    }
+   },
+   "titulo": "Descrever a leitura de bateria do M719 na ficha",
+   "versao": "4.0"
+  },
+  {
+   "arquivos": {
+    "index.json": "191abd7a98e879dfe4918b8c2176c920b38ffbf46bbba14233cf7a23a5d5a9c9"
+   },
+   "data": "2026-12-22T16:56:43-03:00",
+   "mudancas": {
+    "perfis": {
+     "alterados": 950
+    }
+   },
+   "titulo": "Reconhecer os modelos pela marca e indicar a familia do protocolo",
+   "versao": "4.1"
+  },
+  {
+   "arquivos": {
+    "index.json": "7741d135509647e5921fb8e919cf0bf1d7e1c2f0d14f91ba2360ac4dde990f7e"
+   },
+   "data": "2026-12-22T18:03:34-03:00",
+   "mudancas": {
+    "imagens": {
+     "novos": 229,
+     "removidos": 94
+    },
+    "perfis": {
+     "alterados": 950
+    }
+   },
+   "titulo": "Adicionar imagens, conexao e pagina de cada modelo",
+   "versao": "5.0"
+  },
+  {
+   "arquivos": {
+    "index.json": "1a860d2d832aa6f3e7b57dd5c512c319b8973069cc937d1e8632c97778184d19"
+   },
+   "data": "2026-12-22T18:27:24-03:00",
+   "mudancas": {
+    "imagens": {
+     "novos": 73,
+     "removidos": 73
+    },
+    "perfis": {
+     "alterados": 83
+    }
+   },
+   "titulo": "Trocar as fotos por desenhos 2D próprios (revisão 6)",
+   "versao": "6.0"
+  },
+  {
+   "arquivos": {
+    "index.json": "de805f5c1f4b4c5d3461e1a527b565b7581f63dc4e4c68978bf42fb9c1907d08"
+   },
+   "data": "2026-12-22T18:42:38-03:00",
+   "mudancas": {
+    "imagens": {
+     "novos": 2
+    },
+    "perfis": {
+     "alterados": 2
+    }
+   },
+   "titulo": "Adicionar desenhos 2D do M719RGB-PRO e do N9 PRO (revisão 7)",
+   "versao": "7.0"
+  },
+  {
+   "arquivos": {
+    "especificacoes.json": "6a8236b980fe40e297138df6bf01d7ac5436c707f250ca448cb8fe87e6a66d9f",
+    "index.json": "de805f5c1f4b4c5d3461e1a527b565b7581f63dc4e4c68978bf42fb9c1907d08"
+   },
+   "data": "2026-12-22T23:20:41-03:00",
+   "mudancas": {
+    "especificacoes": {
+     "novos": 332
+    }
+   },
+   "titulo": "Adicionar DPI, botões e taxa de resposta dos mouses",
+   "versao": "7.1"
+  },
+  {
+   "arquivos": {
+    "especificacoes.json": "6a8236b980fe40e297138df6bf01d7ac5436c707f250ca448cb8fe87e6a66d9f",
+    "index.json": "d85854f231147f26891b9211f179a3072b3e7c5ac0e44dab980a515e268b76c2"
+   },
+   "data": "2026-12-23T00:23:54-03:00",
+   "mudancas": {
+    "perfis": {
+     "alterados": 2
+    }
+   },
+   "titulo": "Revisão 8: Logitech G635 e G733 são headsets",
+   "versao": "8.0"
+  },
+  {
+   "arquivos": {
+    "especificacoes.json": "6a8236b980fe40e297138df6bf01d7ac5436c707f250ca448cb8fe87e6a66d9f",
+    "index.json": "d85854f231147f26891b9211f179a3072b3e7c5ac0e44dab980a515e268b76c2",
+    "recursos.json": "2c413d0ed741a5c514a9eacafda504192712e169b9c0364c90f4f0dd6c847b3f"
+   },
+   "data": "2026-12-23T16:56:29-03:00",
+   "mudancas": {
+    "recursos": {
+     "novos": 1
+    }
+   },
+   "titulo": "Recursos de Redragon M719RGB-PRO: modelo 3D",
+   "versao": "8.1"
+  }
+ ]
+}

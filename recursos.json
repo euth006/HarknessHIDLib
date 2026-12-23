@@ -1,0 +1,28 @@
+{
+  "modelos": {
+    "redragon-m719rgb-pro-56f9298256": {
+      "atualizado": "2026-12-23",
+      "marca": "Redragon",
+      "modelo": "M719RGB-PRO",
+      "modelo3d": {
+        "autor": "Harkness, a partir de gihuder",
+        "glb": {
+          "arquivo": "models/68705d155e18e4ce0ef47133ec448d1ba9eb8301b441649f9dd90e98eddd4c39.glb",
+          "bytes": 773404,
+          "sha256": "68705d155e18e4ce0ef47133ec448d1ba9eb8301b441649f9dd90e98eddd4c39"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Forma observada no modelo \"Pearl Prism Gaming Mouse\" (https://www.meshy.ai/s/bkSVBr), feito por IA; malha refeita do zero pelo Harkness",
+        "pecas": {
+          "arquivo": "models/daf90384387d047a4d61e2f801717b9875622a384d593eadd77b15fa2fe4dd68.json",
+          "bytes": 2437,
+          "sha256": "daf90384387d047a4d61e2f801717b9875622a384d593eadd77b15fa2fe4dd68"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    }
+  },
+  "schema": 1
+}
