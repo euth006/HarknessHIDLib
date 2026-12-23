@@ -1,0 +1,31 @@
+{
+  "conexoes": [
+    "usb"
+  ],
+  "id": "blue-yeti-77317fe6f2",
+  "imagem": null,
+  "marca": "Blue",
+  "minimo": "0.0.0",
+  "modelo": "Yeti",
+  "revisao": 9,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "familia": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "b58e:9e84",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

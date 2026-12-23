@@ -1,0 +1,31 @@
+{
+  "conexoes": [
+    "usb"
+  ],
+  "id": "razer-seiren-x-499b3e3112",
+  "imagem": null,
+  "marca": "Razer",
+  "minimo": "0.0.0",
+  "modelo": "Seiren X",
+  "revisao": 9,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "familia": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "1532:0511",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

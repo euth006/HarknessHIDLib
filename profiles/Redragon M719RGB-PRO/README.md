@@ -7,8 +7,10 @@
 **DPI:** 200 a 10.000  
 **Botões:** 8  
 **Taxa de resposta:** 125, 250, 500 e 1.000 Hz  
+**Zonas de luz:** Traseira e Roda  
+**Efeitos de luz:** fixo, respiração e espectro  
 **VID:PID:** `25A7:FA7E`, `25A7:FAB0`
 
-Especificações: [openmouse](https://unpkg.com/@openmouse/protocol@0.88.0/dist/redragon/m719-pro.js)
+Especificações: [openmouse](https://unpkg.com/@openmouse/protocol@0.88.0/dist/redragon/m719-pro.js) · [openmouse](https://unpkg.com/@openmouse/protocol@0.88.0/dist/drivers/redragon/m719-pro-hid.js)
 
 Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-redragon-m719rgb-pro.svg)

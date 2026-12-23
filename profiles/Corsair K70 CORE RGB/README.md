@@ -4,6 +4,9 @@
 
 **Categoria:** Teclado  
 **Conexão:** USB  
+**Zonas de luz:** Teclas  
 **VID:PID:** `1B1C:2B0A`
+
+Especificações: [ckb-next](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp)
 
 Imagem: GPL-2.0 · [origem](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp)

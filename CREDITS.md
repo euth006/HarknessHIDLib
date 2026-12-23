@@ -13,11 +13,15 @@ das licenças estão em `LICENSES/upstream/`.
 | [VIA keyboards](https://github.com/the-via/keyboards/tree/9a9b0e35ebf2987eea28e195108d9c30ca495a32/) | `9a9b0e35ebf2987eea28e195108d9c30ca495a32` | GPL versão 3 | Dados de teclados e diagramas SVG derivados |
 | [libratbag](https://github.com/libratbag/libratbag/tree/f77322f9c8fa3d6ef27685628a5bed8080954ac9/) | `f77322f9c8fa3d6ef27685628a5bed8080954ac9` | MIT | Identificadores e registros de dispositivos |
 | [OpenRazer](https://github.com/openrazer/openrazer/tree/d2ef6275b0a4b8accc30df10993dd0c2ed7f26dd/) | `d2ef6275b0a4b8accc30df10993dd0c2ed7f26dd` | GPL versão 2 | Dados de dispositivos |
+| [OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB/-/tree/a4d6ce27d8c031390cefa133e18d0257e3b898f2/) | `a4d6ce27d8c031390cefa133e18d0257e3b898f2` | GPL versão 2 ou posterior | Zonas de luz, número de LEDs e tamanho das matrizes |
 | [Polychromatic](https://github.com/polychromatic/polychromatic/tree/9baaec5e5e210955e0cdc332b26b52e04146fe06/) | `9baaec5e5e210955e0cdc332b26b52e04146fe06` | GPL versão 3 | Imagens SVG e PNG derivados |
 | [Piper](https://github.com/libratbag/piper/tree/dfc32be18ffa392b269ab42d472562c7e3606f2f/) | `dfc32be18ffa392b269ab42d472562c7e3606f2f` | GPL versão 2 | Imagens SVG e PNG derivados |
 | [usbids](https://github.com/usbids/usbids/tree/ccc5a57d84913b05486abf86696d36f7574ba483/) | `ccc5a57d84913b05486abf86696d36f7574ba483` | GPL versão 3 | Identificadores USB |
 | [OpenMouse protocol](https://unpkg.com/@openmouse/protocol@0.88.0/) | versão `0.88.0` do pacote npm | AGPL versão 3 ou posterior | Especificações de três identificadores |
 | [Wikipedia, "List of Logitech products"](https://en.wikipedia.org/w/index.php?title=List_of_Logitech_products&oldid=1384625181) | revisão `1384625181` | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Botões e DPI de mouses Logitech |
+
+Os identificadores de alguns microfones vieram de páginas públicas, citadas uma a uma em
+`ATTRIBUTION.json` com a origem `web`. Delas só foram usados o identificador e o nome do produto.
 
 Quatro registros de origem Harkness foram preparados localmente. A atribuição
 os identifica como `Harkness-local`; não publica caminhos internos nem código
@@ -30,6 +34,16 @@ e da Wikipedia. Cada valor indica a fonte. Os da Wikipedia foram escritos pelos
 [autores do artigo](https://en.wikipedia.org/w/index.php?title=List_of_Logitech_products&action=history),
 convertidos da tabela para JSON e ligados aos PIDs à mão. Continuam sob a CC BY-SA 4.0.
 
+As zonas de luz e os efeitos vêm do OpenRGB, do OpenRazer, do ckb-next, do VIA keyboards, do libratbag
+e do OpenMouse. Só foram usados fatos: quais zonas existem, quantos LEDs têm e que efeitos o programa oferece.
+Para seis aparelhos que essas fontes não descrevem, a informação foi lida no
+[manual do Logitech G635](https://www.manualslib.com/manual/1567429/Logitech-G635.html) e nas páginas do
+[Logitech G733](https://logitechg.com/en-sa/products/gaming-audio/g733-rgb-wireless-headset.html), do
+[FIFINE A8](https://fifinemicrophone.com/collections/microphones/products/fifine-ampligame-a8-microphone),
+do [AM8](https://fifinemicrophone.com/collections/microphones/products/fifine-ampligame-am8-microphone),
+do [HT6](https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-ht6-wireless-headset) e do
+[Razer Seiren V3 Chroma](https://www.razer.com/streaming-microphones/razer-seiren-v3-chroma). Nenhum texto foi copiado.
+
 ## Imagens
 
 Cada PNG é uma versão reduzida de um arquivo mantido em `third_party/image_sources/`.
@@ -40,7 +54,7 @@ Cada PNG é uma versão reduzida de um arquivo mantido em `third_party/image_sou
 - **ckb-next** (GPL versão 2): contornos de mouses Corsair e desenhos de teclados
   gerados a partir da posição das teclas em `src/gui/keymap.cpp`.
 - **VIA keyboards** (GPL versão 3): desenhos gerados a partir do layout de cada teclado.
-- **Harkness** (CC BY 4.0): 75 desenhos 2D feitos do zero para 85 modelos, em
+- **Harkness** (CC BY 4.0): 76 desenhos 2D feitos do zero para 86 modelos, em
   `third_party/image_sources/harkness/`. Não contêm fotos nem logotipos.
 
 Este inventário é atribuição por origem, não uma licença abrangente para o

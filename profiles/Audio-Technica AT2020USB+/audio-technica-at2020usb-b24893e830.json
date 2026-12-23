@@ -1,0 +1,31 @@
+{
+  "conexoes": [
+    "usb"
+  ],
+  "id": "audio-technica-at2020usb-b24893e830",
+  "imagem": null,
+  "marca": "Audio-Technica",
+  "minimo": "0.0.0",
+  "modelo": "AT2020USB+",
+  "revisao": 9,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "familia": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "0909:001c",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

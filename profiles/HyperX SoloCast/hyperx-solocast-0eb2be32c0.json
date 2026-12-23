@@ -1,0 +1,31 @@
+{
+  "conexoes": [
+    "usb"
+  ],
+  "id": "hyperx-solocast-0eb2be32c0",
+  "imagem": null,
+  "marca": "HyperX",
+  "minimo": "0.0.0",
+  "modelo": "SoloCast",
+  "revisao": 9,
+  "schema": 2,
+  "variantes": [
+    {
+      "adaptador": null,
+      "familia": null,
+      "identificacao": {
+        "conexao": "com_fio",
+        "nivel": "generica",
+        "nome": null,
+        "pagina": null,
+        "pid": "03f0:0b8b",
+        "uso": null
+      },
+      "imagem": null,
+      "recursos": {
+        "bateria": "desconhecida",
+        "firmware": "desconhecida"
+      }
+    }
+  ]
+}

@@ -5,6 +5,7 @@
 **Categoria:** Mouse  
 **Conexão:** Híbrido: USB, sem fio e Bluetooth  
 **Botões configuráveis:** 8  
+**Zonas de luz:** Roda, Botões laterais (3 LEDs), Lateral, Logo e Indicador de DPI (4 LEDs)  
 **VID:PID:** `1B1C:1B81`
 
 Especificações: [ckb-next](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp)
