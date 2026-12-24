@@ -6,14 +6,15 @@
   ],
   "id": "logitech-mx-vertical-37ca483582",
   "imagem": {
-    "licenca": "GPL-2.0",
-    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-vertical.svg",
-    "sha256": "322c60bf5967002c52a0a32221bfcb1867e11ff94339d28ed107071504bb724b"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx-vertical.svg",
+    "sha256": "d87b84424c10dd220bd53fba98812bef9d622cebfd0034e95a2f688f5c309ce0"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "MX Vertical",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

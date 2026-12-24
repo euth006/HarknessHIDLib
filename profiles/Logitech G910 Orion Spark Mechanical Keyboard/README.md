@@ -1,6 +1,6 @@
 # Logitech G910 Orion Spark Mechanical Keyboard
 
-<img src="../../images/321a72dcad0f07ad18ca724ca95213b2b8ad4f79dc61829deb316eb22ee586e3.png" alt="Logitech G910 Orion Spark Mechanical Keyboard" width="360">
+<img src="../../images/d240b59f606872e14452c70a7ac50b45a0408f5c789c812bdf7c1aecd5fb57c8.png" alt="Logitech G910 Orion Spark Mechanical Keyboard" width="360">
 
 **Categoria:** Teclado  
 **Conexão:** USB  

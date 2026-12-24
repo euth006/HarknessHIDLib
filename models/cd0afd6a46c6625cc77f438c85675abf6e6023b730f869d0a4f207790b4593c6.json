@@ -1,0 +1,199 @@
+{
+ "credito": "forma gerada no Tripo e refeita em peças para o Harkness",
+ "dimensoes_mm": [
+  76.6,
+  116.5,
+  39.2
+ ],
+ "fidelidade": "aproximada",
+ "id": "corsair-m65-rgb-elite-0c01a6e29f",
+ "marca": "Corsair",
+ "modelo": "M65 RGB ELITE",
+ "pecas": [
+  {
+   "acabamento": "acetinado",
+   "cor": "#dcdddd",
+   "material": "MAT_acetinado_dcdddd",
+   "node": "shell_body"
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 1,
+   "cor": "#dcdddd",
+   "material": "MAT_acetinado_dcdddd",
+   "node": "btn_01_left",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 2,
+   "cor": "#dcdddd",
+   "material": "MAT_acetinado_dcdddd",
+   "node": "btn_02_right",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#2b2c2f",
+   "material": "MAT_fosco_2b2c2f",
+   "node": "side_left"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#2b2c2f",
+   "material": "MAT_fosco_2b2c2f",
+   "node": "side_right"
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#a9acb0",
+   "material": "MAT_acetinado_a9acb0",
+   "node": "frame"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#2b2c2f",
+   "material": "MAT_fosco_2b2c2f",
+   "node": "side_left_front"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#141517",
+   "material": "MAT_fosco_141517",
+   "node": "body_core"
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#141517",
+   "material": "MAT_brilhante_141517",
+   "node": "strip_center"
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 4,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_04_back",
+   "nome": "Voltar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 5,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_05_forward",
+   "nome": "Avançar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 8,
+   "cor": "#7a1216",
+   "material": "MAT_acetinado_7a1216",
+   "node": "btn_08_sniper",
+   "nome": "Mira",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "brilhante",
+   "botao": 6,
+   "cor": "#1c1d1f",
+   "material": "MAT_brilhante_1c1d1f",
+   "node": "btn_06_dpi_up",
+   "nome": "DPI +",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "brilhante",
+   "botao": 7,
+   "cor": "#1c1d1f",
+   "material": "MAT_brilhante_1c1d1f",
+   "node": "btn_07_dpi_down",
+   "nome": "DPI −",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "borracha",
+   "cor": "#0e0e0f",
+   "material": "MAT_borracha_0e0e0f",
+   "node": "cable"
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 3,
+   "cor": "#1f2022",
+   "giro": [
+    1,
+    0,
+    0
+   ],
+   "material": "MAT_borracha_1f2022",
+   "node": "btn_03_wheel",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "material": "MAT_rgb_wheel",
+   "node": "rgb_wheel",
+   "zona_rgb": "wheel"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "wheel_well"
+  },
+  {
+   "material": "MAT_rgb_logo",
+   "node": "rgb_logo",
+   "zona_rgb": "logo"
+  },
+  {
+   "material": "MAT_rgb_dpi",
+   "node": "rgb_dpi",
+   "zona_rgb": "dpi"
+  }
+ ],
+ "referencias": [
+  {
+   "origem": "Malha gerada por IA no Tripo v3.1 a partir de vistas de referência e refeita em peças pelo Harkness"
+  }
+ ],
+ "schema": 1,
+ "tipo": "mouse",
+ "triangulos": 33982,
+ "unidade": "m",
+ "vista": "topo"
+}

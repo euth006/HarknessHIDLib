@@ -4,14 +4,15 @@
   ],
   "id": "logitech-gaming-mouse-g102-g103-g203-f0da258a17",
   "imagem": {
-    "licenca": "GPL-2.0",
-    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g-pro.svg",
-    "sha256": "7c1e50478986277f1633c663eccc0c67198b1e50b8adc796e50fecd6b9f41795"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g203.svg",
+    "sha256": "eda2e1d03a983574320e0ecb05f5e0a13b68d0ad6801fedf6a2bc1f4732ef4ab"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "Gaming Mouse G102/G103/G203",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

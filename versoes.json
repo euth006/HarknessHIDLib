@@ -180,6 +180,28 @@
    },
    "titulo": "Zonas de luz RGB por modelo e 30 microfones",
    "versao": "9.0"
+  },
+  {
+   "arquivos": {
+    "especificacoes.json": "331f75a01d1e00270c48741f62cf79d726852e77ae6ac01eb158afca6d1dc64a",
+    "index.json": "15368a1be64acaa85f0c963b7b90350080a1d8f3ee2c73aa160b832d6931e12b",
+    "recursos.json": "02bc121d05e11009f1acc588c0ae43acf3c37d7cd4d857504949d1490c3d0e8a"
+   },
+   "data": "2026-12-24T06:58:17-03:00",
+   "mudancas": {
+    "imagens": {
+     "novos": 37,
+     "removidos": 21
+    },
+    "perfis": {
+     "alterados": 58
+    },
+    "recursos": {
+     "novos": 21
+    }
+   },
+   "titulo": "21 mouses em 3D, 30 desenhos 2D novos e logos das marcas",
+   "versao": "10.0"
   }
  ]
 }

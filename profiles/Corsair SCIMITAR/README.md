@@ -1,6 +1,6 @@
 # Corsair SCIMITAR
 
-<img src="../../images/340c29002150aaec7b063dd50f64ed38872d8e866c2345bd8b832597fc9c9162.png" alt="Corsair SCIMITAR" width="360">
+<img src="../../images/9fc97c4ab702db49c41315a580a15c34d7d3d9ae579d376b6bc740146ae9ba08.png" alt="Corsair SCIMITAR" width="360">
 
 **Categoria:** Mouse  
 **Conexão:** USB  
@@ -11,4 +11,4 @@
 
 Especificações: [ckb-next](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp) · [ckb-next](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/daemon/usb.c)
 
-Imagem: GPL-2.0 · [origem](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_scimitar.png)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-scimitar.svg)

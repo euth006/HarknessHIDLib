@@ -11,7 +11,8 @@ aplicativo.
   uma pasta com o nome de cada modelo.
 - `especificacoes.json`: DPI, botões e taxa de resposta de 268 dos 394 mouses, e zonas
   de luz de 504 modelos de todos os tipos.
-- `images/`: 232 imagens PNG, usadas por 402 modelos.
+- `images/`: 248 imagens PNG, usadas por 417 modelos.
+- `models/` e `recursos.json`: modelos 3D de 22 mouses, em GLB, com a lista de peças de cada um.
 - `third_party/image_sources/`: desenhos que deram origem às imagens.
 - `ATTRIBUTION.json`: origem de cada identificador e mapeamento imagem/fonte.
 - `CREDITS.md` e `LICENSES/upstream/`: créditos e textos de licença das fontes.
@@ -64,13 +65,24 @@ Ela descreve o produto e não foi conferida em cada aparelho.
 ## Imagens
 
 As imagens servem para reconhecer o modelo. São desenhos 2D, nunca fotos, e só entram
-com licença que permite publicar, por isso 578 modelos ainda não têm imagem. Modelos da mesma
+com licença que permite publicar, por isso 563 modelos ainda não têm imagem. Modelos da mesma
 linha podem usar o mesmo desenho, como na fonte original. Os desenhos de teclado
 mostram a disposição das teclas, não a cor do produto.
 
 Os desenhos próprios do Harkness são brancos e cinza-claros, um para cada aparelho,
-com a posição real dos botões e das teclas. Para sugerir um desenho, envie um SVG feito
-por você, sem foto, logotipo ou arte do fabricante, e informe o autor e a licença.
+com a posição real dos botões e das teclas. Alguns trazem a logo da marca, só para
+identificar o produto. Para sugerir um desenho, envie um SVG feito
+por você, sem foto nem arte do fabricante, e informe o autor e a licença.
+
+## Modelos 3D
+
+`recursos.json` liga o identificador da ficha a dois arquivos de `models/`, com o SHA-256 de cada um:
+
+- `glb`: o modelo, em metros, com botões, roda e zonas de luz em peças separadas.
+- `pecas`: o nome de cada peça, o número do botão, o quanto ele afunda e a zona de luz.
+
+São 22 mouses da ATK, Attack Shark, Corsair, Logitech, Razer, Redragon e VXE. O selo `aproximado` avisa que
+a forma pode diferir do produto. Eles não foram conferidos em aparelhos reais. O campo `licenca` vale para cada modelo.
 
 ## Compatibilidade
 
@@ -207,7 +219,7 @@ As entradas e imagens derivadas mantêm as licenças das respectivas fontes.
 Os avisos completos estão em `LICENSES/upstream/`; a atribuição por registro e
 por imagem está em `ATTRIBUTION.json`. Os arquivos de origem das imagens também estão
 incluídos. **Não há uma licença geral que substitua as licenças por origem.** Do material
-original da Harkness, apenas os desenhos 2D têm licença própria (CC BY 4.0). Consulte
+original da Harkness, apenas os desenhos 2D e os modelos 3D têm licença própria (CC BY 4.0), que não cobre as logos. Consulte
 [`CREDITS.md`](CREDITS.md) antes de reutilizar qualquer conteúdo.
 
 ## Privacidade

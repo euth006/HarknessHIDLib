@@ -4,14 +4,15 @@
   ],
   "id": "razer-mamba-elite-wired-23c236c2f9",
   "imagem": {
-    "licenca": "GPL-3.0",
-    "origem": "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/mamba_elite.svg",
-    "sha256": "c395e69bb4dcabdbc5f8ca1a151494e2122e8b5b0cc7bfde540dae093f333d03"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-mamba-elite.svg",
+    "sha256": "6aedf9a688ac639730ec4d0b174aeb9ab18b8676c09f7f0b3b69fdc48b1e2c9d"
   },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Mamba Elite (Wired)",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

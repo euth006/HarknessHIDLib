@@ -5,11 +5,16 @@
     "bluetooth"
   ],
   "id": "vxe-dragonfly-r1-pro-c39e833a90",
-  "imagem": null,
+  "imagem": {
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-vxe-dragonfly-r1.svg",
+    "sha256": "204d4b0d10ff0d0dad516335ffd8359f5010640589c19481a2c0a0e6a6e48c88"
+  },
   "marca": "VXE",
   "minimo": "0.0.0",
   "modelo": "Dragonfly R1 Pro",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

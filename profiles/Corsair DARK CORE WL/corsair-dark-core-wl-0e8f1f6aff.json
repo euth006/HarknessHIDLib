@@ -6,14 +6,15 @@
   ],
   "id": "corsair-dark-core-wl-0e8f1f6aff",
   "imagem": {
-    "licenca": "GPL-2.0",
-    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_darkcore.png",
-    "sha256": "aa428d981b61681c61279b3bf6b5d803623a7fa02b7e0ea7252f78fa98f8b8b5"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-dark-core.svg",
+    "sha256": "9b1c1b244085fbbc167cba5c193cc934c432994d45541fe8a008a5bae194a50b"
   },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "DARK CORE WL",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

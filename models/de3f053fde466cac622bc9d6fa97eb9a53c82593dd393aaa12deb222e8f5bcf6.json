@@ -1,0 +1,320 @@
+{
+ "credito": "forma gerada no Tripo e refeita em peças para o Harkness",
+ "dimensoes_mm": [
+  77.95,
+  120.03,
+  41.98
+ ],
+ "fidelidade": "aproximada",
+ "id": "corsair-scimitar-elite-7beaf4d4dc",
+ "marca": "Corsair",
+ "modelo": "SCIMITAR ELITE",
+ "pecas": [
+  {
+   "acabamento": "fosco",
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "shell_body"
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 1,
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "btn_01_left",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 2,
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "btn_02_right",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "shell_right"
+  },
+  {
+   "acabamento": "borracha",
+   "cor": "#191a1c",
+   "material": "MAT_borracha_191a1c",
+   "node": "side_right"
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#2a2b2e",
+   "material": "MAT_brilhante_2a2b2e",
+   "node": "side_panel"
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#141517",
+   "material": "MAT_brilhante_141517",
+   "node": "nose"
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#141517",
+   "material": "MAT_brilhante_141517",
+   "node": "strip_center"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#1c1d1f",
+   "material": "MAT_fosco_1c1d1f",
+   "node": "body_core"
+  },
+  {
+   "acabamento": "brilhante",
+   "botao": 4,
+   "cor": "#1c1d1f",
+   "material": "MAT_brilhante_1c1d1f",
+   "node": "btn_04_dpi_up",
+   "nome": "DPI +",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "brilhante",
+   "botao": 5,
+   "cor": "#1c1d1f",
+   "material": "MAT_brilhante_1c1d1f",
+   "node": "btn_05_dpi_down",
+   "nome": "DPI −",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 6,
+   "cor": "#85878b",
+   "material": "MAT_acetinado_85878b",
+   "node": "btn_06_side_01",
+   "nome": "Lateral 1",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 7,
+   "cor": "#85878b",
+   "material": "MAT_acetinado_85878b",
+   "node": "btn_07_side_02",
+   "nome": "Lateral 2",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 8,
+   "cor": "#85878b",
+   "material": "MAT_acetinado_85878b",
+   "node": "btn_08_side_03",
+   "nome": "Lateral 3",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 9,
+   "cor": "#4c4e52",
+   "material": "MAT_acetinado_4c4e52",
+   "node": "btn_09_side_04",
+   "nome": "Lateral 4",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 10,
+   "cor": "#4c4e52",
+   "material": "MAT_acetinado_4c4e52",
+   "node": "btn_10_side_05",
+   "nome": "Lateral 5",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 11,
+   "cor": "#4c4e52",
+   "material": "MAT_acetinado_4c4e52",
+   "node": "btn_11_side_06",
+   "nome": "Lateral 6",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 12,
+   "cor": "#85878b",
+   "material": "MAT_acetinado_85878b",
+   "node": "btn_12_side_07",
+   "nome": "Lateral 7",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 13,
+   "cor": "#85878b",
+   "material": "MAT_acetinado_85878b",
+   "node": "btn_13_side_08",
+   "nome": "Lateral 8",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 14,
+   "cor": "#85878b",
+   "material": "MAT_acetinado_85878b",
+   "node": "btn_14_side_09",
+   "nome": "Lateral 9",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 15,
+   "cor": "#4c4e52",
+   "material": "MAT_acetinado_4c4e52",
+   "node": "btn_15_side_10",
+   "nome": "Lateral 10",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 16,
+   "cor": "#4c4e52",
+   "material": "MAT_acetinado_4c4e52",
+   "node": "btn_16_side_11",
+   "nome": "Lateral 11",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 17,
+   "cor": "#4c4e52",
+   "material": "MAT_acetinado_4c4e52",
+   "node": "btn_17_side_12",
+   "nome": "Lateral 12",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 3,
+   "cor": "#1f2022",
+   "giro": [
+    1,
+    0,
+    0
+   ],
+   "material": "MAT_borracha_1f2022",
+   "node": "btn_03_wheel",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "material": "MAT_rgb_wheel",
+   "node": "rgb_wheel",
+   "zona_rgb": "wheel"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "wheel_well"
+  },
+  {
+   "material": "MAT_rgb_logo",
+   "node": "rgb_logo",
+   "zona_rgb": "logo"
+  },
+  {
+   "material": "MAT_rgb_botoes-laterais",
+   "node": "rgb_botoes_laterais",
+   "zona_rgb": "botoes-laterais"
+  },
+  {
+   "material": "MAT_rgb_dpi",
+   "node": "rgb_dpi",
+   "zona_rgb": "dpi"
+  },
+  {
+   "material": "MAT_rgb_frente",
+   "node": "rgb_frente",
+   "zona_rgb": "frente"
+  }
+ ],
+ "referencias": [
+  {
+   "origem": "Malha gerada por IA no Tripo v3.1 a partir de vistas de referência e refeita em peças pelo Harkness"
+  }
+ ],
+ "schema": 1,
+ "tipo": "mouse",
+ "triangulos": 37107,
+ "unidade": "m",
+ "vista": "topo"
+}

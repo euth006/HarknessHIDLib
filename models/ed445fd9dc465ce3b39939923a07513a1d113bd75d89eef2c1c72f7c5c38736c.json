@@ -1,0 +1,170 @@
+{
+ "credito": "forma gerada no Tripo e refeita em peças para o Harkness",
+ "dimensoes_mm": [
+  62.16,
+  116.61,
+  38.24
+ ],
+ "fidelidade": "fiel",
+ "id": "logitech-gaming-mouse-g305-3be51a5afb",
+ "marca": "Logitech",
+ "modelo": "Gaming Mouse G305",
+ "pecas": [
+  {
+   "acabamento": "fosco-grosso",
+   "cor": "#1b1c1e",
+   "material": "MAT_fosco-grosso_1b1c1e",
+   "node": "body_core"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#222326",
+   "material": "MAT_fosco_222326",
+   "node": "shell_body"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#222326",
+   "material": "MAT_fosco_222326",
+   "node": "shell_dots"
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 1,
+   "cor": "#222326",
+   "material": "MAT_fosco_222326",
+   "node": "btn_01_left",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.8
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 2,
+   "cor": "#222326",
+   "material": "MAT_fosco_222326",
+   "node": "btn_02_right",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.8
+   ]
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#0c0d0e",
+   "material": "MAT_brilhante_0c0d0e",
+   "node": "strip_center"
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 3,
+   "cor": "#2b2c2e",
+   "giro": [
+    1,
+    0,
+    0
+   ],
+   "material": "MAT_borracha_2b2c2e",
+   "node": "btn_03_wheel",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "wheel_well"
+  },
+  {
+   "acabamento": "brilhante",
+   "botao": 4,
+   "cor": "#0e0f10",
+   "material": "MAT_brilhante_0e0f10",
+   "node": "btn_04_back",
+   "nome": "Voltar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "brilhante",
+   "botao": 5,
+   "cor": "#0e0f10",
+   "material": "MAT_brilhante_0e0f10",
+   "node": "btn_05_forward",
+   "nome": "Avançar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 6,
+   "cor": "#161719",
+   "material": "MAT_acetinado_161719",
+   "node": "btn_06_dpi",
+   "nome": "DPI",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.5
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#8b8d91",
+   "material": "MAT_acetinado_8b8d91",
+   "node": "logo_print"
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#0a9bd8",
+   "material": "MAT_acetinado_0a9bd8",
+   "node": "logo_bottom"
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#26282b",
+   "material": "MAT_acetinado_26282b",
+   "node": "led_dpi_off"
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#101112",
+   "material": "MAT_acetinado_101112",
+   "node": "feet"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "bottom_wells"
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#17181a",
+   "material": "MAT_brilhante_17181a",
+   "node": "sensor_lens"
+  }
+ ],
+ "referencias": [
+  {
+   "origem": "Malha gerada por IA no Tripo v3.1 a partir de vistas de referência e refeita em peças pelo Harkness"
+  }
+ ],
+ "schema": 1,
+ "tipo": "mouse",
+ "triangulos": 38253,
+ "unidade": "m",
+ "vista": "topo"
+}

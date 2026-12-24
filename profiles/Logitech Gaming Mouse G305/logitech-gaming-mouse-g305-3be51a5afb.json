@@ -4,14 +4,15 @@
   ],
   "id": "logitech-gaming-mouse-g305-3be51a5afb",
   "imagem": {
-    "licenca": "GPL-2.0",
-    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g-pro.svg",
-    "sha256": "7c1e50478986277f1633c663eccc0c67198b1e50b8adc796e50fecd6b9f41795"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g305.svg",
+    "sha256": "b65a730ddc8eedb61980f3ff4a5e1005a2e44322f53d5853db5ec07f2c995bf4"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "Gaming Mouse G305",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

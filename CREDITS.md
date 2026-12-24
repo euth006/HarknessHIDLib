@@ -54,8 +54,16 @@ Cada PNG é uma versão reduzida de um arquivo mantido em `third_party/image_sou
 - **ckb-next** (GPL versão 2): contornos de mouses Corsair e desenhos de teclados
   gerados a partir da posição das teclas em `src/gui/keymap.cpp`.
 - **VIA keyboards** (GPL versão 3): desenhos gerados a partir do layout de cada teclado.
-- **Harkness** (CC BY 4.0): 76 desenhos 2D feitos do zero para 86 modelos, em
-  `third_party/image_sources/harkness/`. Não contêm fotos nem logotipos.
+- **Harkness** (CC BY 4.0): 106 desenhos 2D feitos do zero para 136 modelos, em
+  `third_party/image_sources/harkness/`. Não contêm fotos. As logos de Razer,
+  Corsair, Logitech, Apple e Dell vêm do Simple Icons 13.21.0 (CC0 1.0); as do G602, do G910, da Darmoshark e da
+  ATK foram traçadas sobre fotos de consulta. As logos pertencem aos seus donos e não fazem parte da licença.
+
+## Modelos 3D
+
+Os 22 modelos de `models/` estão sob a CC BY 4.0. O do Redragon M719RGB-PRO segue o crédito indicado em `recursos.json`.
+As malhas dos outros 21 foram geradas por IA no Tripo v3.1, a partir de vistas de referência, e separadas em peças pelo
+Harkness. As fotos consultadas não são distribuídas. As logos pertencem aos seus donos.
 
 Este inventário é atribuição por origem, não uma licença abrangente para o
 catálogo. Cada conteúdo de terceiro permanece sujeito aos termos de sua licença.

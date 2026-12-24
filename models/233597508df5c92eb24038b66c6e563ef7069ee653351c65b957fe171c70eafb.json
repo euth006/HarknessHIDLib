@@ -1,0 +1,134 @@
+{
+ "credito": "forma gerada no Tripo e refeita em peças para o Harkness",
+ "dimensoes_mm": [
+  79.0,
+  120.02,
+  78.51
+ ],
+ "fidelidade": "aproximada",
+ "id": "logitech-mx-vertical-37ca483582",
+ "marca": "Logitech",
+ "modelo": "MX Vertical",
+ "pecas": [
+  {
+   "acabamento": "borracha",
+   "cor": "#2f3033",
+   "material": "MAT_borracha_2f3033",
+   "node": "body_core"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#2a2b2e",
+   "material": "MAT_fosco_2a2b2e",
+   "node": "base"
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#a9abaf",
+   "material": "MAT_acetinado_a9abaf",
+   "node": "top_bar"
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 6,
+   "cor": "#a9abaf",
+   "material": "MAT_acetinado_a9abaf",
+   "node": "btn_06_top",
+   "nome": "Topo",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 1,
+   "cor": "#2f3033",
+   "material": "MAT_borracha_2f3033",
+   "node": "btn_01_left",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 2,
+   "cor": "#2f3033",
+   "material": "MAT_borracha_2f3033",
+   "node": "btn_02_right",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 4,
+   "cor": "#38393d",
+   "material": "MAT_acetinado_38393d",
+   "node": "btn_04_back",
+   "nome": "Voltar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 5,
+   "cor": "#38393d",
+   "material": "MAT_acetinado_38393d",
+   "node": "btn_05_forward",
+   "nome": "Avançar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 3,
+   "cor": "#1f2022",
+   "giro": [
+    1,
+    0,
+    0
+   ],
+   "material": "MAT_borracha_1f2022",
+   "node": "btn_03_wheel",
+   "pressao_mm": [
+    -0.417,
+    -0.244,
+    -0.356
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "wheel_well"
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#4a4c50",
+   "material": "MAT_acetinado_4a4c50",
+   "node": "logo_print"
+  }
+ ],
+ "referencias": [
+  {
+   "origem": "Malha gerada por IA no Tripo v3.1 a partir de vistas de referência e refeita em peças pelo Harkness"
+  }
+ ],
+ "schema": 1,
+ "tipo": "mouse",
+ "triangulos": 31248,
+ "unidade": "m",
+ "vista": "topo"
+}

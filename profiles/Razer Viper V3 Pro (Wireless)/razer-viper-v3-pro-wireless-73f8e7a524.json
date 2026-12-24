@@ -4,11 +4,16 @@
     "sem_fio"
   ],
   "id": "razer-viper-v3-pro-wireless-73f8e7a524",
-  "imagem": null,
+  "imagem": {
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-viper-v3-pro.svg",
+    "sha256": "3c443117ec945273d4df903446fd5cbd83e8fa0ae062b2d970c9705ada0486aa"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Viper V3 Pro (Wireless)",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

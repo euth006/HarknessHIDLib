@@ -3,11 +3,16 @@
     "usb"
   ],
   "id": "razer-basilisk-v2-51d1504a6a",
-  "imagem": null,
+  "imagem": {
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-basilisk-v2.svg",
+    "sha256": "9bac01c1ebd74da224a5ff57b2dfbed338901c1bae1e2ccc3b8881dc8749da44"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Basilisk V2",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

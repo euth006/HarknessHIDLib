@@ -1,0 +1,153 @@
+{
+ "credito": "forma gerada no Tripo e refeita em peças para o Harkness",
+ "dimensoes_mm": [
+  99.8,
+  132.49,
+  51.41
+ ],
+ "fidelidade": "aproximada",
+ "id": "logitech-mx-ergo-e07b766306",
+ "marca": "Logitech",
+ "modelo": "MX Ergo",
+ "pecas": [
+  {
+   "acabamento": "fosco",
+   "cor": "#333438",
+   "material": "MAT_fosco_333438",
+   "node": "shell_body"
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 1,
+   "cor": "#333438",
+   "material": "MAT_fosco_333438",
+   "node": "btn_01_left",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 2,
+   "cor": "#333438",
+   "material": "MAT_fosco_333438",
+   "node": "btn_02_right",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#2b2c2f",
+   "material": "MAT_fosco_2b2c2f",
+   "node": "body_core"
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#8b8e94",
+   "material": "MAT_brilhante_8b8e94",
+   "node": "trackball"
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#26272a",
+   "material": "MAT_acetinado_26272a",
+   "node": "strip_center"
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 7,
+   "cor": "#2b2c2f",
+   "material": "MAT_acetinado_2b2c2f",
+   "node": "btn_07_easy_switch",
+   "nome": "Easy-Switch",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 4,
+   "cor": "#2b2c2f",
+   "material": "MAT_acetinado_2b2c2f",
+   "node": "btn_04_back",
+   "nome": "Voltar",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 5,
+   "cor": "#2b2c2f",
+   "material": "MAT_acetinado_2b2c2f",
+   "node": "btn_05_forward",
+   "nome": "Avançar",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 6,
+   "cor": "#2b2c2f",
+   "material": "MAT_acetinado_2b2c2f",
+   "node": "btn_06_precision",
+   "nome": "Precisão",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 3,
+   "cor": "#1f2022",
+   "giro": [
+    1,
+    0,
+    0
+   ],
+   "material": "MAT_borracha_1f2022",
+   "node": "btn_03_wheel",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "wheel_well"
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#8d8f93",
+   "material": "MAT_acetinado_8d8f93",
+   "node": "logo_print"
+  }
+ ],
+ "referencias": [
+  {
+   "origem": "Malha gerada por IA no Tripo v3.1 a partir de vistas de referência e refeita em peças pelo Harkness"
+  }
+ ],
+ "schema": 1,
+ "tipo": "mouse",
+ "triangulos": 36011,
+ "unidade": "m",
+ "vista": "topo"
+}

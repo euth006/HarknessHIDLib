@@ -3,11 +3,16 @@
     "usb"
   ],
   "id": "razer-deathadder-v3-a53e802d38",
-  "imagem": null,
+  "imagem": {
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-v3.svg",
+    "sha256": "d046574f508f23610b3f7365325edc5f47513c4ecad3cb2d840331d422ce2653"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder V3",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

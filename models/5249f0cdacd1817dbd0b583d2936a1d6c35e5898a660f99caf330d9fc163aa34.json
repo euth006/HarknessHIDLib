@@ -1,0 +1,145 @@
+{
+ "credito": "forma gerada no Tripo e refeita em peças para o Harkness",
+ "dimensoes_mm": [
+  62.17,
+  124.81,
+  38.08
+ ],
+ "fidelidade": "aproximada",
+ "id": "logitech-gaming-mouse-g102-g103-g203-f0da258a17",
+ "marca": "Logitech",
+ "modelo": "Gaming Mouse G102/G103/G203",
+ "pecas": [
+  {
+   "acabamento": "fosco-grosso",
+   "cor": "#1c1d1f",
+   "material": "MAT_fosco-grosso_1c1d1f",
+   "node": "body_core"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "shell_body"
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 1,
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "btn_01_left",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 2,
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "btn_02_right",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#141517",
+   "material": "MAT_brilhante_141517",
+   "node": "strip_center"
+  },
+  {
+   "acabamento": "brilhante",
+   "botao": 4,
+   "cor": "#0e0f10",
+   "material": "MAT_brilhante_0e0f10",
+   "node": "btn_04_back",
+   "nome": "Voltar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "brilhante",
+   "botao": 5,
+   "cor": "#0e0f10",
+   "material": "MAT_brilhante_0e0f10",
+   "node": "btn_05_forward",
+   "nome": "Avançar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 6,
+   "cor": "#161719",
+   "material": "MAT_acetinado_161719",
+   "node": "btn_06_dpi",
+   "nome": "DPI",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#0f1012",
+   "material": "MAT_brilhante_0f1012",
+   "node": "light_strip_off"
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 3,
+   "cor": "#1f2022",
+   "giro": [
+    1,
+    0,
+    0
+   ],
+   "material": "MAT_borracha_1f2022",
+   "node": "btn_03_wheel",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "wheel_well"
+  },
+  {
+   "material": "MAT_rgb_logo",
+   "node": "rgb_logo",
+   "zona_rgb": "logo"
+  },
+  {
+   "acabamento": "borracha",
+   "cor": "#0e0e0f",
+   "material": "MAT_borracha_0e0e0f",
+   "node": "cable"
+  }
+ ],
+ "referencias": [
+  {
+   "origem": "Malha gerada por IA no Tripo v3.1 a partir de vistas de referência e refeita em peças pelo Harkness"
+  }
+ ],
+ "schema": 1,
+ "tipo": "mouse",
+ "triangulos": 34024,
+ "unidade": "m",
+ "vista": "topo"
+}

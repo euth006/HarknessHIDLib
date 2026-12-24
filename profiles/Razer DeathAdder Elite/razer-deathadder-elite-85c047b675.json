@@ -7,12 +7,12 @@
     "autor": "Harkness",
     "licenca": "CC-BY-4.0",
     "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-elite.svg",
-    "sha256": "396523b26c0547d6176fb61d8b964089cc84a63abe7f0bf9c10a2b2da1026508"
+    "sha256": "7bfad94cb1f37dbf1da01cacf632fb346156a5cd1dafdd5105aa170cde19bb74"
   },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder Elite",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

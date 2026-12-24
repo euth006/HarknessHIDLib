@@ -1,0 +1,164 @@
+{
+ "credito": "forma gerada no Tripo e refeita em peças para o Harkness",
+ "dimensoes_mm": [
+  66.0,
+  128.71,
+  37.8
+ ],
+ "fidelidade": "aproximada",
+ "id": "razer-viper-f503018090",
+ "marca": "Razer",
+ "modelo": "Viper",
+ "pecas": [
+  {
+   "acabamento": "fosco",
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "shell_body"
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 1,
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "btn_01_left",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 2,
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "btn_02_right",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "borracha",
+   "cor": "#191a1c",
+   "material": "MAT_borracha_191a1c",
+   "node": "side_left"
+  },
+  {
+   "acabamento": "borracha",
+   "cor": "#191a1c",
+   "material": "MAT_borracha_191a1c",
+   "node": "side_right"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#1c1d1f",
+   "material": "MAT_fosco_1c1d1f",
+   "node": "body_core"
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#141517",
+   "material": "MAT_brilhante_141517",
+   "node": "strip_center"
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 4,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_04_back",
+   "nome": "Voltar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 5,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_05_forward",
+   "nome": "Avançar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 6,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_06_back_right",
+   "nome": "Voltar (direita)",
+   "pressao_mm": [
+    -0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 7,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_07_forward_right",
+   "nome": "Avançar (direita)",
+   "pressao_mm": [
+    -0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "borracha",
+   "cor": "#0e0e0f",
+   "material": "MAT_borracha_0e0e0f",
+   "node": "cable"
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 3,
+   "cor": "#1f2022",
+   "giro": [
+    1,
+    0,
+    0
+   ],
+   "material": "MAT_borracha_1f2022",
+   "node": "btn_03_wheel",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "wheel_well"
+  },
+  {
+   "material": "MAT_rgb_logo",
+   "node": "rgb_logo",
+   "zona_rgb": "logo"
+  }
+ ],
+ "referencias": [
+  {
+   "origem": "Malha gerada por IA no Tripo v3.1 a partir de vistas de referência e refeita em peças pelo Harkness"
+  }
+ ],
+ "schema": 1,
+ "tipo": "mouse",
+ "triangulos": 33956,
+ "unidade": "m",
+ "vista": "topo"
+}

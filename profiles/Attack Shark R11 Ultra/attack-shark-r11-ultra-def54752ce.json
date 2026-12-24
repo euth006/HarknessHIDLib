@@ -4,11 +4,16 @@
     "sem_fio"
   ],
   "id": "attack-shark-r11-ultra-def54752ce",
-  "imagem": null,
+  "imagem": {
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-attack-shark-r11-ultra.svg",
+    "sha256": "b141b750c757e6596c4bd1863a83a9b063fb9e4a72ae427f29f6af6208ead934"
+  },
   "marca": "Attack Shark",
   "minimo": "0.0.0",
   "modelo": "R11 Ultra",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

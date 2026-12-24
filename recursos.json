@@ -1,5 +1,465 @@
 {
   "modelos": {
+    "atk-zero-1b1ef7b746": {
+      "atualizado": "2026-12-24",
+      "marca": "ATK",
+      "modelo": "Zero",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/c17583a967c83627969d4e4b66bb5e05db40949d074251769367fd67dc472b7c.glb",
+          "bytes": 1191600,
+          "sha256": "c17583a967c83627969d4e4b66bb5e05db40949d074251769367fd67dc472b7c"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/6504ff1c77790ba1debcb093713d11954e9730a87583ba685ddaf90b6b29a649.json",
+          "bytes": 2079,
+          "sha256": "6504ff1c77790ba1debcb093713d11954e9730a87583ba685ddaf90b6b29a649"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "attack-shark-r11-ultra-def54752ce": {
+      "atualizado": "2026-12-24",
+      "marca": "Attack Shark",
+      "modelo": "R11 Ultra",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/41ebaca69a84b5bbeccb6e5f3d005a68e4c14a15612ee8565f120e932e3bf79b.glb",
+          "bytes": 1028952,
+          "sha256": "41ebaca69a84b5bbeccb6e5f3d005a68e4c14a15612ee8565f120e932e3bf79b"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/230d85a934de9d99624aa6e89e68df63aa5ee5a158162a8f10e92a99354c3b78.json",
+          "bytes": 2007,
+          "sha256": "230d85a934de9d99624aa6e89e68df63aa5ee5a158162a8f10e92a99354c3b78"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "corsair-dark-core-rgb-pro-4d2a19d592": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "DARK CORE RGB PRO",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/b78ece0e84bc4090db01358d89f1925c9f0e70f8eead137fe11648d63dfaf8a2.glb",
+          "bytes": 1283724,
+          "sha256": "b78ece0e84bc4090db01358d89f1925c9f0e70f8eead137fe11648d63dfaf8a2"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/0155a7e26c9b59621ff5d2a150a694508836300627ad728d275644110ec50104.json",
+          "bytes": 3111,
+          "sha256": "0155a7e26c9b59621ff5d2a150a694508836300627ad728d275644110ec50104"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "corsair-dark-core-se-45598b6662": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "DARK CORE SE",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/c56571719265c89b0305098e222e2eca54c339b3ddc77309e4cc6b94eab790a9.glb",
+          "bytes": 1370824,
+          "sha256": "c56571719265c89b0305098e222e2eca54c339b3ddc77309e4cc6b94eab790a9"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/dfa7f0490e6ee32ee9d3ea064fcb1e8a9e2da850a1491168d2bf7e8824236295.json",
+          "bytes": 3366,
+          "sha256": "dfa7f0490e6ee32ee9d3ea064fcb1e8a9e2da850a1491168d2bf7e8824236295"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "corsair-harpoon-wl-u-ccbbb2f542": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "HARPOON WL U",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/09ec08913a2eca1c0659ed0dd2aa9dadc08d8221ab7a2e2a223d3dcaeb88596e.glb",
+          "bytes": 1382108,
+          "sha256": "09ec08913a2eca1c0659ed0dd2aa9dadc08d8221ab7a2e2a223d3dcaeb88596e"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/40e4d893c7656f7dc090c6b92e79ab5afb4b85223c51f515eb9bc77fd0950070.json",
+          "bytes": 2621,
+          "sha256": "40e4d893c7656f7dc090c6b92e79ab5afb4b85223c51f515eb9bc77fd0950070"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "corsair-katar-pro-87a6801738": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "KATAR PRO",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/45c80f9450412a6af977bdf804da3f4fa86ad0f5530302b8c03660950d168a98.glb",
+          "bytes": 1315524,
+          "sha256": "45c80f9450412a6af977bdf804da3f4fa86ad0f5530302b8c03660950d168a98"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/cd5c98ce21202966970357eb3aed8a3950b1d3270838946a07aae384af720d55.json",
+          "bytes": 2947,
+          "sha256": "cd5c98ce21202966970357eb3aed8a3950b1d3270838946a07aae384af720d55"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "corsair-m65-rgb-elite-0c01a6e29f": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "M65 RGB ELITE",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/2031f66228858603a6103d7ea5a7c58a30edf224d914256a724fde8e83868719.glb",
+          "bytes": 1239792,
+          "sha256": "2031f66228858603a6103d7ea5a7c58a30edf224d914256a724fde8e83868719"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/cd0afd6a46c6625cc77f438c85675abf6e6023b730f869d0a4f207790b4593c6.json",
+          "bytes": 3490,
+          "sha256": "cd0afd6a46c6625cc77f438c85675abf6e6023b730f869d0a4f207790b4593c6"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "corsair-sabre-o-9bdf033fa0": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "SABRE O",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/8753ca05ca1b5ca5f661324ee412e8b67f0c89dfa9c26f65209ce0cf7095bf15.glb",
+          "bytes": 1461856,
+          "sha256": "8753ca05ca1b5ca5f661324ee412e8b67f0c89dfa9c26f65209ce0cf7095bf15"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/74ddb4765f57a95a16b9396eab1a6224cf84bd6b7ef32b83f5b348f6d747872a.json",
+          "bytes": 3248,
+          "sha256": "74ddb4765f57a95a16b9396eab1a6224cf84bd6b7ef32b83f5b348f6d747872a"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "corsair-scimitar-elite-7beaf4d4dc": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "SCIMITAR ELITE",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/16bbe4a5cc9d547dc0dbbcee355166f4b4b2fbe8ddca4d33d0286c76baf1e86f.glb",
+          "bytes": 1446576,
+          "sha256": "16bbe4a5cc9d547dc0dbbcee355166f4b4b2fbe8ddca4d33d0286c76baf1e86f"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/de3f053fde466cac622bc9d6fa97eb9a53c82593dd393aaa12deb222e8f5bcf6.json",
+          "bytes": 5551,
+          "sha256": "de3f053fde466cac622bc9d6fa97eb9a53c82593dd393aaa12deb222e8f5bcf6"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "logitech-g602-3e1edb4d5d": {
+      "atualizado": "2026-12-24",
+      "marca": "Logitech",
+      "modelo": "G602",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/c7444a7f417304530d6a069419d463073c18e0a9f5095c262acdeaf6865af0ea.glb",
+          "bytes": 1284152,
+          "sha256": "c7444a7f417304530d6a069419d463073c18e0a9f5095c262acdeaf6865af0ea"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/923c8e83f0335119c230e623d5f6da7462efd51c1e91b3c72eaca90bd1d69b60.json",
+          "bytes": 3687,
+          "sha256": "923c8e83f0335119c230e623d5f6da7462efd51c1e91b3c72eaca90bd1d69b60"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "logitech-g604-d6858f0fd8": {
+      "atualizado": "2026-12-24",
+      "marca": "Logitech",
+      "modelo": "G604",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/38fe8f36fa8c7cf4bfb71cc7b5ce839873e71d625ec50d42902a5eacb5d7e3b1.glb",
+          "bytes": 1365528,
+          "sha256": "38fe8f36fa8c7cf4bfb71cc7b5ce839873e71d625ec50d42902a5eacb5d7e3b1"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/d1544cb21f811e874a308475cec64429532cb31780573d42e18d5307fc770ace.json",
+          "bytes": 3981,
+          "sha256": "d1544cb21f811e874a308475cec64429532cb31780573d42e18d5307fc770ace"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "logitech-gaming-mouse-g102-g103-g203-f0da258a17": {
+      "atualizado": "2026-12-24",
+      "marca": "Logitech",
+      "modelo": "Gaming Mouse G102/G103/G203",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/1310f96e820dec552904bfaec0419becc8dcb5b42048ec8eb97a54a31a017139.glb",
+          "bytes": 1321340,
+          "sha256": "1310f96e820dec552904bfaec0419becc8dcb5b42048ec8eb97a54a31a017139"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/5249f0cdacd1817dbd0b583d2936a1d6c35e5898a660f99caf330d9fc163aa34.json",
+          "bytes": 2571,
+          "sha256": "5249f0cdacd1817dbd0b583d2936a1d6c35e5898a660f99caf330d9fc163aa34"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "logitech-gaming-mouse-g305-3be51a5afb": {
+      "atualizado": "2026-12-24",
+      "marca": "Logitech",
+      "modelo": "Gaming Mouse G305",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/bf3b0fedfbf15327bf774646c2a7969719e1fe5e34f12b896129ec31ebfeebe2.glb",
+          "bytes": 1449004,
+          "sha256": "bf3b0fedfbf15327bf774646c2a7969719e1fe5e34f12b896129ec31ebfeebe2"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/ed445fd9dc465ce3b39939923a07513a1d113bd75d89eef2c1c72f7c5c38736c.json",
+          "bytes": 3060,
+          "sha256": "ed445fd9dc465ce3b39939923a07513a1d113bd75d89eef2c1c72f7c5c38736c"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "logitech-mx-ergo-e07b766306": {
+      "atualizado": "2026-12-24",
+      "marca": "Logitech",
+      "modelo": "MX Ergo",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/8d52247350c8762ba45d1cd9697186819a7bc4898a62716b522444ead4319ac2.glb",
+          "bytes": 1350016,
+          "sha256": "8d52247350c8762ba45d1cd9697186819a7bc4898a62716b522444ead4319ac2"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/e539b9cc71a6c1ace18e94d2f6211b13f7a25b496cba486a13a5b74fb61d84d5.json",
+          "bytes": 2669,
+          "sha256": "e539b9cc71a6c1ace18e94d2f6211b13f7a25b496cba486a13a5b74fb61d84d5"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "logitech-mx-vertical-37ca483582": {
+      "atualizado": "2026-12-24",
+      "marca": "Logitech",
+      "modelo": "MX Vertical",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/45105f7a8121a9f280e0fa41a7c563e91ebdbc6146b2efd620d8cb68980dc746.glb",
+          "bytes": 1227644,
+          "sha256": "45105f7a8121a9f280e0fa41a7c563e91ebdbc6146b2efd620d8cb68980dc746"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/233597508df5c92eb24038b66c6e563ef7069ee653351c65b957fe171c70eafb.json",
+          "bytes": 2334,
+          "sha256": "233597508df5c92eb24038b66c6e563ef7069ee653351c65b957fe171c70eafb"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "razer-basilisk-v2-51d1504a6a": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "Basilisk V2",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/fc5191f72ddeb0d48a8bc79c1f2cafde065c3460161fca44bdb4f382484e3d8e.glb",
+          "bytes": 1415896,
+          "sha256": "fc5191f72ddeb0d48a8bc79c1f2cafde065c3460161fca44bdb4f382484e3d8e"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/8d8f2f93b2e4061b67e45c611b79093350e74e0997f6c35de026db1a0ae94fbf.json",
+          "bytes": 3279,
+          "sha256": "8d8f2f93b2e4061b67e45c611b79093350e74e0997f6c35de026db1a0ae94fbf"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "razer-deathadder-v2-26802ef076": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "DeathAdder V2",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/273e3f44d0effc1c82b81ee1d52d1f5c1eef1acf6a6a21fceceb10c738c62c90.glb",
+          "bytes": 1372796,
+          "sha256": "273e3f44d0effc1c82b81ee1d52d1f5c1eef1acf6a6a21fceceb10c738c62c90"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/58041246d20ae14d8174a37bf3b65410ac1bb9587bffb0f0b22732940eb48e7f.json",
+          "bytes": 2602,
+          "sha256": "58041246d20ae14d8174a37bf3b65410ac1bb9587bffb0f0b22732940eb48e7f"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "razer-deathadder-v3-a53e802d38": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "DeathAdder V3",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/fe28caac8ff82e5bc0f04e9843df86abc44fb10b17ae387ce19c8b7fe161f61d.glb",
+          "bytes": 1134544,
+          "sha256": "fe28caac8ff82e5bc0f04e9843df86abc44fb10b17ae387ce19c8b7fe161f61d"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/f4cdfa0d8d1d01b199427e0c3f7bb4d5765d466b6c249fdd7268a0c54a126e8d.json",
+          "bytes": 2109,
+          "sha256": "f4cdfa0d8d1d01b199427e0c3f7bb4d5765d466b6c249fdd7268a0c54a126e8d"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "razer-mamba-wireless-wired-076f496870": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "Mamba Wireless (Wired)",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/54b15ae09a8a9f818d20eea23d81440a6e566e47d539fb406d66d874c646f7bf.glb",
+          "bytes": 1297996,
+          "sha256": "54b15ae09a8a9f818d20eea23d81440a6e566e47d539fb406d66d874c646f7bf"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/120a197bb40a1e3bbb0aca381c66c28a9f2657c325d46699c345fbdf48728897.json",
+          "bytes": 2619,
+          "sha256": "120a197bb40a1e3bbb0aca381c66c28a9f2657c325d46699c345fbdf48728897"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "razer-viper-f503018090": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "Viper",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/5bf590e2d44bd95249ea742ee1a7ee83f7bcf7a27aaf7dfbd325df62581a8d01.glb",
+          "bytes": 1445640,
+          "sha256": "5bf590e2d44bd95249ea742ee1a7ee83f7bcf7a27aaf7dfbd325df62581a8d01"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/288e0826f8434f2ae8980c0d962ca04fb09bb1d372342ea53982d232a5f51b26.json",
+          "bytes": 2871,
+          "sha256": "288e0826f8434f2ae8980c0d962ca04fb09bb1d372342ea53982d232a5f51b26"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
     "redragon-m719rgb-pro-56f9298256": {
       "atualizado": "2026-12-23",
       "marca": "Redragon",
@@ -17,6 +477,29 @@
           "arquivo": "models/daf90384387d047a4d61e2f801717b9875622a384d593eadd77b15fa2fe4dd68.json",
           "bytes": 2437,
           "sha256": "daf90384387d047a4d61e2f801717b9875622a384d593eadd77b15fa2fe4dd68"
+        },
+        "selo": "aproximado"
+      },
+      "no_indice": true,
+      "tipo": "mouse"
+    },
+    "vxe-dragonfly-r1-6658505f46": {
+      "atualizado": "2026-12-24",
+      "marca": "VXE",
+      "modelo": "Dragonfly R1",
+      "modelo3d": {
+        "autor": "Harkness, com malha gerada no Tripo",
+        "glb": {
+          "arquivo": "models/a471f049f8d28a3f6ce766dc66d0128cfd73fa6dabd0a5d98fe7cc2c15f0f6ed.glb",
+          "bytes": 1122392,
+          "sha256": "a471f049f8d28a3f6ce766dc66d0128cfd73fa6dabd0a5d98fe7cc2c15f0f6ed"
+        },
+        "licenca": "CC-BY-4.0",
+        "origem": "Malha gerada por IA (Tripo v3.1) a partir de vistas de referência; peças, medidas e luzes separadas pelo Harkness",
+        "pecas": {
+          "arquivo": "models/8b5ab0059fdf48b8b1a62bc0bcb95ea70171664639e44d426d837180c1206a38.json",
+          "bytes": 1973,
+          "sha256": "8b5ab0059fdf48b8b1a62bc0bcb95ea70171664639e44d426d837180c1206a38"
         },
         "selo": "aproximado"
       },

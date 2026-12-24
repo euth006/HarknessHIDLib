@@ -1,0 +1,115 @@
+{
+ "credito": "forma gerada no Tripo e refeita em peças para o Harkness",
+ "dimensoes_mm": [
+  65.5,
+  124.0,
+  38.0
+ ],
+ "fidelidade": "aproximada",
+ "id": "attack-shark-r11-ultra-def54752ce",
+ "marca": "Attack Shark",
+ "modelo": "R11 Ultra",
+ "pecas": [
+  {
+   "acabamento": "acetinado",
+   "cor": "#1f2023",
+   "material": "MAT_acetinado_1f2023",
+   "node": "body_core"
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 1,
+   "cor": "#1f2023",
+   "material": "MAT_acetinado_1f2023",
+   "node": "btn_01_left",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 2,
+   "cor": "#1f2023",
+   "material": "MAT_acetinado_1f2023",
+   "node": "btn_02_right",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#17181a",
+   "material": "MAT_acetinado_17181a",
+   "node": "strip_center"
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 4,
+   "cor": "#121314",
+   "material": "MAT_acetinado_121314",
+   "node": "btn_04_back",
+   "nome": "Voltar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 5,
+   "cor": "#121314",
+   "material": "MAT_acetinado_121314",
+   "node": "btn_05_forward",
+   "nome": "Avançar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#101112",
+   "material": "MAT_fosco_101112",
+   "node": "base"
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 3,
+   "cor": "#1f2022",
+   "giro": [
+    1,
+    0,
+    0
+   ],
+   "material": "MAT_borracha_1f2022",
+   "node": "btn_03_wheel",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "wheel_well"
+  }
+ ],
+ "referencias": [
+  {
+   "origem": "Malha gerada por IA no Tripo v3.1 a partir de vistas de referência e refeita em peças pelo Harkness"
+  }
+ ],
+ "schema": 1,
+ "tipo": "mouse",
+ "triangulos": 32364,
+ "unidade": "m",
+ "vista": "topo"
+}

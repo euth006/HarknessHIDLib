@@ -1,6 +1,6 @@
 # Apple Magic Mouse 2 (Lightning connector)
 
-<img src="../../images/5dabd37026f7afb00b0ea9d7f4a56d966ae86bd1da219f6b5f37af78074b9084.png" alt="Apple Magic Mouse 2 (Lightning connector)" width="360">
+<img src="../../images/0031fadae9380c7fe3e00e6a30ea765af369143ab0392e357f37cad11f24ec5f.png" alt="Apple Magic Mouse 2 (Lightning connector)" width="360">
 
 **Categoria:** Mouse  
 **Conexão:** Bluetooth  

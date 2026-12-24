@@ -4,14 +4,15 @@
   ],
   "id": "razer-basilisk-v3-f6c26a3543",
   "imagem": {
-    "licenca": "GPL-3.0",
-    "origem": "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/basilisk_v3.svg",
-    "sha256": "68909b849e7b7a9e1b635a161cf5e53af0437eaa5757f8a054ecfabe9f09974d"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-basilisk-v3.svg",
+    "sha256": "b918db6eaef3645f8105fe0f0605d8d3b029064c7a4a25b797a33a49c97af297"
   },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Basilisk V3",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

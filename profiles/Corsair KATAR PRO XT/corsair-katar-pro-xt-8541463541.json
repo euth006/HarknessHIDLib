@@ -4,14 +4,15 @@
   ],
   "id": "corsair-katar-pro-xt-8541463541",
   "imagem": {
-    "licenca": "GPL-2.0",
-    "origem": "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_katar.png",
-    "sha256": "fa91348a50f03b4332c6522c069f40c9b77a249f614bc59682ff2a7ecc384128"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-katar-pro.svg",
+    "sha256": "0db60cf8d3892b8dde4d939b3cd64b7e8805a3d033480ce22cd99f30a22273d0"
   },
   "marca": "Corsair",
   "minimo": "0.0.0",
   "modelo": "KATAR PRO XT",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

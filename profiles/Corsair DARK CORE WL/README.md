@@ -1,6 +1,6 @@
 # Corsair DARK CORE WL
 
-<img src="../../images/aa428d981b61681c61279b3bf6b5d803623a7fa02b7e0ea7252f78fa98f8b8b5.png" alt="Corsair DARK CORE WL" width="360">
+<img src="../../images/9b1c1b244085fbbc167cba5c193cc934c432994d45541fe8a008a5bae194a50b.png" alt="Corsair DARK CORE WL" width="360">
 
 **Categoria:** Mouse  
 **Conexão:** Híbrido: USB, sem fio e Bluetooth  
@@ -10,4 +10,4 @@
 
 Especificações: [ckb-next](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp)
 
-Imagem: GPL-2.0 · [origem](https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_darkcore.png)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-dark-core.svg)

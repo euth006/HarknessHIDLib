@@ -1,0 +1,115 @@
+{
+ "credito": "forma gerada no Tripo e refeita em peças para o Harkness",
+ "dimensoes_mm": [
+  64.1,
+  120.61,
+  37.59
+ ],
+ "fidelidade": "aproximada",
+ "id": "vxe-dragonfly-r1-6658505f46",
+ "marca": "VXE",
+ "modelo": "Dragonfly R1",
+ "pecas": [
+  {
+   "acabamento": "fosco",
+   "cor": "#e9e9e6",
+   "material": "MAT_fosco_e9e9e6",
+   "node": "body_core"
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 1,
+   "cor": "#e9e9e6",
+   "material": "MAT_fosco_e9e9e6",
+   "node": "btn_01_left",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 2,
+   "cor": "#e9e9e6",
+   "material": "MAT_fosco_e9e9e6",
+   "node": "btn_02_right",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#dfdfdc",
+   "material": "MAT_acetinado_dfdfdc",
+   "node": "strip_center"
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 4,
+   "cor": "#17181a",
+   "material": "MAT_acetinado_17181a",
+   "node": "btn_04_back",
+   "nome": "Voltar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 5,
+   "cor": "#17181a",
+   "material": "MAT_acetinado_17181a",
+   "node": "btn_05_forward",
+   "nome": "Avançar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#1b1c1e",
+   "material": "MAT_fosco_1b1c1e",
+   "node": "base"
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 3,
+   "cor": "#1f2022",
+   "giro": [
+    1,
+    0,
+    0
+   ],
+   "material": "MAT_borracha_1f2022",
+   "node": "btn_03_wheel",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "wheel_well"
+  }
+ ],
+ "referencias": [
+  {
+   "origem": "Malha gerada por IA no Tripo v3.1 a partir de vistas de referência e refeita em peças pelo Harkness"
+  }
+ ],
+ "schema": 1,
+ "tipo": "mouse",
+ "triangulos": 32940,
+ "unidade": "m",
+ "vista": "topo"
+}

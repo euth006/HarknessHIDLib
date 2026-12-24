@@ -5,14 +5,15 @@
   ],
   "id": "logitech-g604-d6858f0fd8",
   "imagem": {
-    "licenca": "GPL-2.0",
-    "origem": "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g604.svg",
-    "sha256": "f5bb7ff4191638a56708f1a5bcbd443501851dbd702023d66f027aaa78430553"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g604.svg",
+    "sha256": "412062542e8810ec231c3c3d1385bc2f9902749cf71406648401a7155c20cd21"
   },
   "marca": "Logitech",
   "minimo": "0.0.0",
   "modelo": "G604",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

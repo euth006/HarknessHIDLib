@@ -1,0 +1,121 @@
+{
+ "credito": "forma gerada no Tripo e refeita em peças para o Harkness",
+ "dimensoes_mm": [
+  68.01,
+  128.67,
+  44.0
+ ],
+ "fidelidade": "aproximada",
+ "id": "razer-deathadder-v3-a53e802d38",
+ "marca": "Razer",
+ "modelo": "DeathAdder V3",
+ "pecas": [
+  {
+   "acabamento": "fosco",
+   "cor": "#1c1d1f",
+   "material": "MAT_fosco_1c1d1f",
+   "node": "body_core"
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 1,
+   "cor": "#1c1d1f",
+   "material": "MAT_fosco_1c1d1f",
+   "node": "btn_01_left",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 2,
+   "cor": "#1c1d1f",
+   "material": "MAT_fosco_1c1d1f",
+   "node": "btn_02_right",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "cor": "#141517",
+   "material": "MAT_acetinado_141517",
+   "node": "strip_center"
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 4,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_04_back",
+   "nome": "Voltar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 5,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_05_forward",
+   "nome": "Avançar",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "borracha",
+   "cor": "#0e0e0f",
+   "material": "MAT_borracha_0e0e0f",
+   "node": "cable"
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 3,
+   "cor": "#161718",
+   "giro": [
+    1,
+    0,
+    0
+   ],
+   "material": "MAT_borracha_161718",
+   "node": "btn_03_wheel",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "wheel_well"
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#3b3c41",
+   "material": "MAT_brilhante_3b3c41",
+   "node": "logo_print"
+  }
+ ],
+ "referencias": [
+  {
+   "origem": "Malha gerada por IA no Tripo v3.1 a partir de vistas de referência e refeita em peças pelo Harkness"
+  }
+ ],
+ "schema": 1,
+ "tipo": "mouse",
+ "triangulos": 32125,
+ "unidade": "m",
+ "vista": "topo"
+}

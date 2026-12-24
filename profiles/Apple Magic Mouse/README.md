@@ -1,6 +1,6 @@
 # Apple Magic Mouse
 
-<img src="../../images/0db6f790eb28a32f72d3bd68ee31061b1d01b8d4c6a3f42554e2676c80c007f0.png" alt="Apple Magic Mouse" width="360">
+<img src="../../images/a83d2ed5525ead000c3e8a6a18024d384d69892016f01e785f6eef576f4b09e4.png" alt="Apple Magic Mouse" width="360">
 
 **Categoria:** Mouse  
 **Conexão:** Bluetooth  

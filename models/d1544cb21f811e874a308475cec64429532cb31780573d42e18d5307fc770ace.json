@@ -1,0 +1,231 @@
+{
+ "credito": "forma gerada no Tripo e refeita em peças para o Harkness",
+ "dimensoes_mm": [
+  80.01,
+  130.0,
+  45.0
+ ],
+ "fidelidade": "aproximada",
+ "id": "logitech-g604-d6858f0fd8",
+ "marca": "Logitech",
+ "modelo": "G604",
+ "pecas": [
+  {
+   "acabamento": "fosco-grosso",
+   "cor": "#191a1c",
+   "material": "MAT_fosco-grosso_191a1c",
+   "node": "shell_body"
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#1c1d1f",
+   "material": "MAT_fosco_1c1d1f",
+   "node": "shell_rear"
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 1,
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "btn_01_left",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 2,
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "btn_02_right",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#1c1d1f",
+   "material": "MAT_fosco_1c1d1f",
+   "node": "body_core"
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#141517",
+   "material": "MAT_brilhante_141517",
+   "node": "strip_center"
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 6,
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "btn_06_edge_front",
+   "nome": "Borda da frente",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "botao": 7,
+   "cor": "#232427",
+   "material": "MAT_fosco_232427",
+   "node": "btn_07_edge_rear",
+   "nome": "Borda de trás",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 8,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_08_top_front",
+   "nome": "Topo da frente",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 9,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_09_top_rear",
+   "nome": "Topo de trás",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.7
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 4,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_04_side_1",
+   "nome": "Lateral 1",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 5,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_05_side_2",
+   "nome": "Lateral 2",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 10,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_10_side_3",
+   "nome": "Lateral 3",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 11,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_11_side_4",
+   "nome": "Lateral 4",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 12,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_12_side_5",
+   "nome": "Lateral 5",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "acetinado",
+   "botao": 13,
+   "cor": "#232427",
+   "material": "MAT_acetinado_232427",
+   "node": "btn_13_side_6",
+   "nome": "Lateral 6",
+   "pressao_mm": [
+    0.7,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "acabamento": "borracha",
+   "botao": 3,
+   "cor": "#1f2022",
+   "giro": [
+    1,
+    0,
+    0
+   ],
+   "material": "MAT_borracha_1f2022",
+   "node": "btn_03_wheel",
+   "pressao_mm": [
+    0.0,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "acabamento": "fosco",
+   "cor": "#0a0a0b",
+   "material": "MAT_fosco_0a0a0b",
+   "node": "wheel_well"
+  },
+  {
+   "acabamento": "brilhante",
+   "cor": "#08090a",
+   "material": "MAT_brilhante_08090a",
+   "node": "logo_print"
+  }
+ ],
+ "referencias": [
+  {
+   "origem": "Malha gerada por IA no Tripo v3.1 a partir de vistas de referência e refeita em peças pelo Harkness"
+  }
+ ],
+ "schema": 1,
+ "tipo": "mouse",
+ "triangulos": 34727,
+ "unidade": "m",
+ "vista": "topo"
+}

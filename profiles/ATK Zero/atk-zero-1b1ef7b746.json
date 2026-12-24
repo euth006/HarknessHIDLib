@@ -4,11 +4,16 @@
     "sem_fio"
   ],
   "id": "atk-zero-1b1ef7b746",
-  "imagem": null,
+  "imagem": {
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-atk-zero.svg",
+    "sha256": "681da559eea4bd6aa09fd4af5b37e5328a27a8554786e36261a26149316aa6cb"
+  },
   "marca": "ATK",
   "minimo": "0.0.0",
   "modelo": "Zero",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

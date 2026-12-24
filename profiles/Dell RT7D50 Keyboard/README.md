@@ -1,6 +1,6 @@
 # Dell RT7D50 Keyboard
 
-<img src="../../images/e91ae0e361232877e19444dcea9173feca05a669d596d855c64768d62366340a.png" alt="Dell RT7D50 Keyboard" width="360">
+<img src="../../images/19b7672bead2a1738beab10eeee64909f7b08531faf57975772d075a4849fd3b.png" alt="Dell RT7D50 Keyboard" width="360">
 
 **Categoria:** Teclado  
 **Conexão:** USB  

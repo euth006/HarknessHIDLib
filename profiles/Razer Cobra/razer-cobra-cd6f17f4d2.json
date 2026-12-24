@@ -3,11 +3,16 @@
     "usb"
   ],
   "id": "razer-cobra-cd6f17f4d2",
-  "imagem": null,
+  "imagem": {
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-cobra.svg",
+    "sha256": "a7e37d79414f4788e1b7231877eb12a1ace3e2d8b0daa15e3c0e4c197160d409"
+  },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Cobra",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

@@ -5,14 +5,15 @@
   ],
   "id": "razer-mamba-wired-f9366a36d6",
   "imagem": {
-    "licenca": "GPL-3.0",
-    "origem": "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/mamba.svg",
-    "sha256": "16e49b693f6f6db281fcc7b49bd3e21d459938d59d2e32543d655bdedaa5d13f"
+    "autor": "Harkness",
+    "licenca": "CC-BY-4.0",
+    "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-mamba-2015.svg",
+    "sha256": "f2834b66fc0844ea73b7aeba3a94fde402917d000069cb919a26cf0fe627f611"
   },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "Mamba (Wired)",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

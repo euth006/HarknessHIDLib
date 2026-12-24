@@ -5,7 +5,8 @@ especificações ou modelos 2D e 3D.
 
 | Versão | Data | Mudança | Conteúdo |
 | --- | --- | --- | --- |
-| 9.0 | 23/12/2026, 19:07 | Zonas de luz RGB por modelo e 30 microfones | fichas: 30 novas, 1 alterada; imagens: 1 nova; especificações: 349 novas, 197 alteradas |
+| 10.0 | 24/12/2026, 06:58 | 21 mouses em 3D, 30 desenhos 2D novos e logos das marcas | fichas: 58 alteradas; imagens: 37 novas, 21 removidas; modelos 2D e 3D: 21 novos |
+| 9.0 | 23/12/2026, 19:07 | Zonas de luz RGB por modelo e 30 microfones | especificações: 197 alteradas, 349 novas; imagens: 1 nova; fichas: 1 alterada, 30 novas |
 | 8.1 | 23/12/2026, 16:56 | Recursos de Redragon M719RGB-PRO: modelo 3D | modelos 2D e 3D: 1 novo |
 | 8.0 | 23/12/2026, 00:23 | Revisão 8: Logitech G635 e G733 são headsets | fichas: 2 alteradas |
 | 7.1 | 22/12/2026, 23:20 | Adicionar DPI, botões e taxa de resposta dos mouses | especificações: 332 novas |

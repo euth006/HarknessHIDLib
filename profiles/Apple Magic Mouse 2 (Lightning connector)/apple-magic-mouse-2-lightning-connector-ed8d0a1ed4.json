@@ -7,12 +7,12 @@
     "autor": "Harkness",
     "licenca": "CC-BY-4.0",
     "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-mouse-2.svg",
-    "sha256": "5dabd37026f7afb00b0ea9d7f4a56d966ae86bd1da219f6b5f37af78074b9084"
+    "sha256": "0031fadae9380c7fe3e00e6a30ea765af369143ab0392e357f37cad11f24ec5f"
   },
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Magic Mouse 2 (Lightning connector)",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

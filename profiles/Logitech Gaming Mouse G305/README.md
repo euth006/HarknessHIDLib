@@ -1,6 +1,6 @@
 # Logitech Gaming Mouse G305
 
-<img src="../../images/7c1e50478986277f1633c663eccc0c67198b1e50b8adc796e50fecd6b9f41795.png" alt="Logitech Gaming Mouse G305" width="360">
+<img src="../../images/b65a730ddc8eedb61980f3ff4a5e1005a2e44322f53d5853db5ec07f2c995bf4.png" alt="Logitech Gaming Mouse G305" width="360">
 
 **Categoria:** Mouse  
 **Conexão:** Sem fio  
@@ -10,4 +10,4 @@
 
 Especificações: [wikipedia](https://en.wikipedia.org/w/index.php?title=List_of_Logitech_products&oldid=1384625181)
 
-Imagem: GPL-2.0 · [origem](https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g-pro.svg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g305.svg)

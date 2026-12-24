@@ -7,12 +7,12 @@
     "autor": "Harkness",
     "licenca": "CC-BY-4.0",
     "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-mighty-mouse.svg",
-    "sha256": "feffe06d5c6e91c9ceda981e6fceb25a242df9356816404442167871e1c2cb1d"
+    "sha256": "2c195c7baa14a135ea4e08dd4378999e1bda84c167b977743f89c6858881b11b"
   },
   "marca": "Apple",
   "minimo": "0.0.0",
   "modelo": "Mighty Mouse [Mitsumi, M1152]",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {

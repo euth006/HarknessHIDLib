@@ -3,30 +3,6 @@
   "image_sources": [
     {
       "derived_pngs": [
-        "images/aa428d981b61681c61279b3bf6b5d803623a7fa02b7e0ea7252f78fa98f8b8b5.png"
-      ],
-      "file": "corsair-darkcore.png",
-      "license": "GPL-2.0",
-      "source": "ckb-next",
-      "source_sha256": "c22426e24bcd1c67785863e4565e556a001d059cd847ade6dc1c93b6a7783bee",
-      "upstream": [
-        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_darkcore.png"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/7b1439589b020b941953c6c70e9fe611151449a8425df16b49df2cff548aa6d9.png"
-      ],
-      "file": "corsair-darkcore_rgb_pro.png",
-      "license": "GPL-2.0",
-      "source": "ckb-next",
-      "source_sha256": "d77ffccfa3f65234e7eacc37f1073b8116be207395e9e63a8c706ae34f718ec4",
-      "upstream": [
-        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_darkcore_rgb_pro.png"
-      ]
-    },
-    {
-      "derived_pngs": [
         "images/434d0d83318d5a95511722c0dde72f59586a2da126bb6c06403d9fcd71844731.png"
       ],
       "file": "corsair-glaive.png",
@@ -47,18 +23,6 @@
       "source_sha256": "8193192521a22a98f1f013d321c286ec8dfc01c84ab4c67ace1726ba4ec61230",
       "upstream": [
         "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_glaivepro.png"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/c4c0413122525b6b2c8642834988b4b75d38277e8fb4eb068395c927fab20199.png"
-      ],
-      "file": "corsair-harpoon.png",
-      "license": "GPL-2.0",
-      "source": "ckb-next",
-      "source_sha256": "3f5bd18066283d93b0081272da40d9736ef7e045d9dfbed45e34d053e1d7d686",
-      "upstream": [
-        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_harpoon.png"
       ]
     },
     {
@@ -207,18 +171,6 @@
     },
     {
       "derived_pngs": [
-        "images/fa91348a50f03b4332c6522c069f40c9b77a249f614bc59682ff2a7ecc384128.png"
-      ],
-      "file": "corsair-katar.png",
-      "license": "GPL-2.0",
-      "source": "ckb-next",
-      "source_sha256": "4b9e9083a944e440d17cfce3648f5ea63f25378b8f4fdc1e987e376c1273be8e",
-      "upstream": [
-        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_katar.png"
-      ]
-    },
-    {
-      "derived_pngs": [
         "images/809dc593734f2bbd2aa5e3eadd4a0d90ad79629c642cc214f27c46f859db1599.png"
       ],
       "file": "corsair-m55.png",
@@ -227,18 +179,6 @@
       "source_sha256": "60d25aeab25af72bfb3cb1b07d0c3b3de5e656a8f12da5f6379c42685ab50992",
       "upstream": [
         "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_m55.png"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/f1e4dde1c70a47d7b1ad78423de3a455175526f9f2061609bcb430ac0cf64fab.png"
-      ],
-      "file": "corsair-m65.png",
-      "license": "GPL-2.0",
-      "source": "ckb-next",
-      "source_sha256": "ad0acae0702ad95313181a0afe1375109169941b226fd4401aaa648a6978e1cf",
-      "upstream": [
-        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_m65.png"
       ]
     },
     {
@@ -267,30 +207,6 @@
     },
     {
       "derived_pngs": [
-        "images/c2da30800dad96d6b58ba985c2c7d2e9753fdcfc8416120a5163f2032d11f09d.png"
-      ],
-      "file": "corsair-sabre.png",
-      "license": "GPL-2.0",
-      "source": "ckb-next",
-      "source_sha256": "fbd737be47a201697365ef1473305fb58ba583f146d002dffdd26e5b7de97a00",
-      "upstream": [
-        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_sabre.png"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/340c29002150aaec7b063dd50f64ed38872d8e866c2345bd8b832597fc9c9162.png"
-      ],
-      "file": "corsair-scimitar.png",
-      "license": "GPL-2.0",
-      "source": "ckb-next",
-      "source_sha256": "8ed3d6f2552a2036405cbef41df5cb34bfe816fd7158e9727cdb2014adbeb28b",
-      "upstream": [
-        "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/resources/overlay_scimitar.png"
-      ]
-    },
-    {
-      "derived_pngs": [
         "images/58119ad087c2e18038ab5771dd108004fcf727399551b9da7d3f52407f115e00.png"
       ],
       "file": "corsair-strafe.svg",
@@ -300,981 +216,6 @@
       "upstream": [
         "https://github.com/ckb-next/ckb-next/blob/e22eaf2fba7f93764b4c6d4413bb83eeca75d10a/src/gui/keymap.cpp"
       ]
-    },
-    {
-      "derived_pngs": [
-        "images/4ba6c73a786bf387a204cc3fb1aec070c446efa216adbf07069b7d19f0bafed8.png"
-      ],
-      "file": "harkness-3dconnexion-space-navigator.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "1c0e19641428b5fcd8a1df6f363da3a34d883f4733a161d523afc3466ba1e373",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-3dconnexion-space-navigator.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/2d036fffb4527aa561b59c35475d62b974b409ce6b0e834190d044438132b658.png"
-      ],
-      "file": "harkness-8bitdo-m30.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "63c44bd7c9bf6768245e7c381d196e047da0a39737eae9064a721ed5e2f9c769",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-8bitdo-m30.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/273fcfe3b76d38aac4f97f2e153b5537ef48c82d1122e3fa020e672bb04b151b.png"
-      ],
-      "file": "harkness-8bitdo-sf30.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "5d252440823b88486c0f80d755429b396ced3e9aec19bf64d60dbbc28786be97",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-8bitdo-sf30.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/145cd913aaeb941016cb7202177df95594ee35d4f3661a7c3ebe7f59b0a3dcf3.png"
-      ],
-      "file": "harkness-apple-aluminium-keyboard.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "a602a95db50220752c47a917a600ea6a9e271d6e1eed2574eec5c1d2b3ca8269",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-aluminium-keyboard.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/506153d725b5d80015d0c2869c63aca25c7292b8336747da369713637d1055b3.png"
-      ],
-      "file": "harkness-apple-aluminium-mini-keyboard.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "8230273fd74e7712c66d535433385323295aba7670ca96e45d87cfec7f399a7d",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-aluminium-mini-keyboard.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/1634612b9aa236f0433a9aa413593af3192aee487acf00d9deededd6825f333a.png"
-      ],
-      "file": "harkness-apple-magic-keyboard.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "c67a24b14d21e850ac12b33233633f3c23f9d592ce81d84e1fb43601a21058b3",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-keyboard.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/5dabd37026f7afb00b0ea9d7f4a56d966ae86bd1da219f6b5f37af78074b9084.png"
-      ],
-      "file": "harkness-apple-magic-mouse-2.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "5d4a2b873e6c59cf24f1f556fabc56214cddb816ca8d1ddcebada6a3df9dbc32",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-mouse-2.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/0db6f790eb28a32f72d3bd68ee31061b1d01b8d4c6a3f42554e2676c80c007f0.png"
-      ],
-      "file": "harkness-apple-magic-mouse.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "13ffbb56720ac56ced37b85138f288d1bd23f2cf04f162ba162729499ddf276f",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-mouse.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/feffe06d5c6e91c9ceda981e6fceb25a242df9356816404442167871e1c2cb1d.png"
-      ],
-      "file": "harkness-apple-mighty-mouse.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "7415f6c0e83de40da687e0f0fcc64dfc71dc46c3049b6cba6c787b853ff9c4f6",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-mighty-mouse.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/a4323d7870fee3c723046a9d44e55b0ea62d86b800e6f90a8e1fd2d81c348142.png"
-      ],
-      "file": "harkness-apple-pro-keyboard.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "f67adc6498eda089d8f7ad02b5fe6782b84cb7af78df6e706e148b2e39571a4b",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-pro-keyboard.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/27bcec63fd51b654f1d44241b3ffe09edf755a0a0a15aedd155caa3a63ecb72c.png"
-      ],
-      "file": "harkness-apple-usb-keyboard.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "1fb56da26dbb02eec9e67efd255c4e185bb3d73a8a5b3ef7f311d76fed1632ca",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-usb-keyboard.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/72d45ee3e255a64889629e0b6e085d283d6d85e0c41abba198575b70fbc7601d.png"
-      ],
-      "file": "harkness-apple-usb-mouse.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "a7e1e76012bbdc2cbe5310e21ff7e8bc286946294ee31bade5bd628f10830b2a",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-usb-mouse.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/ea19b5ab5a467d2781f63b9585cc79a6276d73b889233337763cacbef1e0c5cd.png"
-      ],
-      "file": "harkness-atk-n9-pro.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "766348c79cf39b718799dbf0c0ab9439409736c027efb9f890361760d5ad4e51",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-atk-n9-pro.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/2e85028736f9dd51bf2c5d727a34fb80786f4b15cef3fca4c107656d03361b49.png"
-      ],
-      "file": "harkness-dell-l100.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "38d45b359a4071cd21a45a7faf8321532baa81ce6b7b60dc86f1b582232796b7",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-l100.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/e91ae0e361232877e19444dcea9173feca05a669d596d855c64768d62366340a.png"
-      ],
-      "file": "harkness-dell-rt7d50.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "6cabaa6c43f9f43432ff59154fb19a29eaed24553b4001a81c8e5119ed1b136d",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-rt7d50.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/eb422c2416609e1cc749dd972ca1866fc7aca8f70d31596286b3ea1cbf3e2bce.png"
-      ],
-      "file": "harkness-dell-sk-8115.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "8b43bbfccc31760c3f005d8586c9762bb5fc2fcc9e5e546f7edb398cdf5238be",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-sk-8115.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/41115782c2a63b8c697e45b9fe2912a90a5d19c7c565e66f59149888f11acce3.png"
-      ],
-      "file": "harkness-lenovo-thinkpad-keyboard-trackpoint.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "7d5331bb7890558e8ba47404852f6f95d4ff4fb2f95b01a0bfd650440cda7eb5",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-lenovo-thinkpad-keyboard-trackpoint.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/6e5bdc46374c8f56351b73a769b4844bfa4d8f73f8a2b119dc0a7769d41ed998.png"
-      ],
-      "file": "harkness-logitech-attack-3.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "c50cb80083ed92c393aa92932b28c2cce6edebfa8b8366e376419da293c8ffb7",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-attack-3.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/2f26c1beb35a1e7be9cf2756ee1100c7367cd0dfc1b300dcf1b33662379f5cde.png"
-      ],
-      "file": "harkness-logitech-f310.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "164a53d86a400fcd0506d67906d4438adf963eb0ba01ea5ba933c183760c6bb1",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f310.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/fd5763a74b11fe6a07a05ab113cb88786af6ff491a3ca5c251e3e5bb0eaaf0cd.png"
-      ],
-      "file": "harkness-logitech-f510.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "485fea1152d9005f16b865a4d40507e426de339604b1e8783de113895f258e61",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f510.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/8003e2797d03a69fadea4336484649dbbd25a04b6c6337553ed895367a8dc0ca.png"
-      ],
-      "file": "harkness-logitech-f710.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "980fad5636be2ebbb66cd50b7cf45e49bff5d48b6762f9157bfba30bc52eb694",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f710.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/0d2d792959f4f6305a92b5f95ff437f34872e45383672c66a9380953be3846a8.png"
-      ],
-      "file": "harkness-logitech-g15-refresh.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "4814294f2d1344b4b712731a239ff47138c8ef0305ba745dabaffe03e8626d38",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g15-refresh.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/adfd6621bbcdc325f342e78834b97f74b46ee282be45fd16549402a485ab1cfb.png"
-      ],
-      "file": "harkness-logitech-g15.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "5007b208362d6af797cc51323cafa94b8a7bb99ae78915d8bc24741c4e0fc154",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g15.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/0d9c42ad304adacc6f696923d54dd0fa504bd62325884abc223540c817d5b880.png"
-      ],
-      "file": "harkness-logitech-g35.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "3721f45c78d8f465d06b030948c64d8c4c604bb4ea9887c05ab931969321fa9c",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g35.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/96e22e4241f4777cc0c74adbc597d47a17634e4574d5abb7581aed21928426c7.png"
-      ],
-      "file": "harkness-logitech-g5-2007.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "d5d53209a105b13a73d52288ea66068faf3600ba1c31c23cbae6e05ca14bd257",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g5-2007.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/fd97e6589ea4c4065c5dba9e13372c3444e9af6fc8eeef4420b09f39286728cf.png"
-      ],
-      "file": "harkness-logitech-g5.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "2f413c6ed8b82bd32f836c5be6840623231a88cec1ee3e6c23c243c03e2ae956",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g5.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/e83e19b64eb6a77f9d5dd0de527f91be853b751861d7b79f771b44ad7c430e0b.png"
-      ],
-      "file": "harkness-logitech-g710.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "5c28eb00599b3b3b58e81f60f22c2b8091f08726a8794525efaffdb14d65b7cc",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g710.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/321a72dcad0f07ad18ca724ca95213b2b8ad4f79dc61829deb316eb22ee586e3.png"
-      ],
-      "file": "harkness-logitech-g910.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "20608a050c447f314c3442378b03dbdd5b823693b35156d423d9cf68ba12caef",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g910.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/e250d548c15931442afec565a879eb6883abd9381b6fd6ca409b76ba1c31875c.png"
-      ],
-      "file": "harkness-logitech-k120.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "b14ed2177e2796525d7bb04d5621f2294f5dc19964f6930acc2c3b3154c9c302",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-k120.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/0f033831bc77ae215e8fdab46e2f5b54480873610afd5d3d480fd2c16e41789f.png"
-      ],
-      "file": "harkness-logitech-m100.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "e5d729f0dd88428591f64f932a02401f793bfda5e8fb7aa4baba4c5d448df57f",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m100.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/53312f866f6955126014a136f54209a6b92d0a41521cfbe2dd77382e0f076086.png"
-      ],
-      "file": "harkness-logitech-m185.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "4feeed43e8d1e8619eee1cf538ed45447f0fb1d26c780ede129ef86c59cde0b5",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m185.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/80e823790d4205214f5d3da7aa62570f35321461d859daef818a8e273db5f6cc.png"
-      ],
-      "file": "harkness-logitech-m570.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "fcd433ec5ef86e69e1037c360685d3c84906c0309b3a9426bfac8afc8be51ff9",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m570.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/fa834a505851252389429fdc1f84b1f4ad04e8ff0eaf9f0bbbe16bc0d6652da8.png"
-      ],
-      "file": "harkness-logitech-m705.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "e536292b0cac1c9fa531573f844e7f2be3d5a0be86a941681369b87bce9f7028",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m705.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/29c386f37d3b0aeb24b92a9891b59b7841d0db5d2fed5c910d0664ea6c885286.png"
-      ],
-      "file": "harkness-logitech-mx-revolution.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "c6ed545a358969a1e03826acf0a19aafadb34324b9724566e2fe688633150e57",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx-revolution.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/8393d80076e5e9f8f9d3a144f0d9a55ccf5feee61a15693345ce113e184565a7.png"
-      ],
-      "file": "harkness-logitech-mx300.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "1a26313aedbc643a6ffc2af28e7e2674d9c641fa1af9c17df93fc5f512d12b70",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx300.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/904797114e2d39118a3fb90f331c9626d4c2cea0f6456cfcc0b03375a64284a8.png"
-      ],
-      "file": "harkness-logitech-mx400.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "aa3f1309f784169a7605af4895b3538aabc970edaff96e476e5acdf5de560741",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx400.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/9fb0eacbbe8b46f65a5e23a7148ef6157db5d923e61ebda8a4ba7ff7ce6d27d1.png"
-      ],
-      "file": "harkness-logitech-mx518.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "a3662fd42d722c41d0988437bc593297cc1b34165d61575371c53868f69fc477",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx518.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/59046f5f4ced5ecd1276dc3a4a1038404793c5b50b79ee6e7272d2b7a9787b60.png"
-      ],
-      "file": "harkness-microsoft-digital-media-pro.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "f33396b30086ae5097f6c3b3cee879ae07cab30e20caa5797e853cebe8d480e7",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-digital-media-pro.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/a22df2b951deac3d430d62d33643e764277190e0f91509a9a27aae1a1e17759c.png"
-      ],
-      "file": "harkness-microsoft-intellimouse-explorer-3.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "3a9cac186bcc3f6f46b27d3c074a03b1886735608021b3e20f42c08794c0799e",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-intellimouse-explorer-3.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/e3469e4b4f86908395485725d452f5a3f78ca0fb697ba66fb1912f67452a7f7a.png"
-      ],
-      "file": "harkness-microsoft-intellimouse-explorer-4.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "dd2c7befacc89836f77f77efeaa281f22056ca08794c427b0522729cbfc9e352",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-intellimouse-explorer-4.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/ddcb5547d7b0db79dbdaae98482f110f308cfc86e7dcc2be61b37719a4d6f643.png"
-      ],
-      "file": "harkness-microsoft-intellimouse-optical.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "8e4c5940d0fcba344a41c69a811181a98d838069ab86d699e5df3e55d36d75d0",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-intellimouse-optical.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/111cdf487eeea3b7860554c71066a20b052e5ef6b470a91cd298688d06d27622.png"
-      ],
-      "file": "harkness-microsoft-natural-ergonomic-4000.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "1a08fe5b99fa589389681905ab10ae37717d383386bb056c07382e6e9c110bd4",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-natural-ergonomic-4000.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/ee1478af2930727635bf10fad2132955ba1cef67073ec8551d7abb69671d0dee.png"
-      ],
-      "file": "harkness-microsoft-pro-intellimouse.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "85dd6157274d273e67e002f7ac6f97ca3260dc360ab649667d3dfba07bba9d9e",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-pro-intellimouse.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/0a1e82ae0d8f66d2ab2960c87d41ac371f4de5135cdf186842f3545c6d1d6685.png"
-      ],
-      "file": "harkness-microsoft-sidewinder-force-feedback-2.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "a117c98732f995caecf374cbdca5ba7d1d9f85135ee5736745fd7a098d63d1b0",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-force-feedback-2.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/d72c54b15eab9d591055002e5852a3fe10211540cc858f29f794f880068a7df5.png"
-      ],
-      "file": "harkness-microsoft-sidewinder-mouse.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "ba06c85e07e7fc96f21eaa3123617affaf13ce5e87abfc4ce3a938c20bebdbe1",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-mouse.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/2edf8df3ed78c4aab26ccbdd196ef179ce290417a9bdc10ea76db5d40fa4e4ae.png"
-      ],
-      "file": "harkness-microsoft-sidewinder-x5.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "66f24c0125c59e4736142015b7bb6e1a222103a39613bf48c2c7930f604edf18",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-x5.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/dfc80bb3c1534e723d5b8ce4f546dd4fd12dfc668a063306e8ed9f33a8ff4b08.png"
-      ],
-      "file": "harkness-microsoft-wired-keyboard-200.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "1de9569913f0fc360b5838b10069b24875a6cbcee3c9d54b1ea5ce4d65c9fee6",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-wired-keyboard-200.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/f5064a8ddc61c1d287db0c85ba2016cf76900b2361cf3ef50750fffb73c706d5.png"
-      ],
-      "file": "harkness-microsoft-xbox-360-wireless.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "68d094cabb885729b37483234d82149fdb9a061d31c190a2961a17cacfe47598",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-360-wireless.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/63da9a4d14a263506d36fbcf1d9c6f72fb8ad83a1b8272c3943f06c6a3e87a5f.png"
-      ],
-      "file": "harkness-microsoft-xbox-360.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "1fb305987eb10e765bb7e01e9a5dad5704437400d48c7dd901a0b94da7c422c2",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-360.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/a82c367b7195563accd1eaec6bdf4bc2863c1ed419a987d52159cb8f26623ef9.png"
-      ],
-      "file": "harkness-microsoft-xbox-controller-s.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "1341e0b1cb29cfcf7ac19733d36d7d2eb952e65952b65c2b301786ac55b546d5",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-controller-s.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/f8a38101bc32b2dfe62ad78d370721c580f552297ca289efea20e5c412b9c98d.png"
-      ],
-      "file": "harkness-microsoft-xbox-duke.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "4ed6aba2b254cbf9bcbf1e2b6562ff41b6b3f5216925b68208fe9a2e55487510",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-duke.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/b02bcc00b71a1b289c7e6240335de1d6e16dae412f91dcffa51a5455990285c6.png"
-      ],
-      "file": "harkness-microsoft-xbox-elite-series-2.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "ea065342a3302d9bb40976cce27832eac47d6e01b43bbefc877cbdca75f6ca35",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-elite-series-2.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/8620a88fa88df4eba47e02b0cf71272942b5017ddbbaf6ee6d69e67025d072bf.png"
-      ],
-      "file": "harkness-microsoft-xbox-one-elite.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "4cacbb3308f18e1fac838240275d342a67a15d46b8eab19e9ac542e9fdd5a868",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-one-elite.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/82ac13af430cf7779e14eb46e964844dba54ec51afe3241370ba90e7c7e3e682.png"
-      ],
-      "file": "harkness-microsoft-xbox-one-s.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "b191d164ecb0a6a0bb7e3354292238361258170f5ef4ddf61fbde3de8e7155e2",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-one-s.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/030ec5222ce9b50b764862586949cbb731c40e58ae476102d8d07dc1ca912f84.png"
-      ],
-      "file": "harkness-microsoft-xbox-one.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "1d2a5b94eb7c581f4f985f6c2c98b0f45028acdf97f532dd22f81684c589fa5f",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-one.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/cdccfd6ad82ce75a5f3c94e7b8d04f6ef34465f46bd62c9e2b0155a442edf3eb.png"
-      ],
-      "file": "harkness-microsoft-xbox-series.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "f5fc14b7d6d1a98bec053b49c8e403f23ea805931bf6278c2f45d4ea7a4a35b8",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-series.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/a33d36099ad2b7d7d953507e6edea4c07c5d9b0662a239bd724fa85aa3d893ce.png"
-      ],
-      "file": "harkness-razer-abyssus-v2.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "3a6387a007c8c59ad0ccb62f2392ed93fa4a5c76cd9ba0692e6660b41fcea709",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-abyssus-v2.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/b38a2ade9981861c8d9ad6fde546d53fd815279d4017252a9c8b1afb133c2431.png"
-      ],
-      "file": "harkness-razer-blade-stealth-late-2017.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "c59ccb3843aef4de30905b95ec66d0d20062b670d3c12bc22a3ae0d342e67e6d",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-blade-stealth-late-2017.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/101b9246ca2aad41dbbe6f93a39b12e0a8e24264c82f9bdd0dc3b94f80249006.png"
-      ],
-      "file": "harkness-razer-deathadder-2013.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "4b53ac97697117a9a3b25d04806c6bc73f71a300442f48843f7bac05ff5ae090",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-2013.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/a74f0a1e7b41ab8b63fcba934d470b3f8dd14aefc25e44a3fd3f7fd705d2fe71.png"
-      ],
-      "file": "harkness-razer-deathadder-chroma.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "49ffb4c34235ee8cf35a44b2dd5a975e20cb4c16a73047fb8db41e34f41c8a61",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-chroma.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/396523b26c0547d6176fb61d8b964089cc84a63abe7f0bf9c10a2b2da1026508.png"
-      ],
-      "file": "harkness-razer-deathadder-elite.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "86311bfa9aed43c503c540cc9dc72dc8efa07936d4083812ca93eaab029b409e",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-elite.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/3d269b087479bc1a1b1f3301c2eddd2e13555a6158c62ba1be39d30335b68ae1.png"
-      ],
-      "file": "harkness-razer-deathadder-v2-pro.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "761cba6847a8a6b9b379bfee819a25300eaf442a56a152dfa9640790c4c64f1d",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-v2-pro.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/606b65dc621025b634814b2488732e93bf0d1da027dba54094c60c1375cc1947.png"
-      ],
-      "file": "harkness-razer-mamba-tournament-edition.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "4f4a7e9c6be55f8a2e82beddf26f2afd78efa84c84a80d520a62f4a6eec08586",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-mamba-tournament-edition.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/1e9ec3760027c7a352b2e8f2cd0595b0f80880f65ce2507c3cae19a84b8a935b.png"
-      ],
-      "file": "harkness-razer-naga-2014.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "a10335366c0d9ab601c4aa9dc13a3e738a527af1d3040fae95057acea9669f91",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-2014.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/02b2648343c49b086a4f79300c5e177feb576c05a94e9513f02e4402d8b220a2.png"
-      ],
-      "file": "harkness-razer-naga-chroma.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "f66f3ea85bfce822d03c949a8619cd5ab4ce614895eaaa838637b455a3e2cdf5",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-chroma.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/5bc562ba2b0b0aff5dad1a5e75bf2427b44d830bc3da423c87421f487481f2ef.png"
-      ],
-      "file": "harkness-razer-naga-epic-chroma.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "df7db90cab43faa179dc349649190f53cfc38b7338c14f1eea53e63b41a0dc1f",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-epic-chroma.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/e9dbbcb5357f39cd7cd4d8b72ffcd61ee271b3036de9e8e2762f74b6e7ea4581.png"
-      ],
-      "file": "harkness-razer-naga-hex-v2.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "0b8b657681d71789f01858fd47b861f434cdd285596ed954c09acb4b0e014dad",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-hex-v2.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/1f376952c45a09a24081a04783a9211071ca695aefcb7052386ec795e63daa03.png"
-      ],
-      "file": "harkness-razer-naga-hex.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "d4d8542c72a8f8442c8147b18bfd97efd7b901f57595e7042d5a59cb097a1f75",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-hex.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/cf8c306b86618d225f1be6133d840a1aa60ede5e893e70e2a7a98a17d7c4725f.png"
-      ],
-      "file": "harkness-razer-naga.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "2ecf8412a5d77736b30829ba085a5392e1e1fd51e0824bc1364a14711243b430",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/79ca4d3784b941b11277c5969e63df0915d8408e5e7599bfced2b7322856a8e6.png"
-      ],
-      "file": "harkness-razer-ornata-chroma.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "bcad25ba01c77f3ba0839ee423cd7e66dd18d7d8873c68ad2757216037b44c13",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-ornata-chroma.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/2a3ffbaafc82bbcb4d55155a217b2c72ac2e36872a353f21077a6d55087e6d3c.png"
-      ],
-      "file": "harkness-redragon-m719rgb-pro.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "b91278636ade78bb5796bd36bb32e3fad9b1fce4a1b81d61f25eea3d939688a9",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-redragon-m719rgb-pro.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/141fec6f7879545518b3fca21c2db91c7d0478af6ea38e25a223a401d99c4046.png"
-      ],
-      "file": "harkness-sony-dualsense-edge.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "4b638f0104422758020906743e3adee28dcca8518e9f7fe9a7534db8d494b500",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualsense-edge.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/ee49e351e1bda6dae70bcb7741f7b94db8065b22dfa22f53054363e97d836a31.png"
-      ],
-      "file": "harkness-sony-dualsense.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "6f5d48a7bd31f37db62746dcb6b04366d273c33ecbc27db49be57e83894db073",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualsense.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/f8ad14644de3c2a999240d2afad26d585d2abc0376cb8a523ac2626c5649b5d1.png"
-      ],
-      "file": "harkness-sony-dualshock-4-zct1.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "176bc8b78dad59c6277725ae09ec3f7e79aa6166b4547cbf84e9a2441370cc94",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualshock-4-zct1.svg"
-      ],
-      "author": "Harkness"
-    },
-    {
-      "derived_pngs": [
-        "images/d1378b8a4e8a0a96f436e996a6856d5b90ac0f47a036da8935c1878de9da760b.png"
-      ],
-      "file": "harkness-sony-dualshock-4-zct2.svg",
-      "license": "CC-BY-4.0",
-      "source": "harkness",
-      "source_sha256": "2878eccdbaf525a4ab95066b8badcc20dc39a68aefa3af43e19bc4e07ed6e389",
-      "upstream": [
-        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualshock-4-zct2.svg"
-      ],
-      "author": "Harkness"
     },
     {
       "derived_pngs": [
@@ -2402,18 +1343,6 @@
     },
     {
       "derived_pngs": [
-        "images/abbfe660c8b9a9ebae3d3815b94409b8df4749bf541ba00d7db2ef80e5258067.png"
-      ],
-      "file": "logitech-g602.svg",
-      "license": "GPL-2.0",
-      "source": "piper",
-      "source_sha256": "8e0fa7b1adfc09bb55fa0911bacc7447c0f045570cd8dddcab1d9fb4595c71ee",
-      "upstream": [
-        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g602.svg"
-      ]
-    },
-    {
-      "derived_pngs": [
         "images/76a1f6ad8cc8b4c5388dc68f5c6a4c07facf881248c0b377611991d4778926be.png"
       ],
       "file": "logitech-g603.svg",
@@ -2422,18 +1351,6 @@
       "source_sha256": "2e66cac13520084958b1fc059d8e9ebdf94ddd9e854688754a63d39182cc9853",
       "upstream": [
         "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g603.svg"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/f5bb7ff4191638a56708f1a5bcbd443501851dbd702023d66f027aaa78430553.png"
-      ],
-      "file": "logitech-g604.svg",
-      "license": "GPL-2.0",
-      "source": "piper",
-      "source_sha256": "0173da256e18d2a8d7f9391e6476a881518b0204fded8b86b8a65394bba46345",
-      "upstream": [
-        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g604.svg"
       ]
     },
     {
@@ -2546,18 +1463,6 @@
     },
     {
       "derived_pngs": [
-        "images/79d73f626f96711f369b20f5754bf4eb5939caa38e3e857c34bbb406bf76e96e.png"
-      ],
-      "file": "logitech-mx-ergo.svg",
-      "license": "GPL-2.0",
-      "source": "piper",
-      "source_sha256": "5e95e6c86b5243ab63f8aeae1536d2c307902bc3ab5c2fbc40c26c2855ba1996",
-      "upstream": [
-        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-ergo.svg"
-      ]
-    },
-    {
-      "derived_pngs": [
         "images/b854130f0e066390f46d9f58dc73627aa84046eac4e85f00986d795b6fb946ca.png"
       ],
       "file": "logitech-mx-master-2s.svg",
@@ -2590,18 +1495,6 @@
       "source_sha256": "64e6f238585caa3e2d339729a7296b4307e10ca6910883fdcea98171a8cfd7b1",
       "upstream": [
         "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-master-3s.svg"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/322c60bf5967002c52a0a32221bfcb1867e11ff94339d28ed107071504bb724b.png"
-      ],
-      "file": "logitech-mx-vertical.svg",
-      "license": "GPL-2.0",
-      "source": "piper",
-      "source_sha256": "fc8380223116557292eb1d962339a74deace836198877443846ccf38b1a3d39e",
-      "upstream": [
-        "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-mx-vertical.svg"
       ]
     },
     {
@@ -2734,18 +1627,6 @@
       "source_sha256": "9a4521161ebf858945ae90da97cd68e0088028a6dd3a4d0ea81af2c56fca9c1a",
       "upstream": [
         "https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/steelseries-senseiraw.svg"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/68909b849e7b7a9e1b635a161cf5e53af0437eaa5757f8a054ecfabe9f09974d.png"
-      ],
-      "file": "razer-basilisk_v3.svg",
-      "license": "GPL-3.0",
-      "source": "polychromatic",
-      "source_sha256": "8dc32634d27b93d8d3bff46c48d92cb4fb9d0f6f235f4ee744c590dc32614ca2",
-      "upstream": [
-        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/basilisk_v3.svg"
       ]
     },
     {
@@ -2942,30 +1823,6 @@
     },
     {
       "derived_pngs": [
-        "images/16e49b693f6f6db281fcc7b49bd3e21d459938d59d2e32543d655bdedaa5d13f.png"
-      ],
-      "file": "razer-mamba.svg",
-      "license": "GPL-3.0",
-      "source": "polychromatic",
-      "source_sha256": "f1d146ad6e06f314672062c7912f813cbe4ce94dba6e68f2e72410c9f79f9d63",
-      "upstream": [
-        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/mamba.svg"
-      ]
-    },
-    {
-      "derived_pngs": [
-        "images/c395e69bb4dcabdbc5f8ca1a151494e2122e8b5b0cc7bfde540dae093f333d03.png"
-      ],
-      "file": "razer-mamba_elite.svg",
-      "license": "GPL-3.0",
-      "source": "polychromatic",
-      "source_sha256": "d23cb41f3a99713932c551ab5f2b925d22326c07e3a0080590d0ed1d509a3ceb",
-      "upstream": [
-        "https://github.com/polychromatic/polychromatic/blob/9baaec5e5e210955e0cdc332b26b52e04146fe06/data/devicemaps/mamba_elite.svg"
-      ]
-    },
-    {
-      "derived_pngs": [
         "images/bec75862fdbe54f74a0cccd4e6f484e0ffd6310068286048f2c9919f4d73b364.png"
       ],
       "file": "razer-ornata_v2_us.svg",
@@ -2978,6 +1835,383 @@
     },
     {
       "derived_pngs": [
+        "images/4ba6c73a786bf387a204cc3fb1aec070c446efa216adbf07069b7d19f0bafed8.png"
+      ],
+      "file": "harkness-3dconnexion-space-navigator.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1c0e19641428b5fcd8a1df6f363da3a34d883f4733a161d523afc3466ba1e373",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-3dconnexion-space-navigator.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/2d036fffb4527aa561b59c35475d62b974b409ce6b0e834190d044438132b658.png"
+      ],
+      "file": "harkness-8bitdo-m30.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "63c44bd7c9bf6768245e7c381d196e047da0a39737eae9064a721ed5e2f9c769",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-8bitdo-m30.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/273fcfe3b76d38aac4f97f2e153b5537ef48c82d1122e3fa020e672bb04b151b.png"
+      ],
+      "file": "harkness-8bitdo-sf30.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "5d252440823b88486c0f80d755429b396ced3e9aec19bf64d60dbbc28786be97",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-8bitdo-sf30.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/145cd913aaeb941016cb7202177df95594ee35d4f3661a7c3ebe7f59b0a3dcf3.png"
+      ],
+      "file": "harkness-apple-aluminium-keyboard.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "a602a95db50220752c47a917a600ea6a9e271d6e1eed2574eec5c1d2b3ca8269",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-aluminium-keyboard.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/506153d725b5d80015d0c2869c63aca25c7292b8336747da369713637d1055b3.png"
+      ],
+      "file": "harkness-apple-aluminium-mini-keyboard.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "8230273fd74e7712c66d535433385323295aba7670ca96e45d87cfec7f399a7d",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-aluminium-mini-keyboard.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/1634612b9aa236f0433a9aa413593af3192aee487acf00d9deededd6825f333a.png"
+      ],
+      "file": "harkness-apple-magic-keyboard.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "c67a24b14d21e850ac12b33233633f3c23f9d592ce81d84e1fb43601a21058b3",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-keyboard.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/0031fadae9380c7fe3e00e6a30ea765af369143ab0392e357f37cad11f24ec5f.png"
+      ],
+      "file": "harkness-apple-magic-mouse-2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "d94a86d58634951772503b930390adb1a4c52739d731936fe7cfc973840d36f0",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-mouse-2.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/a83d2ed5525ead000c3e8a6a18024d384d69892016f01e785f6eef576f4b09e4.png"
+      ],
+      "file": "harkness-apple-magic-mouse.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "6c5ee9f24f2054c64b1408a8d3aec7d42f09774d7fe29fdd42c6dbc2b29853d1",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-magic-mouse.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/2c195c7baa14a135ea4e08dd4378999e1bda84c167b977743f89c6858881b11b.png"
+      ],
+      "file": "harkness-apple-mighty-mouse.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "98efba4ea2808291d00d9ab6bda64d623f8196c3e997d55841f456dcfcba6100",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-mighty-mouse.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/a4323d7870fee3c723046a9d44e55b0ea62d86b800e6f90a8e1fd2d81c348142.png"
+      ],
+      "file": "harkness-apple-pro-keyboard.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "f67adc6498eda089d8f7ad02b5fe6782b84cb7af78df6e706e148b2e39571a4b",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-pro-keyboard.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/27bcec63fd51b654f1d44241b3ffe09edf755a0a0a15aedd155caa3a63ecb72c.png"
+      ],
+      "file": "harkness-apple-usb-keyboard.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1fb56da26dbb02eec9e67efd255c4e185bb3d73a8a5b3ef7f311d76fed1632ca",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-usb-keyboard.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/72d45ee3e255a64889629e0b6e085d283d6d85e0c41abba198575b70fbc7601d.png"
+      ],
+      "file": "harkness-apple-usb-mouse.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "a7e1e76012bbdc2cbe5310e21ff7e8bc286946294ee31bade5bd628f10830b2a",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-apple-usb-mouse.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/ea19b5ab5a467d2781f63b9585cc79a6276d73b889233337763cacbef1e0c5cd.png"
+      ],
+      "file": "harkness-atk-n9-pro.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "766348c79cf39b718799dbf0c0ab9439409736c027efb9f890361760d5ad4e51",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-atk-n9-pro.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/681da559eea4bd6aa09fd4af5b37e5328a27a8554786e36261a26149316aa6cb.png"
+      ],
+      "file": "harkness-atk-zero.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "aa1b1caad8d32842f3f965c12d36479a7b2d520f4d5256e8f3e599743e5c0c49",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-atk-zero.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/b141b750c757e6596c4bd1863a83a9b063fb9e4a72ae427f29f6af6208ead934.png"
+      ],
+      "file": "harkness-attack-shark-r11-ultra.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "615f463d0bd7fdbc67cdca1ebfade8def7e197a93717821d87179e72785bcd6b",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-attack-shark-r11-ultra.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/b94ea78f2882a65928e15aa6736ced9bdce6cd58e656e1a5208b7e62f15272de.png"
+      ],
+      "file": "harkness-corsair-dark-core-pro.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "7ef16422a7f315ab9b7d3495207d80d8c08ab48162134119a86d3d481eaac3ae",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-dark-core-pro.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/9b1c1b244085fbbc167cba5c193cc934c432994d45541fe8a008a5bae194a50b.png"
+      ],
+      "file": "harkness-corsair-dark-core.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "9694df13c7e687ca46db681dfe18ae316eba870496c22a3b151d1a7347e277b9",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-dark-core.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/51c0f7e5b439b8a5be3348f48b2ac77ac5c73220aab3a5a11671f11496c8ba74.png"
+      ],
+      "file": "harkness-corsair-harpoon-wireless.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "762a8ebe9b1f6884d719ad9d59547b83fa604cbb6343ef5adcb1732df8cd7330",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-harpoon-wireless.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/79ae3bab16e37a65a697afc0090afb8633ef61e8940e7890adb5740978c2e60a.png"
+      ],
+      "file": "harkness-corsair-harpoon.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "47e0669fc5d52a9817924c47a05190e9e738fefdc78c4d67093b32d515e1ba31",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-harpoon.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/0db60cf8d3892b8dde4d939b3cd64b7e8805a3d033480ce22cd99f30a22273d0.png"
+      ],
+      "file": "harkness-corsair-katar-pro.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "ff7347ef196ee35e3ab0dd0ea7ced4e96211b9f4de65ede3a5eb36c5fbac46f1",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-katar-pro.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/653116cfbe0fd3e67ea513b749e12ef8305d290d9aa91bb518fc9820d1d3f9ef.png"
+      ],
+      "file": "harkness-corsair-katar.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "30be55abc6574d90d94edba8d017502eadeef4b1de9863a980e977cf997c7ece",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-katar.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/1a843d2c3f4257352df7671b57443733f8ba234fbed5e8053d27a6d2b207ad5d.png"
+      ],
+      "file": "harkness-corsair-m65-elite.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "0c64a7940069fc0bdee49f3a00f404b951f1670a30c7e0b6da76aedf3b106606",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-m65-elite.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/c9d1d78855db261026d18b944ed98d32e3384e1f585df2f59ad391bc2324e2f6.png"
+      ],
+      "file": "harkness-corsair-m65.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1a52a8bc792be6052429ebc48eb44c9f9a797761ebfcea8f899ff47ae2a2a4a9",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-m65.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/fc0f74c171c026bd45991b1e0647034952525fce33ac19caef1c9963bb2f439a.png"
+      ],
+      "file": "harkness-corsair-sabre.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "cc0a2fa8a43b124e99f2f9f8b91d6581523889174828b19d19749a10cf0a3302",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-sabre.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/9fc97c4ab702db49c41315a580a15c34d7d3d9ae579d376b6bc740146ae9ba08.png"
+      ],
+      "file": "harkness-corsair-scimitar.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "9c798b0c81d237a803c18b183b00f39ed807d60b084fd8c8285dac3d6ab0eab6",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-corsair-scimitar.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/f24405d8dc04191e2cf2fc1c2c7d5b8f9a42a70022fc8447ad2aaec8ec3266eb.png"
+      ],
+      "file": "harkness-darmoshark-m3.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "95c9158bba1b5ec6536983227de765a76ed6854ca834b8db361d5bbe696f82cb",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-darmoshark-m3.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/2e85028736f9dd51bf2c5d727a34fb80786f4b15cef3fca4c107656d03361b49.png"
+      ],
+      "file": "harkness-dell-l100.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "38d45b359a4071cd21a45a7faf8321532baa81ce6b7b60dc86f1b582232796b7",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-l100.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/19b7672bead2a1738beab10eeee64909f7b08531faf57975772d075a4849fd3b.png"
+      ],
+      "file": "harkness-dell-rt7d50.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "fc0653779cb1a1fa9238ecc934a7b46327e0c073ae41357c0ba1381123e19b61",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-rt7d50.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/eb422c2416609e1cc749dd972ca1866fc7aca8f70d31596286b3ea1cbf3e2bce.png"
+      ],
+      "file": "harkness-dell-sk-8115.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "8b43bbfccc31760c3f005d8586c9762bb5fc2fcc9e5e546f7edb398cdf5238be",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-dell-sk-8115.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
         "images/3d0e6955faa2d2c2987e042590899125513d6aa26df27b092b7b655c8c467ce9.png"
       ],
       "file": "harkness-fifine-am8.svg",
@@ -2986,6 +2220,994 @@
       "source_sha256": "666a742f2c17036983b75766e094debe5e75d3d4d5b886b726b5fde413f78129",
       "upstream": [
         "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-fifine-am8.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/41115782c2a63b8c697e45b9fe2912a90a5d19c7c565e66f59149888f11acce3.png"
+      ],
+      "file": "harkness-lenovo-thinkpad-keyboard-trackpoint.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "7d5331bb7890558e8ba47404852f6f95d4ff4fb2f95b01a0bfd650440cda7eb5",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-lenovo-thinkpad-keyboard-trackpoint.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/6e5bdc46374c8f56351b73a769b4844bfa4d8f73f8a2b119dc0a7769d41ed998.png"
+      ],
+      "file": "harkness-logitech-attack-3.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "c50cb80083ed92c393aa92932b28c2cce6edebfa8b8366e376419da293c8ffb7",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-attack-3.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/2f26c1beb35a1e7be9cf2756ee1100c7367cd0dfc1b300dcf1b33662379f5cde.png"
+      ],
+      "file": "harkness-logitech-f310.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "164a53d86a400fcd0506d67906d4438adf963eb0ba01ea5ba933c183760c6bb1",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f310.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/fd5763a74b11fe6a07a05ab113cb88786af6ff491a3ca5c251e3e5bb0eaaf0cd.png"
+      ],
+      "file": "harkness-logitech-f510.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "485fea1152d9005f16b865a4d40507e426de339604b1e8783de113895f258e61",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f510.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/8003e2797d03a69fadea4336484649dbbd25a04b6c6337553ed895367a8dc0ca.png"
+      ],
+      "file": "harkness-logitech-f710.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "980fad5636be2ebbb66cd50b7cf45e49bff5d48b6762f9157bfba30bc52eb694",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f710.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/0d2d792959f4f6305a92b5f95ff437f34872e45383672c66a9380953be3846a8.png"
+      ],
+      "file": "harkness-logitech-g15-refresh.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4814294f2d1344b4b712731a239ff47138c8ef0305ba745dabaffe03e8626d38",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g15-refresh.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/adfd6621bbcdc325f342e78834b97f74b46ee282be45fd16549402a485ab1cfb.png"
+      ],
+      "file": "harkness-logitech-g15.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "5007b208362d6af797cc51323cafa94b8a7bb99ae78915d8bc24741c4e0fc154",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g15.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/eda2e1d03a983574320e0ecb05f5e0a13b68d0ad6801fedf6a2bc1f4732ef4ab.png"
+      ],
+      "file": "harkness-logitech-g203.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "2dc1a759430e663286732aaaf4b6c1ef12b1f09e59ccc628157bc399a886536f",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g203.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/b65a730ddc8eedb61980f3ff4a5e1005a2e44322f53d5853db5ec07f2c995bf4.png"
+      ],
+      "file": "harkness-logitech-g305.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "45f5bfda75568faaab2ec32c422aa02c0b607670091ff4282c9dfe8ee2ecda7b",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g305.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/0d9c42ad304adacc6f696923d54dd0fa504bd62325884abc223540c817d5b880.png"
+      ],
+      "file": "harkness-logitech-g35.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "3721f45c78d8f465d06b030948c64d8c4c604bb4ea9887c05ab931969321fa9c",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g35.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/96e22e4241f4777cc0c74adbc597d47a17634e4574d5abb7581aed21928426c7.png"
+      ],
+      "file": "harkness-logitech-g5-2007.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "d5d53209a105b13a73d52288ea66068faf3600ba1c31c23cbae6e05ca14bd257",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g5-2007.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/fd97e6589ea4c4065c5dba9e13372c3444e9af6fc8eeef4420b09f39286728cf.png"
+      ],
+      "file": "harkness-logitech-g5.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "2f413c6ed8b82bd32f836c5be6840623231a88cec1ee3e6c23c243c03e2ae956",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g5.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/2c2e2ccf6f2d35f44ef8f441855a42ca1f4bd9189af8c1637db579433465206c.png"
+      ],
+      "file": "harkness-logitech-g602.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "3de2bc089abd14b841a8fa6307055cf28222c81ac23776390f8c711a4ff0265e",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g602.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/412062542e8810ec231c3c3d1385bc2f9902749cf71406648401a7155c20cd21.png"
+      ],
+      "file": "harkness-logitech-g604.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "810f05f64103e3bcc9caf48f246aa9dd1b5d6ec34401d72b4d758792cd139802",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g604.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/e83e19b64eb6a77f9d5dd0de527f91be853b751861d7b79f771b44ad7c430e0b.png"
+      ],
+      "file": "harkness-logitech-g710.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "5c28eb00599b3b3b58e81f60f22c2b8091f08726a8794525efaffdb14d65b7cc",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g710.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/d240b59f606872e14452c70a7ac50b45a0408f5c789c812bdf7c1aecd5fb57c8.png"
+      ],
+      "file": "harkness-logitech-g910.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "0da9f73bee380efa93115816d23a9b6bbcc16212d9f0242cfce59efb11e81ead",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g910.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/e250d548c15931442afec565a879eb6883abd9381b6fd6ca409b76ba1c31875c.png"
+      ],
+      "file": "harkness-logitech-k120.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "b14ed2177e2796525d7bb04d5621f2294f5dc19964f6930acc2c3b3154c9c302",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-k120.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/0f033831bc77ae215e8fdab46e2f5b54480873610afd5d3d480fd2c16e41789f.png"
+      ],
+      "file": "harkness-logitech-m100.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "e5d729f0dd88428591f64f932a02401f793bfda5e8fb7aa4baba4c5d448df57f",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m100.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/53312f866f6955126014a136f54209a6b92d0a41521cfbe2dd77382e0f076086.png"
+      ],
+      "file": "harkness-logitech-m185.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4feeed43e8d1e8619eee1cf538ed45447f0fb1d26c780ede129ef86c59cde0b5",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m185.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/80e823790d4205214f5d3da7aa62570f35321461d859daef818a8e273db5f6cc.png"
+      ],
+      "file": "harkness-logitech-m570.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "fcd433ec5ef86e69e1037c360685d3c84906c0309b3a9426bfac8afc8be51ff9",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m570.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/fa834a505851252389429fdc1f84b1f4ad04e8ff0eaf9f0bbbe16bc0d6652da8.png"
+      ],
+      "file": "harkness-logitech-m705.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "e536292b0cac1c9fa531573f844e7f2be3d5a0be86a941681369b87bce9f7028",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-m705.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/6bd80349d26743feb92801294b9d41bf9a78bb4a4e791ef4dc89f383d5c99eb4.png"
+      ],
+      "file": "harkness-logitech-mx-ergo.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "85cf329fcb9d75a0811e8927324b08a9db370243be49fd39482e9d84faaccd14",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx-ergo.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/29c386f37d3b0aeb24b92a9891b59b7841d0db5d2fed5c910d0664ea6c885286.png"
+      ],
+      "file": "harkness-logitech-mx-revolution.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "c6ed545a358969a1e03826acf0a19aafadb34324b9724566e2fe688633150e57",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx-revolution.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/d87b84424c10dd220bd53fba98812bef9d622cebfd0034e95a2f688f5c309ce0.png"
+      ],
+      "file": "harkness-logitech-mx-vertical.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "5e00f423a60abd3c03c2bc3e5915e1aa3aca89c0e48285944744e98958b1c6fc",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx-vertical.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/8393d80076e5e9f8f9d3a144f0d9a55ccf5feee61a15693345ce113e184565a7.png"
+      ],
+      "file": "harkness-logitech-mx300.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1a26313aedbc643a6ffc2af28e7e2674d9c641fa1af9c17df93fc5f512d12b70",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx300.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/904797114e2d39118a3fb90f331c9626d4c2cea0f6456cfcc0b03375a64284a8.png"
+      ],
+      "file": "harkness-logitech-mx400.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "aa3f1309f784169a7605af4895b3538aabc970edaff96e476e5acdf5de560741",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx400.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/9fb0eacbbe8b46f65a5e23a7148ef6157db5d923e61ebda8a4ba7ff7ce6d27d1.png"
+      ],
+      "file": "harkness-logitech-mx518.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "a3662fd42d722c41d0988437bc593297cc1b34165d61575371c53868f69fc477",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-mx518.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/59046f5f4ced5ecd1276dc3a4a1038404793c5b50b79ee6e7272d2b7a9787b60.png"
+      ],
+      "file": "harkness-microsoft-digital-media-pro.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "f33396b30086ae5097f6c3b3cee879ae07cab30e20caa5797e853cebe8d480e7",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-digital-media-pro.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/a22df2b951deac3d430d62d33643e764277190e0f91509a9a27aae1a1e17759c.png"
+      ],
+      "file": "harkness-microsoft-intellimouse-explorer-3.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "3a9cac186bcc3f6f46b27d3c074a03b1886735608021b3e20f42c08794c0799e",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-intellimouse-explorer-3.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/e3469e4b4f86908395485725d452f5a3f78ca0fb697ba66fb1912f67452a7f7a.png"
+      ],
+      "file": "harkness-microsoft-intellimouse-explorer-4.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "dd2c7befacc89836f77f77efeaa281f22056ca08794c427b0522729cbfc9e352",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-intellimouse-explorer-4.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/ddcb5547d7b0db79dbdaae98482f110f308cfc86e7dcc2be61b37719a4d6f643.png"
+      ],
+      "file": "harkness-microsoft-intellimouse-optical.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "8e4c5940d0fcba344a41c69a811181a98d838069ab86d699e5df3e55d36d75d0",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-intellimouse-optical.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/111cdf487eeea3b7860554c71066a20b052e5ef6b470a91cd298688d06d27622.png"
+      ],
+      "file": "harkness-microsoft-natural-ergonomic-4000.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1a08fe5b99fa589389681905ab10ae37717d383386bb056c07382e6e9c110bd4",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-natural-ergonomic-4000.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/ee1478af2930727635bf10fad2132955ba1cef67073ec8551d7abb69671d0dee.png"
+      ],
+      "file": "harkness-microsoft-pro-intellimouse.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "85dd6157274d273e67e002f7ac6f97ca3260dc360ab649667d3dfba07bba9d9e",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-pro-intellimouse.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/0a1e82ae0d8f66d2ab2960c87d41ac371f4de5135cdf186842f3545c6d1d6685.png"
+      ],
+      "file": "harkness-microsoft-sidewinder-force-feedback-2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "a117c98732f995caecf374cbdca5ba7d1d9f85135ee5736745fd7a098d63d1b0",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-force-feedback-2.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/d72c54b15eab9d591055002e5852a3fe10211540cc858f29f794f880068a7df5.png"
+      ],
+      "file": "harkness-microsoft-sidewinder-mouse.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "ba06c85e07e7fc96f21eaa3123617affaf13ce5e87abfc4ce3a938c20bebdbe1",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-mouse.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/2edf8df3ed78c4aab26ccbdd196ef179ce290417a9bdc10ea76db5d40fa4e4ae.png"
+      ],
+      "file": "harkness-microsoft-sidewinder-x5.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "66f24c0125c59e4736142015b7bb6e1a222103a39613bf48c2c7930f604edf18",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-sidewinder-x5.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/dfc80bb3c1534e723d5b8ce4f546dd4fd12dfc668a063306e8ed9f33a8ff4b08.png"
+      ],
+      "file": "harkness-microsoft-wired-keyboard-200.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1de9569913f0fc360b5838b10069b24875a6cbcee3c9d54b1ea5ce4d65c9fee6",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-wired-keyboard-200.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/f5064a8ddc61c1d287db0c85ba2016cf76900b2361cf3ef50750fffb73c706d5.png"
+      ],
+      "file": "harkness-microsoft-xbox-360-wireless.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "68d094cabb885729b37483234d82149fdb9a061d31c190a2961a17cacfe47598",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-360-wireless.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/63da9a4d14a263506d36fbcf1d9c6f72fb8ad83a1b8272c3943f06c6a3e87a5f.png"
+      ],
+      "file": "harkness-microsoft-xbox-360.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1fb305987eb10e765bb7e01e9a5dad5704437400d48c7dd901a0b94da7c422c2",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-360.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/a82c367b7195563accd1eaec6bdf4bc2863c1ed419a987d52159cb8f26623ef9.png"
+      ],
+      "file": "harkness-microsoft-xbox-controller-s.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1341e0b1cb29cfcf7ac19733d36d7d2eb952e65952b65c2b301786ac55b546d5",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-controller-s.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/f8a38101bc32b2dfe62ad78d370721c580f552297ca289efea20e5c412b9c98d.png"
+      ],
+      "file": "harkness-microsoft-xbox-duke.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4ed6aba2b254cbf9bcbf1e2b6562ff41b6b3f5216925b68208fe9a2e55487510",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-duke.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/b02bcc00b71a1b289c7e6240335de1d6e16dae412f91dcffa51a5455990285c6.png"
+      ],
+      "file": "harkness-microsoft-xbox-elite-series-2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "ea065342a3302d9bb40976cce27832eac47d6e01b43bbefc877cbdca75f6ca35",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-elite-series-2.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/8620a88fa88df4eba47e02b0cf71272942b5017ddbbaf6ee6d69e67025d072bf.png"
+      ],
+      "file": "harkness-microsoft-xbox-one-elite.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4cacbb3308f18e1fac838240275d342a67a15d46b8eab19e9ac542e9fdd5a868",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-one-elite.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/82ac13af430cf7779e14eb46e964844dba54ec51afe3241370ba90e7c7e3e682.png"
+      ],
+      "file": "harkness-microsoft-xbox-one-s.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "b191d164ecb0a6a0bb7e3354292238361258170f5ef4ddf61fbde3de8e7155e2",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-one-s.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/030ec5222ce9b50b764862586949cbb731c40e58ae476102d8d07dc1ca912f84.png"
+      ],
+      "file": "harkness-microsoft-xbox-one.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "1d2a5b94eb7c581f4f985f6c2c98b0f45028acdf97f532dd22f81684c589fa5f",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-one.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/cdccfd6ad82ce75a5f3c94e7b8d04f6ef34465f46bd62c9e2b0155a442edf3eb.png"
+      ],
+      "file": "harkness-microsoft-xbox-series.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "f5fc14b7d6d1a98bec053b49c8e403f23ea805931bf6278c2f45d4ea7a4a35b8",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-series.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/a33d36099ad2b7d7d953507e6edea4c07c5d9b0662a239bd724fa85aa3d893ce.png"
+      ],
+      "file": "harkness-razer-abyssus-v2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "3a6387a007c8c59ad0ccb62f2392ed93fa4a5c76cd9ba0692e6660b41fcea709",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-abyssus-v2.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/9bac01c1ebd74da224a5ff57b2dfbed338901c1bae1e2ccc3b8881dc8749da44.png"
+      ],
+      "file": "harkness-razer-basilisk-v2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "088162bb65ce4db1b5ad8e118f4d30a6e763edb718eb2ec499ac9c41d5807235",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-basilisk-v2.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/b918db6eaef3645f8105fe0f0605d8d3b029064c7a4a25b797a33a49c97af297.png"
+      ],
+      "file": "harkness-razer-basilisk-v3.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "8621e7091b865733e82fd79db381d0e6efae44a060f0f951ca8d3b5c405d4b1f",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-basilisk-v3.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/b38a2ade9981861c8d9ad6fde546d53fd815279d4017252a9c8b1afb133c2431.png"
+      ],
+      "file": "harkness-razer-blade-stealth-late-2017.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "c59ccb3843aef4de30905b95ec66d0d20062b670d3c12bc22a3ae0d342e67e6d",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-blade-stealth-late-2017.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/a7e37d79414f4788e1b7231877eb12a1ace3e2d8b0daa15e3c0e4c197160d409.png"
+      ],
+      "file": "harkness-razer-cobra.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "019b8eebf9f30dcf228b84ce542d17ec41b625f3e89f8c71ee809292ddd1b798",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-cobra.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/101b9246ca2aad41dbbe6f93a39b12e0a8e24264c82f9bdd0dc3b94f80249006.png"
+      ],
+      "file": "harkness-razer-deathadder-2013.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4b53ac97697117a9a3b25d04806c6bc73f71a300442f48843f7bac05ff5ae090",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-2013.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/bd31f438a6c37ac85658f4dfbc91d5d870d5df7ebedd290d1b76681f2c305f7c.png"
+      ],
+      "file": "harkness-razer-deathadder-chroma.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "9ffdcf1106e807c6bad7e1cd1fd401cf75f9e52be42f5c8ad353ddceff7fcd8c",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-chroma.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/7bfad94cb1f37dbf1da01cacf632fb346156a5cd1dafdd5105aa170cde19bb74.png"
+      ],
+      "file": "harkness-razer-deathadder-elite.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "79a65a09ecf3c8310c5bd0ab2ee1375f3d27bb1c31c3169e9aed1c551b33980d",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-elite.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/3d269b087479bc1a1b1f3301c2eddd2e13555a6158c62ba1be39d30335b68ae1.png"
+      ],
+      "file": "harkness-razer-deathadder-v2-pro.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "761cba6847a8a6b9b379bfee819a25300eaf442a56a152dfa9640790c4c64f1d",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-v2-pro.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/9ed8e45211509991ddd800c84bc99747db21613eca6315152aab7fecbf8a48f4.png"
+      ],
+      "file": "harkness-razer-deathadder-v2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "5d36bd0de49d73ae897c895188d53d9acd01cab33dc9108576b702309136abbb",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-v2.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/d046574f508f23610b3f7365325edc5f47513c4ecad3cb2d840331d422ce2653.png"
+      ],
+      "file": "harkness-razer-deathadder-v3.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "dca707314a861b4a700f9f236212cebb945063a10fb31e784051cc56873cbf7b",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-v3.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/f2834b66fc0844ea73b7aeba3a94fde402917d000069cb919a26cf0fe627f611.png"
+      ],
+      "file": "harkness-razer-mamba-2015.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "d7f806bbc16f3826a5335ef7a8baf2f038320b648d58da43f07135814d6d3f79",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-mamba-2015.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/6aedf9a688ac639730ec4d0b174aeb9ab18b8676c09f7f0b3b69fdc48b1e2c9d.png"
+      ],
+      "file": "harkness-razer-mamba-elite.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "6f2cd93f141792a66fdf1c51571a14674033ace8b6c937129416521b8ace5fb4",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-mamba-elite.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/606b65dc621025b634814b2488732e93bf0d1da027dba54094c60c1375cc1947.png"
+      ],
+      "file": "harkness-razer-mamba-tournament-edition.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4f4a7e9c6be55f8a2e82beddf26f2afd78efa84c84a80d520a62f4a6eec08586",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-mamba-tournament-edition.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/1e9ec3760027c7a352b2e8f2cd0595b0f80880f65ce2507c3cae19a84b8a935b.png"
+      ],
+      "file": "harkness-razer-naga-2014.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "a10335366c0d9ab601c4aa9dc13a3e738a527af1d3040fae95057acea9669f91",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-2014.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/02b2648343c49b086a4f79300c5e177feb576c05a94e9513f02e4402d8b220a2.png"
+      ],
+      "file": "harkness-razer-naga-chroma.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "f66f3ea85bfce822d03c949a8619cd5ab4ce614895eaaa838637b455a3e2cdf5",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-chroma.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/5bc562ba2b0b0aff5dad1a5e75bf2427b44d830bc3da423c87421f487481f2ef.png"
+      ],
+      "file": "harkness-razer-naga-epic-chroma.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "df7db90cab43faa179dc349649190f53cfc38b7338c14f1eea53e63b41a0dc1f",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-epic-chroma.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/e9dbbcb5357f39cd7cd4d8b72ffcd61ee271b3036de9e8e2762f74b6e7ea4581.png"
+      ],
+      "file": "harkness-razer-naga-hex-v2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "0b8b657681d71789f01858fd47b861f434cdd285596ed954c09acb4b0e014dad",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-hex-v2.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/1f376952c45a09a24081a04783a9211071ca695aefcb7052386ec795e63daa03.png"
+      ],
+      "file": "harkness-razer-naga-hex.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "d4d8542c72a8f8442c8147b18bfd97efd7b901f57595e7042d5a59cb097a1f75",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga-hex.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/cf8c306b86618d225f1be6133d840a1aa60ede5e893e70e2a7a98a17d7c4725f.png"
+      ],
+      "file": "harkness-razer-naga.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "2ecf8412a5d77736b30829ba085a5392e1e1fd51e0824bc1364a14711243b430",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-naga.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/79ca4d3784b941b11277c5969e63df0915d8408e5e7599bfced2b7322856a8e6.png"
+      ],
+      "file": "harkness-razer-ornata-chroma.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "bcad25ba01c77f3ba0839ee423cd7e66dd18d7d8873c68ad2757216037b44c13",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-ornata-chroma.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/eef9d81205b3e52fd4ca2e26b5e2d8adaf06e5b9e013b04dbfeb8cf5f289b9a4.png"
+      ],
+      "file": "harkness-razer-viper-mini.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "dc2e66a92ae5bf0429a67e3bffa685e744809e1878cfa809d300795b7b3ae64b",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-viper-mini.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/3c443117ec945273d4df903446fd5cbd83e8fa0ae062b2d970c9705ada0486aa.png"
+      ],
+      "file": "harkness-razer-viper-v3-pro.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "450972d0c6a2b6fca6dd3d3952d9b8eb610029ba0e2e3c53202b7c88bc1d3403",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-viper-v3-pro.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/3a6508c5232e9f3ec6683fd20462bb8bd8f3f81f5ec6abba6aa39875c2a6b44a.png"
+      ],
+      "file": "harkness-razer-viper.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "a30249b88ca06d7277426c1c49a20d2086b440152f80951252d1cf326cd18fcf",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-viper.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/2a3ffbaafc82bbcb4d55155a217b2c72ac2e36872a353f21077a6d55087e6d3c.png"
+      ],
+      "file": "harkness-redragon-m719rgb-pro.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "b91278636ade78bb5796bd36bb32e3fad9b1fce4a1b81d61f25eea3d939688a9",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-redragon-m719rgb-pro.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/141fec6f7879545518b3fca21c2db91c7d0478af6ea38e25a223a401d99c4046.png"
+      ],
+      "file": "harkness-sony-dualsense-edge.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "4b638f0104422758020906743e3adee28dcca8518e9f7fe9a7534db8d494b500",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualsense-edge.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/ee49e351e1bda6dae70bcb7741f7b94db8065b22dfa22f53054363e97d836a31.png"
+      ],
+      "file": "harkness-sony-dualsense.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "6f5d48a7bd31f37db62746dcb6b04366d273c33ecbc27db49be57e83894db073",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualsense.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/f8ad14644de3c2a999240d2afad26d585d2abc0376cb8a523ac2626c5649b5d1.png"
+      ],
+      "file": "harkness-sony-dualshock-4-zct1.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "176bc8b78dad59c6277725ae09ec3f7e79aa6166b4547cbf84e9a2441370cc94",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualshock-4-zct1.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/d1378b8a4e8a0a96f436e996a6856d5b90ac0f47a036da8935c1878de9da760b.png"
+      ],
+      "file": "harkness-sony-dualshock-4-zct2.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "2878eccdbaf525a4ab95066b8badcc20dc39a68aefa3af43e19bc4e07ed6e389",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-sony-dualshock-4-zct2.svg"
+      ],
+      "author": "Harkness"
+    },
+    {
+      "derived_pngs": [
+        "images/204d4b0d10ff0d0dad516335ffd8359f5010640589c19481a2c0a0e6a6e48c88.png"
+      ],
+      "file": "harkness-vxe-dragonfly-r1.svg",
+      "license": "CC-BY-4.0",
+      "source": "harkness",
+      "source_sha256": "2ef9178c7d7e8ce42bd177b510f5fd51e6b3c99644a2f26cf4f13ec2c1015122",
+      "upstream": [
+        "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-vxe-dragonfly-r1.svg"
       ],
       "author": "Harkness"
     }

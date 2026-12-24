@@ -1,6 +1,6 @@
 # Logitech G602
 
-<img src="../../images/abbfe660c8b9a9ebae3d3815b94409b8df4749bf541ba00d7db2ef80e5258067.png" alt="Logitech G602" width="360">
+<img src="../../images/2c2e2ccf6f2d35f44ef8f441855a42ca1f4bd9189af8c1637db579433465206c.png" alt="Logitech G602" width="360">
 
 **Categoria:** Mouse  
 **Conexão:** Sem fio  
@@ -10,4 +10,4 @@
 
 Especificações: [wikipedia](https://en.wikipedia.org/w/index.php?title=List_of_Logitech_products&oldid=1384625181)
 
-Imagem: GPL-2.0 · [origem](https://github.com/libratbag/piper/blob/dfc32be18ffa392b269ab42d472562c7e3606f2f/data/svgs/logitech-g602.svg)
+Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-g602.svg)

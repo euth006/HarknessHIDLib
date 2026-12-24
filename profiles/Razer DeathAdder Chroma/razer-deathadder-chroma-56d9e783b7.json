@@ -7,12 +7,12 @@
     "autor": "Harkness",
     "licenca": "CC-BY-4.0",
     "origem": "https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-razer-deathadder-chroma.svg",
-    "sha256": "a74f0a1e7b41ab8b63fcba934d470b3f8dd14aefc25e44a3fd3f7fd705d2fe71"
+    "sha256": "bd31f438a6c37ac85658f4dfbc91d5d870d5df7ebedd290d1b76681f2c305f7c"
   },
   "marca": "Razer",
   "minimo": "0.0.0",
   "modelo": "DeathAdder Chroma",
-  "revisao": 9,
+  "revisao": 10,
   "schema": 2,
   "variantes": [
     {
