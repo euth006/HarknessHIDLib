@@ -12,6 +12,7 @@ aplicativo.
 - `especificacoes.json`: DPI, botões e taxa de resposta de 268 dos 394 mouses, e zonas
   de luz de 504 modelos de todos os tipos.
 - `images/`: 248 imagens PNG, usadas por 417 modelos.
+- `images/realistas/`: desenhos 2D realistas de 30 mouses, em WebP. `recursos.json` liga cada um aos seus modelos.
 - `models/` e `recursos.json`: modelos 3D de 22 mouses, em GLB, com a lista de peças de cada um.
 - `third_party/image_sources/`: desenhos que deram origem às imagens.
 - `ATTRIBUTION.json`: origem de cada identificador e mapeamento imagem/fonte.

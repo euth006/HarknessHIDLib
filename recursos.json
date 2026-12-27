@@ -21,6 +21,13 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/atk-zero.webp",
+        "autor": "Harkness",
+        "bytes": 47158,
+        "licenca": "CC-BY-4.0",
+        "sha256": "84dd3d421662194ac7c662f5c96d9fee6329f1aa1b985a6d2ef0671620b9d6fc"
+      },
       "tipo": "mouse"
     },
     "attack-shark-r11-ultra-def54752ce": {
@@ -44,6 +51,27 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/attack-shark-r11-ultra.webp",
+        "autor": "Harkness",
+        "bytes": 50750,
+        "licenca": "CC-BY-4.0",
+        "sha256": "130274ef0e4ca88d2ab05a597d77cd7281a4766ed14f9aa090f15d78bf123de2"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-dark-core-1388d70b90": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "DARK CORE",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-dark-core.webp",
+        "autor": "Harkness",
+        "bytes": 52696,
+        "licenca": "CC-BY-4.0",
+        "sha256": "a56cd2e773b4c6f333167d391aa4067e2896dce1f92f0a23595ab7e18b518d9f"
+      },
       "tipo": "mouse"
     },
     "corsair-dark-core-rgb-pro-4d2a19d592": {
@@ -67,6 +95,55 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-dark-core-pro.webp",
+        "autor": "Harkness",
+        "bytes": 55690,
+        "licenca": "CC-BY-4.0",
+        "sha256": "9c0f2d945c8b024336b4e10d3476270d478571988395454110700e20362a10ad"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-dark-core-rgb-pro-se-25065aead8": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "DARK CORE RGB PRO SE",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-dark-core-pro.webp",
+        "autor": "Harkness",
+        "bytes": 55690,
+        "licenca": "CC-BY-4.0",
+        "sha256": "9c0f2d945c8b024336b4e10d3476270d478571988395454110700e20362a10ad"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-dark-core-rgb-pro-se-wl-8578df60a7": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "DARK CORE RGB PRO SE WL",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-dark-core-pro.webp",
+        "autor": "Harkness",
+        "bytes": 55690,
+        "licenca": "CC-BY-4.0",
+        "sha256": "9c0f2d945c8b024336b4e10d3476270d478571988395454110700e20362a10ad"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-dark-core-rgb-pro-wl-73801b9d1e": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "DARK CORE RGB PRO WL",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-dark-core-pro.webp",
+        "autor": "Harkness",
+        "bytes": 55690,
+        "licenca": "CC-BY-4.0",
+        "sha256": "9c0f2d945c8b024336b4e10d3476270d478571988395454110700e20362a10ad"
+      },
       "tipo": "mouse"
     },
     "corsair-dark-core-se-45598b6662": {
@@ -90,6 +167,69 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-dark-core.webp",
+        "autor": "Harkness",
+        "bytes": 52696,
+        "licenca": "CC-BY-4.0",
+        "sha256": "a56cd2e773b4c6f333167d391aa4067e2896dce1f92f0a23595ab7e18b518d9f"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-dark-core-se-wl-881a1c41e2": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "DARK CORE SE WL",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-dark-core.webp",
+        "autor": "Harkness",
+        "bytes": 52696,
+        "licenca": "CC-BY-4.0",
+        "sha256": "a56cd2e773b4c6f333167d391aa4067e2896dce1f92f0a23595ab7e18b518d9f"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-dark-core-wl-0e8f1f6aff": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "DARK CORE WL",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-dark-core.webp",
+        "autor": "Harkness",
+        "bytes": 52696,
+        "licenca": "CC-BY-4.0",
+        "sha256": "a56cd2e773b4c6f333167d391aa4067e2896dce1f92f0a23595ab7e18b518d9f"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-harpoon-783d00357f": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "HARPOON",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-harpoon.webp",
+        "autor": "Harkness",
+        "bytes": 46320,
+        "licenca": "CC-BY-4.0",
+        "sha256": "ac919878c95a4ac2fb52aea849839ff45ce0832b78924f2017bff51c7407e951"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-harpoon-pro-3048fad61a": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "HARPOON PRO",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-harpoon.webp",
+        "autor": "Harkness",
+        "bytes": 46320,
+        "licenca": "CC-BY-4.0",
+        "sha256": "ac919878c95a4ac2fb52aea849839ff45ce0832b78924f2017bff51c7407e951"
+      },
       "tipo": "mouse"
     },
     "corsair-harpoon-wl-u-ccbbb2f542": {
@@ -113,6 +253,27 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-harpoon-wireless.webp",
+        "autor": "Harkness",
+        "bytes": 45904,
+        "licenca": "CC-BY-4.0",
+        "sha256": "b10dcca7750d2dd15e6369ff62802d110a928637c95d9cc3890c4eec40df6010"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-katar-b76d409bc5": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "KATAR",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-katar.webp",
+        "autor": "Harkness",
+        "bytes": 44896,
+        "licenca": "CC-BY-4.0",
+        "sha256": "b0e009f310a621798ee978d7746aa9ef7c187f4774a78804db25a5026aa09922"
+      },
       "tipo": "mouse"
     },
     "corsair-katar-pro-87a6801738": {
@@ -136,6 +297,55 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-katar-pro.webp",
+        "autor": "Harkness",
+        "bytes": 44052,
+        "licenca": "CC-BY-4.0",
+        "sha256": "2c17b51213f1bcf4ce2ecc5ea57376c6c09b9b98587fc7b27f16f907e012c644"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-katar-pro-xt-8541463541": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "KATAR PRO XT",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-katar-pro.webp",
+        "autor": "Harkness",
+        "bytes": 44052,
+        "licenca": "CC-BY-4.0",
+        "sha256": "2c17b51213f1bcf4ce2ecc5ea57376c6c09b9b98587fc7b27f16f907e012c644"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-m65-a9007be775": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "M65",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-m65.webp",
+        "autor": "Harkness",
+        "bytes": 63408,
+        "licenca": "CC-BY-4.0",
+        "sha256": "9aa93b463be2b865cdfeaea9a709a02208bdd394e8c1a501e5a0be7078c370e4"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-m65-pro-9184f21358": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "M65 PRO",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-m65.webp",
+        "autor": "Harkness",
+        "bytes": 63408,
+        "licenca": "CC-BY-4.0",
+        "sha256": "9aa93b463be2b865cdfeaea9a709a02208bdd394e8c1a501e5a0be7078c370e4"
+      },
       "tipo": "mouse"
     },
     "corsair-m65-rgb-elite-0c01a6e29f": {
@@ -159,6 +369,41 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-m65-elite.webp",
+        "autor": "Harkness",
+        "bytes": 51080,
+        "licenca": "CC-BY-4.0",
+        "sha256": "cbbc483efd56edfd7767d15425c99f9f34006e3fb03bb956370c08ea6dab3319"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-sabre-l-41c6b1811f": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "SABRE L",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-sabre.webp",
+        "autor": "Harkness",
+        "bytes": 53700,
+        "licenca": "CC-BY-4.0",
+        "sha256": "93fe1b9fd92fcfc7f672f5d02e497c0ab80fe26455c156e539bdd58726bd0c87"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-sabre-n-0e38ca8589": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "SABRE N",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-sabre.webp",
+        "autor": "Harkness",
+        "bytes": 53700,
+        "licenca": "CC-BY-4.0",
+        "sha256": "93fe1b9fd92fcfc7f672f5d02e497c0ab80fe26455c156e539bdd58726bd0c87"
+      },
       "tipo": "mouse"
     },
     "corsair-sabre-o-9bdf033fa0": {
@@ -182,6 +427,41 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-sabre.webp",
+        "autor": "Harkness",
+        "bytes": 53700,
+        "licenca": "CC-BY-4.0",
+        "sha256": "93fe1b9fd92fcfc7f672f5d02e497c0ab80fe26455c156e539bdd58726bd0c87"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-sabre-o2-5e034b4d36": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "SABRE O2",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-sabre.webp",
+        "autor": "Harkness",
+        "bytes": 53700,
+        "licenca": "CC-BY-4.0",
+        "sha256": "93fe1b9fd92fcfc7f672f5d02e497c0ab80fe26455c156e539bdd58726bd0c87"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-scimitar-6adc19c3f3": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "SCIMITAR",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-scimitar.webp",
+        "autor": "Harkness",
+        "bytes": 48972,
+        "licenca": "CC-BY-4.0",
+        "sha256": "ed01c9ad5f4da2ee3a46e9fc8a2e2f5b4dbacdf24ad4173e6cdcf40af4c6108c"
+      },
       "tipo": "mouse"
     },
     "corsair-scimitar-elite-7beaf4d4dc": {
@@ -205,6 +485,55 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-scimitar.webp",
+        "autor": "Harkness",
+        "bytes": 48972,
+        "licenca": "CC-BY-4.0",
+        "sha256": "ed01c9ad5f4da2ee3a46e9fc8a2e2f5b4dbacdf24ad4173e6cdcf40af4c6108c"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-scimitar-elite-bragi-6cb8b57ce3": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "SCIMITAR ELITE BRAGI",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-scimitar.webp",
+        "autor": "Harkness",
+        "bytes": 48972,
+        "licenca": "CC-BY-4.0",
+        "sha256": "ed01c9ad5f4da2ee3a46e9fc8a2e2f5b4dbacdf24ad4173e6cdcf40af4c6108c"
+      },
+      "tipo": "mouse"
+    },
+    "corsair-scimitar-pro-c29c197ef9": {
+      "atualizado": "2026-12-24",
+      "marca": "Corsair",
+      "modelo": "SCIMITAR PRO",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/corsair-scimitar.webp",
+        "autor": "Harkness",
+        "bytes": 48972,
+        "licenca": "CC-BY-4.0",
+        "sha256": "ed01c9ad5f4da2ee3a46e9fc8a2e2f5b4dbacdf24ad4173e6cdcf40af4c6108c"
+      },
+      "tipo": "mouse"
+    },
+    "darmoshark-m3-504145fa02": {
+      "atualizado": "2026-12-24",
+      "marca": "Darmoshark",
+      "modelo": "M3",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/darmoshark-m3.webp",
+        "autor": "Harkness",
+        "bytes": 52930,
+        "licenca": "CC-BY-4.0",
+        "sha256": "7293c17136cc3f31745599fef70e646483e61dcecdcb884bb23c8025fac57d55"
+      },
       "tipo": "mouse"
     },
     "logitech-g602-3e1edb4d5d": {
@@ -228,6 +557,13 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/logitech-g602.webp",
+        "autor": "Harkness",
+        "bytes": 53268,
+        "licenca": "CC-BY-4.0",
+        "sha256": "b77f19b2cfccf056ca2ce6b9e27b8804950a6fc00542b3404776d3bfc53344c0"
+      },
       "tipo": "mouse"
     },
     "logitech-g604-d6858f0fd8": {
@@ -251,6 +587,13 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/logitech-g604.webp",
+        "autor": "Harkness",
+        "bytes": 46786,
+        "licenca": "CC-BY-4.0",
+        "sha256": "bf2c36035540830e66cac5ed046e9eae3657183a29390a9f41253d712118fa86"
+      },
       "tipo": "mouse"
     },
     "logitech-gaming-mouse-g102-g103-g203-f0da258a17": {
@@ -274,6 +617,13 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/logitech-g203.webp",
+        "autor": "Harkness",
+        "bytes": 42522,
+        "licenca": "CC-BY-4.0",
+        "sha256": "1d1219e24e40758d8d111264577e3169cb34231f782edb9fdc299aea8ce941db"
+      },
       "tipo": "mouse"
     },
     "logitech-gaming-mouse-g305-3be51a5afb": {
@@ -297,6 +647,13 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/logitech-g305.webp",
+        "autor": "Harkness",
+        "bytes": 50558,
+        "licenca": "CC-BY-4.0",
+        "sha256": "bf40948dfa2ba679615fff574c3a494ab90cf28e98237d2c2fe9534bc75b2f0b"
+      },
       "tipo": "mouse"
     },
     "logitech-mx-ergo-e07b766306": {
@@ -320,6 +677,13 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/logitech-mx-ergo.webp",
+        "autor": "Harkness",
+        "bytes": 55958,
+        "licenca": "CC-BY-4.0",
+        "sha256": "625f8ba8a48e0dc668ac23712ed2893a633189d833b9621205ddd21b0e8f7ca5"
+      },
       "tipo": "mouse"
     },
     "logitech-mx-vertical-37ca483582": {
@@ -343,6 +707,13 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/logitech-mx-vertical.webp",
+        "autor": "Harkness",
+        "bytes": 56074,
+        "licenca": "CC-BY-4.0",
+        "sha256": "98aff2ea083e707730ded5b35ebfb77998637fb20fb2c729000e47e3da8c8932"
+      },
       "tipo": "mouse"
     },
     "razer-basilisk-v2-51d1504a6a": {
@@ -366,6 +737,41 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-basilisk-v2.webp",
+        "autor": "Harkness",
+        "bytes": 52892,
+        "licenca": "CC-BY-4.0",
+        "sha256": "47bdcf286dc0f8c481e9428fdde9df2be6703fe204bb75e85720118e186e6f78"
+      },
+      "tipo": "mouse"
+    },
+    "razer-basilisk-v3-f6c26a3543": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "Basilisk V3",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-basilisk-v3.webp",
+        "autor": "Harkness",
+        "bytes": 76688,
+        "licenca": "CC-BY-4.0",
+        "sha256": "bed732f749bcf42e7ec94f343f12fb9b94a3aec6425a583f2a34ca3de9b42ac4"
+      },
+      "tipo": "mouse"
+    },
+    "razer-cobra-cd6f17f4d2": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "Cobra",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-cobra.webp",
+        "autor": "Harkness",
+        "bytes": 45742,
+        "licenca": "CC-BY-4.0",
+        "sha256": "68f04f4390a8cc76d5c2cdde3ef420c8d4f0e9fb8ce591e7cb8987202cea4feb"
+      },
       "tipo": "mouse"
     },
     "razer-deathadder-v2-26802ef076": {
@@ -389,6 +795,13 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-deathadder-v2.webp",
+        "autor": "Harkness",
+        "bytes": 51342,
+        "licenca": "CC-BY-4.0",
+        "sha256": "9d9e5374bbaabc47fdd83761e5a8fa30ba112cdeb020b1934320338c2288b0cb"
+      },
       "tipo": "mouse"
     },
     "razer-deathadder-v3-a53e802d38": {
@@ -412,6 +825,55 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-deathadder-v3.webp",
+        "autor": "Harkness",
+        "bytes": 39824,
+        "licenca": "CC-BY-4.0",
+        "sha256": "e4c9ad1922d9b89b8ab9c3d1c9f64fe0a50c0d42097800c1fa7c3a20e04e0738"
+      },
+      "tipo": "mouse"
+    },
+    "razer-mamba-elite-wired-23c236c2f9": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "Mamba Elite (Wired)",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-mamba-elite.webp",
+        "autor": "Harkness",
+        "bytes": 56966,
+        "licenca": "CC-BY-4.0",
+        "sha256": "9c52024df4a14f3d4b1b4589ea8570cadfad13ad2f8571b8ad3bebbd5d95105f"
+      },
+      "tipo": "mouse"
+    },
+    "razer-mamba-wired-f9366a36d6": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "Mamba (Wired)",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-mamba-2015.webp",
+        "autor": "Harkness",
+        "bytes": 51132,
+        "licenca": "CC-BY-4.0",
+        "sha256": "1cef718c8694aa14811c40081a5c086da0aea786c1b8ad7d49fd0c7eaf7a070c"
+      },
+      "tipo": "mouse"
+    },
+    "razer-mamba-wireless-544a4c2bc7": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "Mamba (Wireless)",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-mamba-2015.webp",
+        "autor": "Harkness",
+        "bytes": 51132,
+        "licenca": "CC-BY-4.0",
+        "sha256": "1cef718c8694aa14811c40081a5c086da0aea786c1b8ad7d49fd0c7eaf7a070c"
+      },
       "tipo": "mouse"
     },
     "razer-mamba-wireless-wired-076f496870": {
@@ -458,6 +920,55 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-viper.webp",
+        "autor": "Harkness",
+        "bytes": 48528,
+        "licenca": "CC-BY-4.0",
+        "sha256": "0ec76435a6facf8abd24f0ccd48563386f279c4f9dacccd46c2b51af6c3f4bba"
+      },
+      "tipo": "mouse"
+    },
+    "razer-viper-mini-e1923318d8": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "Viper Mini",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-viper-mini.webp",
+        "autor": "Harkness",
+        "bytes": 47526,
+        "licenca": "CC-BY-4.0",
+        "sha256": "f6edb7953467536eaad100f7c8758f2cf8bd60de27ed9b12a96017828dbb1b04"
+      },
+      "tipo": "mouse"
+    },
+    "razer-viper-v3-pro-wired-443de7c55b": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "Viper V3 Pro (Wired)",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-viper-v3-pro.webp",
+        "autor": "Harkness",
+        "bytes": 51638,
+        "licenca": "CC-BY-4.0",
+        "sha256": "7ade5cfeb003b5c05b5e328fb23dd0fb64885ca13080f1fa42f8b53819116930"
+      },
+      "tipo": "mouse"
+    },
+    "razer-viper-v3-pro-wireless-73f8e7a524": {
+      "atualizado": "2026-12-24",
+      "marca": "Razer",
+      "modelo": "Viper V3 Pro (Wireless)",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/razer-viper-v3-pro.webp",
+        "autor": "Harkness",
+        "bytes": 51638,
+        "licenca": "CC-BY-4.0",
+        "sha256": "7ade5cfeb003b5c05b5e328fb23dd0fb64885ca13080f1fa42f8b53819116930"
+      },
       "tipo": "mouse"
     },
     "redragon-m719rgb-pro-56f9298256": {
@@ -483,6 +994,20 @@
       "no_indice": true,
       "tipo": "mouse"
     },
+    "vxe-dragonfly-r1-4k-70f45c890b": {
+      "atualizado": "2026-12-24",
+      "marca": "VXE",
+      "modelo": "Dragonfly R1 4K",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/vxe-dragonfly-r1.webp",
+        "autor": "Harkness",
+        "bytes": 42330,
+        "licenca": "CC-BY-4.0",
+        "sha256": "4e3a0e05c7fa85fc4b75ab719e2be8d4e1a79d03f8000371bba63ef97a4e0819"
+      },
+      "tipo": "mouse"
+    },
     "vxe-dragonfly-r1-6658505f46": {
       "atualizado": "2026-12-24",
       "marca": "VXE",
@@ -504,6 +1029,41 @@
         "selo": "aproximado"
       },
       "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/vxe-dragonfly-r1.webp",
+        "autor": "Harkness",
+        "bytes": 42330,
+        "licenca": "CC-BY-4.0",
+        "sha256": "4e3a0e05c7fa85fc4b75ab719e2be8d4e1a79d03f8000371bba63ef97a4e0819"
+      },
+      "tipo": "mouse"
+    },
+    "vxe-dragonfly-r1-pro-c39e833a90": {
+      "atualizado": "2026-12-24",
+      "marca": "VXE",
+      "modelo": "Dragonfly R1 Pro",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/vxe-dragonfly-r1.webp",
+        "autor": "Harkness",
+        "bytes": 42330,
+        "licenca": "CC-BY-4.0",
+        "sha256": "4e3a0e05c7fa85fc4b75ab719e2be8d4e1a79d03f8000371bba63ef97a4e0819"
+      },
+      "tipo": "mouse"
+    },
+    "vxe-dragonfly-r1-se-120891519d": {
+      "atualizado": "2026-12-24",
+      "marca": "VXE",
+      "modelo": "Dragonfly R1 SE+",
+      "no_indice": true,
+      "realista": {
+        "arquivo": "images/realistas/vxe-dragonfly-r1.webp",
+        "autor": "Harkness",
+        "bytes": 42330,
+        "licenca": "CC-BY-4.0",
+        "sha256": "4e3a0e05c7fa85fc4b75ab719e2be8d4e1a79d03f8000371bba63ef97a4e0819"
+      },
       "tipo": "mouse"
     }
   },

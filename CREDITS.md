@@ -59,6 +59,8 @@ Cada PNG é uma versão reduzida de um arquivo mantido em `third_party/image_sou
   Corsair, Logitech, Apple e Dell vêm do Simple Icons 13.21.0 (CC0 1.0); as do G602, do G910, da Darmoshark e da
   ATK foram traçadas sobre fotos de consulta. As logos pertencem aos seus donos e não fazem parte da licença.
 
+Os 30 WebP de `images/realistas/` são do Harkness (CC BY 4.0), calculados das formas dos seus desenhos 2D, sem uso de fotos.
+
 ## Modelos 3D
 
 Os 22 modelos de `models/` estão sob a CC BY 4.0. O do Redragon M719RGB-PRO segue o crédito indicado em `recursos.json`.
