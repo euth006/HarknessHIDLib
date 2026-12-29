@@ -10,7 +10,8 @@ aplicativo.
 - `profiles/`: 980 perfis com 1.129 identificadores USB de 46 fabricantes, em
   uma pasta com o nome de cada modelo.
 - `especificacoes.json`: DPI, botões e taxa de resposta de 268 dos 394 mouses, e zonas
-  de luz de 504 modelos de todos os tipos.
+  de luz de 504 modelos de todos os tipos. Também as funções de 35 headsets e controles e o
+  áudio de 25 microfones, contados por identificador USB.
 - `images/`: 248 imagens PNG, usadas por 417 modelos.
 - `images/realistas/`: desenhos 2D realistas de 30 mouses, em WebP. `recursos.json` liga cada um aos seus modelos.
 - `models/` e `recursos.json`: modelos 3D de 22 mouses, em GLB, com a lista de peças de cada um.
@@ -114,8 +115,8 @@ compatibilidade física com os dispositivos.
 
 ## Especificações
 
-`especificacoes.json` guarda, por VID:PID, o que as fontes abertas informam sobre cada
-mouse. Cada valor traz a `fonte` e, quando existe, o `arquivo` de onde saiu. O endereço
+`especificacoes.json` guarda, por VID:PID, o que as fontes abertas e as páginas das marcas
+informam sobre cada aparelho. `funcoes` diz o que o aparelho tem, não o que o Harkness controla. Cada valor traz a `fonte` e, quando existe, o `arquivo` de onde saiu. O endereço
 completo é a `url` da fonte seguida do `arquivo`.
 
 ```json

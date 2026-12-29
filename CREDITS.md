@@ -44,6 +44,11 @@ do [AM8](https://fifinemicrophone.com/collections/microphones/products/fifine-am
 do [HT6](https://fifinemicrophone.com/collections/headsets/products/fifine-ampligame-ht6-wireless-headset) e do
 [Razer Seiren V3 Chroma](https://www.razer.com/streaming-microphones/razer-seiren-v3-chroma). Nenhum texto foi copiado.
 
+As funções de headsets e controles vêm do HeadsetControl (GPL-3.0), do driver do Linux (GPL-2.0-or-later) e do
+SDL (Zlib). O áudio dos microfones, o Logitech H390 e o F710 foram lidos nas páginas e nos manuais da Samson,
+HyperX, Shure, Audio-Technica, RØDE, Razer e Logitech. Só foram usados fatos, e cada valor traz o endereço da fonte.
+O que a própria marca informa de formas diferentes ficou de fora.
+
 ## Imagens
 
 Cada PNG é uma versão reduzida de um arquivo mantido em `third_party/image_sources/`.

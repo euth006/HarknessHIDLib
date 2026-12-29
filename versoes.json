@@ -221,6 +221,22 @@
    },
    "titulo": "Desenhos 2D realistas de 30 mouses",
    "versao": "10.1"
+  },
+  {
+   "arquivos": {
+    "especificacoes.json": "7a04147ed0f91db68907fe2e97c286af442ed281f9c9eb473f93ec43269ba0f4",
+    "index.json": "15368a1be64acaa85f0c963b7b90350080a1d8f3ee2c73aa160b832d6931e12b",
+    "recursos.json": "1c3714823af92a16c49f77479f07da237950b9a2a228c793b97d7c3506514a34"
+   },
+   "data": "2026-12-29T02:58:26-03:00",
+   "mudancas": {
+    "especificacoes": {
+     "alterados": 14,
+     "novos": 46
+    }
+   },
+   "titulo": "Funções de headsets e controles e áudio dos microfones",
+   "versao": "10.2"
   }
  ]
 }

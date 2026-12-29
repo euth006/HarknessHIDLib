@@ -4,6 +4,9 @@
 
 **Categoria:** Controle  
 **Conexão:** USB  
+**Funções do aparelho:** vibração  
 **VID:PID:** `045E:028E`
+
+Especificações: [linux](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/input/joystick/xpad.c)
 
 Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-microsoft-xbox-360.svg)

@@ -4,6 +4,9 @@
 
 **Categoria:** Controle  
 **Conexão:** Sem fio  
+**Funções do aparelho:** vibração  
 **VID:PID:** `046D:C21F`
+
+Especificações: [logitech-g](https://www.logitechg.com/en-us/products/gamepads/f710-wireless-gamepad.html)
 
 Imagem: Harkness · CC-BY-4.0 · [origem](https://github.com/euth006/HarknessHIDLib/blob/main/third_party/image_sources/harkness/harkness-logitech-f710.svg)
